@@ -5,8 +5,8 @@ items:
   id: NV_GPU_CLOCK_FREQUENCIES_V2
   parent: NVAPIWrapper
   children:
-  - NVAPIWrapper.NV_GPU_CLOCK_FREQUENCIES_V2.ClockType
   - NVAPIWrapper.NV_GPU_CLOCK_FREQUENCIES_V2._bitfield
+  - NVAPIWrapper.NV_GPU_CLOCK_FREQUENCIES_V2.ClockType
   - NVAPIWrapper.NV_GPU_CLOCK_FREQUENCIES_V2.domain
   - NVAPIWrapper.NV_GPU_CLOCK_FREQUENCIES_V2.reserved
   - NVAPIWrapper.NV_GPU_CLOCK_FREQUENCIES_V2.reserved1
@@ -216,7 +216,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

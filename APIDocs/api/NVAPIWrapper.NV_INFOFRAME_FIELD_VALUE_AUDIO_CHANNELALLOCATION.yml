@@ -1458,7 +1458,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

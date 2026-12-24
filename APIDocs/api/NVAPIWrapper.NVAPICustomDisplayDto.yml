@@ -11,9 +11,9 @@ items:
   - NVAPIWrapper.NVAPICustomDisplayDto.Equals(System.Object)
   - NVAPIWrapper.NVAPICustomDisplayDto.FromNative(NVAPIWrapper.NV_CUSTOM_DISPLAY)
   - NVAPIWrapper.NVAPICustomDisplayDto.GetHashCode
-  - NVAPIWrapper.NVAPICustomDisplayDto.ToNative
   - NVAPIWrapper.NVAPICustomDisplayDto.op_Equality(NVAPIWrapper.NVAPICustomDisplayDto,NVAPIWrapper.NVAPICustomDisplayDto)
   - NVAPIWrapper.NVAPICustomDisplayDto.op_Inequality(NVAPIWrapper.NVAPICustomDisplayDto,NVAPIWrapper.NVAPICustomDisplayDto)
+  - NVAPIWrapper.NVAPICustomDisplayDto.ToNative
   langs:
   - csharp
   - vb
@@ -362,7 +362,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

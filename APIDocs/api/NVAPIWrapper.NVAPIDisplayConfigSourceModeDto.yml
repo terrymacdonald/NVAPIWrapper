@@ -13,12 +13,12 @@ items:
   - NVAPIWrapper.NVAPIDisplayConfigSourceModeDto.GetHashCode
   - NVAPIWrapper.NVAPIDisplayConfigSourceModeDto.IsGdiPrimary
   - NVAPIWrapper.NVAPIDisplayConfigSourceModeDto.IsSliFocus
+  - NVAPIWrapper.NVAPIDisplayConfigSourceModeDto.op_Equality(NVAPIWrapper.NVAPIDisplayConfigSourceModeDto,NVAPIWrapper.NVAPIDisplayConfigSourceModeDto)
+  - NVAPIWrapper.NVAPIDisplayConfigSourceModeDto.op_Inequality(NVAPIWrapper.NVAPIDisplayConfigSourceModeDto,NVAPIWrapper.NVAPIDisplayConfigSourceModeDto)
   - NVAPIWrapper.NVAPIDisplayConfigSourceModeDto.Position
   - NVAPIWrapper.NVAPIDisplayConfigSourceModeDto.Resolution
   - NVAPIWrapper.NVAPIDisplayConfigSourceModeDto.SpanningOrientation
   - NVAPIWrapper.NVAPIDisplayConfigSourceModeDto.ToNative
-  - NVAPIWrapper.NVAPIDisplayConfigSourceModeDto.op_Equality(NVAPIWrapper.NVAPIDisplayConfigSourceModeDto,NVAPIWrapper.NVAPIDisplayConfigSourceModeDto)
-  - NVAPIWrapper.NVAPIDisplayConfigSourceModeDto.op_Inequality(NVAPIWrapper.NVAPIDisplayConfigSourceModeDto,NVAPIWrapper.NVAPIDisplayConfigSourceModeDto)
   langs:
   - csharp
   - vb
@@ -532,7 +532,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

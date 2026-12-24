@@ -14,9 +14,9 @@ items:
   - NVAPIWrapper.NVAPIGpuEccErrorInfoDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIGpuEccErrorInfoDto.FromNative(NVAPIWrapper.NV_GPU_ECC_ERROR_INFO)
   - NVAPIWrapper.NVAPIGpuEccErrorInfoDto.GetHashCode
-  - NVAPIWrapper.NVAPIGpuEccErrorInfoDto.ToNative
   - NVAPIWrapper.NVAPIGpuEccErrorInfoDto.op_Equality(NVAPIWrapper.NVAPIGpuEccErrorInfoDto,NVAPIWrapper.NVAPIGpuEccErrorInfoDto)
   - NVAPIWrapper.NVAPIGpuEccErrorInfoDto.op_Inequality(NVAPIWrapper.NVAPIGpuEccErrorInfoDto,NVAPIWrapper.NVAPIGpuEccErrorInfoDto)
+  - NVAPIWrapper.NVAPIGpuEccErrorInfoDto.ToNative
   langs:
   - csharp
   - vb
@@ -443,7 +443,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

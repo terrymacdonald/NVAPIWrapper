@@ -11,10 +11,10 @@ items:
   - NVAPIWrapper.NVAPIGpuThermalSettingsDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIGpuThermalSettingsDto.FromNative(NVAPIWrapper.NV_GPU_THERMAL_SETTINGS_V2)
   - NVAPIWrapper.NVAPIGpuThermalSettingsDto.GetHashCode
-  - NVAPIWrapper.NVAPIGpuThermalSettingsDto.Sensors
-  - NVAPIWrapper.NVAPIGpuThermalSettingsDto.ToNative
   - NVAPIWrapper.NVAPIGpuThermalSettingsDto.op_Equality(NVAPIWrapper.NVAPIGpuThermalSettingsDto,NVAPIWrapper.NVAPIGpuThermalSettingsDto)
   - NVAPIWrapper.NVAPIGpuThermalSettingsDto.op_Inequality(NVAPIWrapper.NVAPIGpuThermalSettingsDto,NVAPIWrapper.NVAPIGpuThermalSettingsDto)
+  - NVAPIWrapper.NVAPIGpuThermalSettingsDto.Sensors
+  - NVAPIWrapper.NVAPIGpuThermalSettingsDto.ToNative
   langs:
   - csharp
   - vb
@@ -381,7 +381,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

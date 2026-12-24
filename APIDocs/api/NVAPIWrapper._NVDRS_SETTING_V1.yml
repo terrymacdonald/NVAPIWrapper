@@ -9,6 +9,8 @@ items:
   - NVAPIWrapper._NVDRS_SETTING_V1.Anonymous2
   - NVAPIWrapper._NVDRS_SETTING_V1.binaryCurrentValue
   - NVAPIWrapper._NVDRS_SETTING_V1.binaryPredefinedValue
+  - NVAPIWrapper._NVDRS_SETTING_V1.f32CurrentValue
+  - NVAPIWrapper._NVDRS_SETTING_V1.f32PredefinedValue
   - NVAPIWrapper._NVDRS_SETTING_V1.isCurrentPredefined
   - NVAPIWrapper._NVDRS_SETTING_V1.isPredefinedValid
   - NVAPIWrapper._NVDRS_SETTING_V1.settingId
@@ -463,6 +465,46 @@ items:
   - type: System.Diagnostics.CodeAnalysis.UnscopedRefAttribute
     ctor: System.Diagnostics.CodeAnalysis.UnscopedRefAttribute.#ctor
     arguments: []
+- uid: NVAPIWrapper._NVDRS_SETTING_V1.f32PredefinedValue
+  commentId: P:NVAPIWrapper._NVDRS_SETTING_V1.f32PredefinedValue
+  id: f32PredefinedValue
+  parent: NVAPIWrapper._NVDRS_SETTING_V1
+  langs:
+  - csharp
+  - vb
+  name: f32PredefinedValue
+  nameWithType: _NVDRS_SETTING_V1.f32PredefinedValue
+  fullName: NVAPIWrapper._NVDRS_SETTING_V1.f32PredefinedValue
+  type: Property
+  source:
+    remote:
+      path: NVAPIWrapper/cs_generated/_NVDRS_SETTING_V1.cs
+      branch: develop
+      repo: https://github.com/terrymacdonald/NVAPIWrapper.git
+    id: f32PredefinedValue
+    path: ../NVAPIWrapper/cs_generated/_NVDRS_SETTING_V1.cs
+    startLine: 87
+  assemblies:
+  - NVAPIWrapper
+  namespace: NVAPIWrapper
+  example: []
+  syntax:
+    content: >-
+      [UnscopedRef]
+
+      public ref float f32PredefinedValue { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: >-
+      <UnscopedRef>
+
+      Public ReadOnly ByRef Property f32PredefinedValue As Single
+  overload: NVAPIWrapper._NVDRS_SETTING_V1.f32PredefinedValue*
+  attributes:
+  - type: System.Diagnostics.CodeAnalysis.UnscopedRefAttribute
+    ctor: System.Diagnostics.CodeAnalysis.UnscopedRefAttribute.#ctor
+    arguments: []
 - uid: NVAPIWrapper._NVDRS_SETTING_V1.u32CurrentValue
   commentId: P:NVAPIWrapper._NVDRS_SETTING_V1.u32CurrentValue
   id: u32CurrentValue
@@ -481,7 +523,7 @@ items:
       repo: https://github.com/terrymacdonald/NVAPIWrapper.git
     id: u32CurrentValue
     path: ../NVAPIWrapper/cs_generated/_NVDRS_SETTING_V1.cs
-    startLine: 87
+    startLine: 97
   assemblies:
   - NVAPIWrapper
   namespace: NVAPIWrapper
@@ -521,7 +563,7 @@ items:
       repo: https://github.com/terrymacdonald/NVAPIWrapper.git
     id: binaryCurrentValue
     path: ../NVAPIWrapper/cs_generated/_NVDRS_SETTING_V1.cs
-    startLine: 97
+    startLine: 107
   assemblies:
   - NVAPIWrapper
   namespace: NVAPIWrapper
@@ -561,7 +603,7 @@ items:
       repo: https://github.com/terrymacdonald/NVAPIWrapper.git
     id: wszCurrentValue
     path: ../NVAPIWrapper/cs_generated/_NVDRS_SETTING_V1.cs
-    startLine: 107
+    startLine: 117
   assemblies:
   - NVAPIWrapper
   namespace: NVAPIWrapper
@@ -601,7 +643,7 @@ items:
       repo: https://github.com/terrymacdonald/NVAPIWrapper.git
     id: u64CurrentValue
     path: ../NVAPIWrapper/cs_generated/_NVDRS_SETTING_V1.cs
-    startLine: 117
+    startLine: 127
   assemblies:
   - NVAPIWrapper
   namespace: NVAPIWrapper
@@ -623,10 +665,49 @@ items:
   - type: System.Diagnostics.CodeAnalysis.UnscopedRefAttribute
     ctor: System.Diagnostics.CodeAnalysis.UnscopedRefAttribute.#ctor
     arguments: []
+- uid: NVAPIWrapper._NVDRS_SETTING_V1.f32CurrentValue
+  commentId: P:NVAPIWrapper._NVDRS_SETTING_V1.f32CurrentValue
+  id: f32CurrentValue
+  parent: NVAPIWrapper._NVDRS_SETTING_V1
+  langs:
+  - csharp
+  - vb
+  name: f32CurrentValue
+  nameWithType: _NVDRS_SETTING_V1.f32CurrentValue
+  fullName: NVAPIWrapper._NVDRS_SETTING_V1.f32CurrentValue
+  type: Property
+  source:
+    remote:
+      path: NVAPIWrapper/cs_generated/_NVDRS_SETTING_V1.cs
+      branch: develop
+      repo: https://github.com/terrymacdonald/NVAPIWrapper.git
+    id: f32CurrentValue
+    path: ../NVAPIWrapper/cs_generated/_NVDRS_SETTING_V1.cs
+    startLine: 137
+  assemblies:
+  - NVAPIWrapper
+  namespace: NVAPIWrapper
+  example: []
+  syntax:
+    content: >-
+      [UnscopedRef]
+
+      public ref float f32CurrentValue { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: >-
+      <UnscopedRef>
+
+      Public ReadOnly ByRef Property f32CurrentValue As Single
+  overload: NVAPIWrapper._NVDRS_SETTING_V1.f32CurrentValue*
+  attributes:
+  - type: System.Diagnostics.CodeAnalysis.UnscopedRefAttribute
+    ctor: System.Diagnostics.CodeAnalysis.UnscopedRefAttribute.#ctor
+    arguments: []
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper
@@ -1046,6 +1127,23 @@ references:
   nameWithType.vb: ULong
   fullName.vb: ULong
   name.vb: ULong
+- uid: NVAPIWrapper._NVDRS_SETTING_V1.f32PredefinedValue*
+  commentId: Overload:NVAPIWrapper._NVDRS_SETTING_V1.f32PredefinedValue
+  href: NVAPIWrapper._NVDRS_SETTING_V1.html#NVAPIWrapper__NVDRS_SETTING_V1_f32PredefinedValue
+  name: f32PredefinedValue
+  nameWithType: _NVDRS_SETTING_V1.f32PredefinedValue
+  fullName: NVAPIWrapper._NVDRS_SETTING_V1.f32PredefinedValue
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.single
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
 - uid: NVAPIWrapper._NVDRS_SETTING_V1.u32CurrentValue*
   commentId: Overload:NVAPIWrapper._NVDRS_SETTING_V1.u32CurrentValue
   href: NVAPIWrapper._NVDRS_SETTING_V1.html#NVAPIWrapper__NVDRS_SETTING_V1_u32CurrentValue
@@ -1070,3 +1168,9 @@ references:
   name: u64CurrentValue
   nameWithType: _NVDRS_SETTING_V1.u64CurrentValue
   fullName: NVAPIWrapper._NVDRS_SETTING_V1.u64CurrentValue
+- uid: NVAPIWrapper._NVDRS_SETTING_V1.f32CurrentValue*
+  commentId: Overload:NVAPIWrapper._NVDRS_SETTING_V1.f32CurrentValue
+  href: NVAPIWrapper._NVDRS_SETTING_V1.html#NVAPIWrapper__NVDRS_SETTING_V1_f32CurrentValue
+  name: f32CurrentValue
+  nameWithType: _NVDRS_SETTING_V1.f32CurrentValue
+  fullName: NVAPIWrapper._NVDRS_SETTING_V1.f32CurrentValue

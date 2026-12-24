@@ -12,12 +12,12 @@ items:
   - NVAPIWrapper.NVAPIGpuIllumZoneInfoDto.FromNative(NVAPIWrapper._NV_GPU_CLIENT_ILLUM_ZONE_INFO_V1)
   - NVAPIWrapper.NVAPIGpuIllumZoneInfoDto.GetHashCode
   - NVAPIWrapper.NVAPIGpuIllumZoneInfoDto.IllumDeviceIdx
+  - NVAPIWrapper.NVAPIGpuIllumZoneInfoDto.op_Equality(NVAPIWrapper.NVAPIGpuIllumZoneInfoDto,NVAPIWrapper.NVAPIGpuIllumZoneInfoDto)
+  - NVAPIWrapper.NVAPIGpuIllumZoneInfoDto.op_Inequality(NVAPIWrapper.NVAPIGpuIllumZoneInfoDto,NVAPIWrapper.NVAPIGpuIllumZoneInfoDto)
   - NVAPIWrapper.NVAPIGpuIllumZoneInfoDto.ProvIdx
   - NVAPIWrapper.NVAPIGpuIllumZoneInfoDto.ToNative
   - NVAPIWrapper.NVAPIGpuIllumZoneInfoDto.Type
   - NVAPIWrapper.NVAPIGpuIllumZoneInfoDto.ZoneLocation
-  - NVAPIWrapper.NVAPIGpuIllumZoneInfoDto.op_Equality(NVAPIWrapper.NVAPIGpuIllumZoneInfoDto,NVAPIWrapper.NVAPIGpuIllumZoneInfoDto)
-  - NVAPIWrapper.NVAPIGpuIllumZoneInfoDto.op_Inequality(NVAPIWrapper.NVAPIGpuIllumZoneInfoDto,NVAPIWrapper.NVAPIGpuIllumZoneInfoDto)
   langs:
   - csharp
   - vb
@@ -502,7 +502,6 @@ references:
   fullName: NVAPIWrapper._NV_GPU_CLIENT_ILLUM_ZONE_INFO_V1
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

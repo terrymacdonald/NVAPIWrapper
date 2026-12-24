@@ -9,10 +9,10 @@ items:
   - NVAPIWrapper.NVAPIGpuAndOutputIdDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIGpuAndOutputIdDto.FromNative(NVAPIWrapper.NVAPIApiHelper,NVAPIWrapper.NvPhysicalGpuHandle__*,System.UInt32)
   - NVAPIWrapper.NVAPIGpuAndOutputIdDto.GetHashCode
-  - NVAPIWrapper.NVAPIGpuAndOutputIdDto.OutputId
-  - NVAPIWrapper.NVAPIGpuAndOutputIdDto.PhysicalGpu
   - NVAPIWrapper.NVAPIGpuAndOutputIdDto.op_Equality(NVAPIWrapper.NVAPIGpuAndOutputIdDto,NVAPIWrapper.NVAPIGpuAndOutputIdDto)
   - NVAPIWrapper.NVAPIGpuAndOutputIdDto.op_Inequality(NVAPIWrapper.NVAPIGpuAndOutputIdDto,NVAPIWrapper.NVAPIGpuAndOutputIdDto)
+  - NVAPIWrapper.NVAPIGpuAndOutputIdDto.OutputId
+  - NVAPIWrapper.NVAPIGpuAndOutputIdDto.PhysicalGpu
   langs:
   - csharp
   - vb
@@ -338,7 +338,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

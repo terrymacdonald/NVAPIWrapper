@@ -18,6 +18,8 @@ items:
   - NVAPIWrapper.NVAPITimingDto.HTotal
   - NVAPIWrapper.NVAPITimingDto.HVisible
   - NVAPIWrapper.NVAPITimingDto.Interlaced
+  - NVAPIWrapper.NVAPITimingDto.op_Equality(NVAPIWrapper.NVAPITimingDto,NVAPIWrapper.NVAPITimingDto)
+  - NVAPIWrapper.NVAPITimingDto.op_Inequality(NVAPIWrapper.NVAPITimingDto,NVAPIWrapper.NVAPITimingDto)
   - NVAPIWrapper.NVAPITimingDto.Pclk
   - NVAPIWrapper.NVAPITimingDto.ToNative
   - NVAPIWrapper.NVAPITimingDto.VBorder
@@ -26,8 +28,6 @@ items:
   - NVAPIWrapper.NVAPITimingDto.VSyncWidth
   - NVAPIWrapper.NVAPITimingDto.VTotal
   - NVAPIWrapper.NVAPITimingDto.VVisible
-  - NVAPIWrapper.NVAPITimingDto.op_Equality(NVAPIWrapper.NVAPITimingDto,NVAPIWrapper.NVAPITimingDto)
-  - NVAPIWrapper.NVAPITimingDto.op_Inequality(NVAPIWrapper.NVAPITimingDto,NVAPIWrapper.NVAPITimingDto)
   langs:
   - csharp
   - vb
@@ -838,7 +838,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

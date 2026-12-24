@@ -11,12 +11,12 @@ items:
   - NVAPIWrapper.NVAPIGpuScanoutWarpingDataDto.GetHashCode
   - NVAPIWrapper.NVAPIGpuScanoutWarpingDataDto.HasTextureRect
   - NVAPIWrapper.NVAPIGpuScanoutWarpingDataDto.NumVertices
+  - NVAPIWrapper.NVAPIGpuScanoutWarpingDataDto.op_Equality(NVAPIWrapper.NVAPIGpuScanoutWarpingDataDto,NVAPIWrapper.NVAPIGpuScanoutWarpingDataDto)
+  - NVAPIWrapper.NVAPIGpuScanoutWarpingDataDto.op_Inequality(NVAPIWrapper.NVAPIGpuScanoutWarpingDataDto,NVAPIWrapper.NVAPIGpuScanoutWarpingDataDto)
   - NVAPIWrapper.NVAPIGpuScanoutWarpingDataDto.TextureRect
   - NVAPIWrapper.NVAPIGpuScanoutWarpingDataDto.ToNative
   - NVAPIWrapper.NVAPIGpuScanoutWarpingDataDto.VertexFormat
   - NVAPIWrapper.NVAPIGpuScanoutWarpingDataDto.Vertices
-  - NVAPIWrapper.NVAPIGpuScanoutWarpingDataDto.op_Equality(NVAPIWrapper.NVAPIGpuScanoutWarpingDataDto,NVAPIWrapper.NVAPIGpuScanoutWarpingDataDto)
-  - NVAPIWrapper.NVAPIGpuScanoutWarpingDataDto.op_Inequality(NVAPIWrapper.NVAPIGpuScanoutWarpingDataDto,NVAPIWrapper.NVAPIGpuScanoutWarpingDataDto)
   langs:
   - csharp
   - vb
@@ -467,7 +467,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

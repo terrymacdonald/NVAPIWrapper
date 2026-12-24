@@ -17,11 +17,11 @@ items:
   - NVAPIWrapper.NVAPIGpuMemoryInfoExDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIGpuMemoryInfoExDto.FromNative(NVAPIWrapper.NV_GPU_MEMORY_INFO_EX_V1)
   - NVAPIWrapper.NVAPIGpuMemoryInfoExDto.GetHashCode
+  - NVAPIWrapper.NVAPIGpuMemoryInfoExDto.op_Equality(NVAPIWrapper.NVAPIGpuMemoryInfoExDto,NVAPIWrapper.NVAPIGpuMemoryInfoExDto)
+  - NVAPIWrapper.NVAPIGpuMemoryInfoExDto.op_Inequality(NVAPIWrapper.NVAPIGpuMemoryInfoExDto,NVAPIWrapper.NVAPIGpuMemoryInfoExDto)
   - NVAPIWrapper.NVAPIGpuMemoryInfoExDto.SharedSystemMemoryBytes
   - NVAPIWrapper.NVAPIGpuMemoryInfoExDto.SystemVideoMemoryBytes
   - NVAPIWrapper.NVAPIGpuMemoryInfoExDto.ToNative
-  - NVAPIWrapper.NVAPIGpuMemoryInfoExDto.op_Equality(NVAPIWrapper.NVAPIGpuMemoryInfoExDto,NVAPIWrapper.NVAPIGpuMemoryInfoExDto)
-  - NVAPIWrapper.NVAPIGpuMemoryInfoExDto.op_Inequality(NVAPIWrapper.NVAPIGpuMemoryInfoExDto,NVAPIWrapper.NVAPIGpuMemoryInfoExDto)
   langs:
   - csharp
   - vb
@@ -603,7 +603,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

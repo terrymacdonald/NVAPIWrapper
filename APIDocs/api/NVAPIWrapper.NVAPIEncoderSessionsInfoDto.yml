@@ -11,10 +11,10 @@ items:
   - NVAPIWrapper.NVAPIEncoderSessionsInfoDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIEncoderSessionsInfoDto.FromNative(NVAPIWrapper._NV_ENCODER_SESSIONS_INFO_V1)
   - NVAPIWrapper.NVAPIEncoderSessionsInfoDto.GetHashCode
-  - NVAPIWrapper.NVAPIEncoderSessionsInfoDto.Sessions
-  - NVAPIWrapper.NVAPIEncoderSessionsInfoDto.SessionsCount
   - NVAPIWrapper.NVAPIEncoderSessionsInfoDto.op_Equality(NVAPIWrapper.NVAPIEncoderSessionsInfoDto,NVAPIWrapper.NVAPIEncoderSessionsInfoDto)
   - NVAPIWrapper.NVAPIEncoderSessionsInfoDto.op_Inequality(NVAPIWrapper.NVAPIEncoderSessionsInfoDto,NVAPIWrapper.NVAPIEncoderSessionsInfoDto)
+  - NVAPIWrapper.NVAPIEncoderSessionsInfoDto.Sessions
+  - NVAPIWrapper.NVAPIEncoderSessionsInfoDto.SessionsCount
   langs:
   - csharp
   - vb
@@ -396,7 +396,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

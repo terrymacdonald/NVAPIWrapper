@@ -13,10 +13,10 @@ items:
   - NVAPIWrapper.NVAPINvLinkStatusDto.GetHashCode
   - NVAPIWrapper.NVAPINvLinkStatusDto.LinkInfo
   - NVAPIWrapper.NVAPINvLinkStatusDto.LinkMask
-  - NVAPIWrapper.NVAPINvLinkStatusDto.ToNative
-  - NVAPIWrapper.NVAPINvLinkStatusDto.Version
   - NVAPIWrapper.NVAPINvLinkStatusDto.op_Equality(NVAPIWrapper.NVAPINvLinkStatusDto,NVAPIWrapper.NVAPINvLinkStatusDto)
   - NVAPIWrapper.NVAPINvLinkStatusDto.op_Inequality(NVAPIWrapper.NVAPINvLinkStatusDto,NVAPIWrapper.NVAPINvLinkStatusDto)
+  - NVAPIWrapper.NVAPINvLinkStatusDto.ToNative
+  - NVAPIWrapper.NVAPINvLinkStatusDto.Version
   langs:
   - csharp
   - vb
@@ -137,11 +137,11 @@ items:
     Only links that are active per the bitmask are stored, keeping the list compact.
   example: []
   syntax:
-    content: public List<NVAPINvLinkStatusInfoDto> LinkInfo { get; }
+    content: public List<NVAPINvLinkStatusInfoDto> LinkInfo { get; set; }
     parameters: []
     return:
       type: System.Collections.Generic.List{NVAPIWrapper.NVAPINvLinkStatusInfoDto}
-    content.vb: Public ReadOnly Property LinkInfo As List(Of NVAPINvLinkStatusInfoDto)
+    content.vb: Public Property LinkInfo As List(Of NVAPINvLinkStatusInfoDto)
   overload: NVAPIWrapper.NVAPINvLinkStatusDto.LinkInfo*
 - uid: NVAPIWrapper.NVAPINvLinkStatusDto.#ctor(System.UInt32,System.UInt32,System.Collections.Generic.List{NVAPIWrapper.NVAPINvLinkStatusInfoDto})
   commentId: M:NVAPIWrapper.NVAPINvLinkStatusDto.#ctor(System.UInt32,System.UInt32,System.Collections.Generic.List{NVAPIWrapper.NVAPINvLinkStatusInfoDto})
@@ -470,7 +470,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

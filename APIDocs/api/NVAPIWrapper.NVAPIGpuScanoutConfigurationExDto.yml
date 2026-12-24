@@ -11,6 +11,8 @@ items:
   - NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto.FromNative(NVAPIWrapper._NV_SCANOUT_INFORMATION)
   - NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto.GetHashCode
+  - NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto.op_Equality(NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto,NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto)
+  - NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto.op_Inequality(NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto,NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto)
   - NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto.SourceDesktopRect
   - NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto.SourceToTargetRotation
   - NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto.SourceViewportRect
@@ -18,8 +20,6 @@ items:
   - NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto.TargetDisplayWidth
   - NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto.TargetViewportRect
   - NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto.ToNative
-  - NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto.op_Equality(NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto,NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto)
-  - NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto.op_Inequality(NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto,NVAPIWrapper.NVAPIGpuScanoutConfigurationExDto)
   langs:
   - csharp
   - vb
@@ -539,7 +539,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -11,9 +11,9 @@ items:
   - NVAPIWrapper.NVAPIGpuScanoutIntensityStateDto.FromNative(NVAPIWrapper._NV_SCANOUT_INTENSITY_STATE_DATA)
   - NVAPIWrapper.NVAPIGpuScanoutIntensityStateDto.GetHashCode
   - NVAPIWrapper.NVAPIGpuScanoutIntensityStateDto.IsEnabled
-  - NVAPIWrapper.NVAPIGpuScanoutIntensityStateDto.ToNative
   - NVAPIWrapper.NVAPIGpuScanoutIntensityStateDto.op_Equality(NVAPIWrapper.NVAPIGpuScanoutIntensityStateDto,NVAPIWrapper.NVAPIGpuScanoutIntensityStateDto)
   - NVAPIWrapper.NVAPIGpuScanoutIntensityStateDto.op_Inequality(NVAPIWrapper.NVAPIGpuScanoutIntensityStateDto,NVAPIWrapper.NVAPIGpuScanoutIntensityStateDto)
+  - NVAPIWrapper.NVAPIGpuScanoutIntensityStateDto.ToNative
   langs:
   - csharp
   - vb
@@ -347,7 +347,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -11,11 +11,11 @@ items:
   - NVAPIWrapper.NVAPIGSyncSyncStatusDto.FromNative(NVAPIWrapper._NV_GSYNC_STATUS)
   - NVAPIWrapper.NVAPIGSyncSyncStatusDto.GetHashCode
   - NVAPIWrapper.NVAPIGSyncSyncStatusDto.IsStereoSynced
-  - NVAPIWrapper.NVAPIGSyncSyncStatusDto.IsSyncSignalAvailable
   - NVAPIWrapper.NVAPIGSyncSyncStatusDto.IsSynced
-  - NVAPIWrapper.NVAPIGSyncSyncStatusDto.ToNative
+  - NVAPIWrapper.NVAPIGSyncSyncStatusDto.IsSyncSignalAvailable
   - NVAPIWrapper.NVAPIGSyncSyncStatusDto.op_Equality(NVAPIWrapper.NVAPIGSyncSyncStatusDto,NVAPIWrapper.NVAPIGSyncSyncStatusDto)
   - NVAPIWrapper.NVAPIGSyncSyncStatusDto.op_Inequality(NVAPIWrapper.NVAPIGSyncSyncStatusDto,NVAPIWrapper.NVAPIGSyncSyncStatusDto)
+  - NVAPIWrapper.NVAPIGSyncSyncStatusDto.ToNative
   langs:
   - csharp
   - vb
@@ -433,7 +433,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

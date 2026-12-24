@@ -12,10 +12,10 @@ items:
   - NVAPIWrapper.NVAPIMosaicDisplayStatusEntryDto.ErrorFlags
   - NVAPIWrapper.NVAPIMosaicDisplayStatusEntryDto.FromNative(NVAPIWrapper.NV_MOSAIC_DISPLAY_TOPO_STATUS._displays_e__Struct)
   - NVAPIWrapper.NVAPIMosaicDisplayStatusEntryDto.GetHashCode
-  - NVAPIWrapper.NVAPIMosaicDisplayStatusEntryDto.SupportsRotation
-  - NVAPIWrapper.NVAPIMosaicDisplayStatusEntryDto.WarningFlags
   - NVAPIWrapper.NVAPIMosaicDisplayStatusEntryDto.op_Equality(NVAPIWrapper.NVAPIMosaicDisplayStatusEntryDto,NVAPIWrapper.NVAPIMosaicDisplayStatusEntryDto)
   - NVAPIWrapper.NVAPIMosaicDisplayStatusEntryDto.op_Inequality(NVAPIWrapper.NVAPIMosaicDisplayStatusEntryDto,NVAPIWrapper.NVAPIMosaicDisplayStatusEntryDto)
+  - NVAPIWrapper.NVAPIMosaicDisplayStatusEntryDto.SupportsRotation
+  - NVAPIWrapper.NVAPIMosaicDisplayStatusEntryDto.WarningFlags
   langs:
   - csharp
   - vb
@@ -434,7 +434,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

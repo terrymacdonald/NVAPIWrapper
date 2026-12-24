@@ -6,8 +6,8 @@ items:
   parent: NVAPIWrapper
   children:
   - NVAPIWrapper._NV_GPU_SET_ILLUMINATION_PARM_V1.Attribute
-  - NVAPIWrapper._NV_GPU_SET_ILLUMINATION_PARM_V1.Value
   - NVAPIWrapper._NV_GPU_SET_ILLUMINATION_PARM_V1.hPhysicalGpu
+  - NVAPIWrapper._NV_GPU_SET_ILLUMINATION_PARM_V1.Value
   - NVAPIWrapper._NV_GPU_SET_ILLUMINATION_PARM_V1.version
   langs:
   - csharp
@@ -153,7 +153,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -12,9 +12,9 @@ items:
   - NVAPIWrapper.NVAPIGpuEccConfigurationInfoDto.GetHashCode
   - NVAPIWrapper.NVAPIGpuEccConfigurationInfoDto.IsEnabled
   - NVAPIWrapper.NVAPIGpuEccConfigurationInfoDto.IsEnabledByDefault
-  - NVAPIWrapper.NVAPIGpuEccConfigurationInfoDto.ToNative
   - NVAPIWrapper.NVAPIGpuEccConfigurationInfoDto.op_Equality(NVAPIWrapper.NVAPIGpuEccConfigurationInfoDto,NVAPIWrapper.NVAPIGpuEccConfigurationInfoDto)
   - NVAPIWrapper.NVAPIGpuEccConfigurationInfoDto.op_Inequality(NVAPIWrapper.NVAPIGpuEccConfigurationInfoDto,NVAPIWrapper.NVAPIGpuEccConfigurationInfoDto)
+  - NVAPIWrapper.NVAPIGpuEccConfigurationInfoDto.ToNative
   langs:
   - csharp
   - vb
@@ -379,7 +379,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

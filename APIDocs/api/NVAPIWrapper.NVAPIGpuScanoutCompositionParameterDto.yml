@@ -10,10 +10,10 @@ items:
   - NVAPIWrapper.NVAPIGpuScanoutCompositionParameterDto.Equals(NVAPIWrapper.NVAPIGpuScanoutCompositionParameterDto)
   - NVAPIWrapper.NVAPIGpuScanoutCompositionParameterDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIGpuScanoutCompositionParameterDto.GetHashCode
-  - NVAPIWrapper.NVAPIGpuScanoutCompositionParameterDto.Parameter
-  - NVAPIWrapper.NVAPIGpuScanoutCompositionParameterDto.Value
   - NVAPIWrapper.NVAPIGpuScanoutCompositionParameterDto.op_Equality(NVAPIWrapper.NVAPIGpuScanoutCompositionParameterDto,NVAPIWrapper.NVAPIGpuScanoutCompositionParameterDto)
   - NVAPIWrapper.NVAPIGpuScanoutCompositionParameterDto.op_Inequality(NVAPIWrapper.NVAPIGpuScanoutCompositionParameterDto,NVAPIWrapper.NVAPIGpuScanoutCompositionParameterDto)
+  - NVAPIWrapper.NVAPIGpuScanoutCompositionParameterDto.Parameter
+  - NVAPIWrapper.NVAPIGpuScanoutCompositionParameterDto.Value
   langs:
   - csharp
   - vb
@@ -350,7 +350,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

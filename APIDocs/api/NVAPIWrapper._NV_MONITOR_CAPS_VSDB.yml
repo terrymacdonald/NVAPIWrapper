@@ -20,10 +20,10 @@ items:
   - NVAPIWrapper._NV_MONITOR_CAPS_VSDB.hasInterlacedLatencyField
   - NVAPIWrapper._NV_MONITOR_CAPS_VSDB.hasLatencyField
   - NVAPIWrapper._NV_MONITOR_CAPS_VSDB.hasVicEntries
-  - NVAPIWrapper._NV_MONITOR_CAPS_VSDB.hdmi3dLength
-  - NVAPIWrapper._NV_MONITOR_CAPS_VSDB.hdmiVicLength
   - NVAPIWrapper._NV_MONITOR_CAPS_VSDB.hdmi_3d
   - NVAPIWrapper._NV_MONITOR_CAPS_VSDB.hdmi_vic
+  - NVAPIWrapper._NV_MONITOR_CAPS_VSDB.hdmi3dLength
+  - NVAPIWrapper._NV_MONITOR_CAPS_VSDB.hdmiVicLength
   - NVAPIWrapper._NV_MONITOR_CAPS_VSDB.interlacedAudioLatency
   - NVAPIWrapper._NV_MONITOR_CAPS_VSDB.interlacedVideoLatency
   - NVAPIWrapper._NV_MONITOR_CAPS_VSDB.maxTmdsClock
@@ -1121,7 +1121,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

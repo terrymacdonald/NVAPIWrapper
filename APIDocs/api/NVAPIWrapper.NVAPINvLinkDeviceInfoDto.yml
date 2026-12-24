@@ -17,10 +17,10 @@ items:
   - NVAPIWrapper.NVAPINvLinkDeviceInfoDto.FromNative(NVAPIWrapper.NVLINK_DEVICE_INFO_V1)
   - NVAPIWrapper.NVAPINvLinkDeviceInfoDto.Function
   - NVAPIWrapper.NVAPINvLinkDeviceInfoDto.GetHashCode
-  - NVAPIWrapper.NVAPINvLinkDeviceInfoDto.PciDeviceId
-  - NVAPIWrapper.NVAPINvLinkDeviceInfoDto.ToNative
   - NVAPIWrapper.NVAPINvLinkDeviceInfoDto.op_Equality(NVAPIWrapper.NVAPINvLinkDeviceInfoDto,NVAPIWrapper.NVAPINvLinkDeviceInfoDto)
   - NVAPIWrapper.NVAPINvLinkDeviceInfoDto.op_Inequality(NVAPIWrapper.NVAPINvLinkDeviceInfoDto,NVAPIWrapper.NVAPINvLinkDeviceInfoDto)
+  - NVAPIWrapper.NVAPINvLinkDeviceInfoDto.PciDeviceId
+  - NVAPIWrapper.NVAPINvLinkDeviceInfoDto.ToNative
   langs:
   - csharp
   - vb
@@ -573,7 +573,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -15,10 +15,10 @@ items:
   - NVAPIWrapper.NVAPIGSyncCapabilitiesDto.GetHashCode
   - NVAPIWrapper.NVAPIGSyncCapabilitiesDto.IsMulDivSupported
   - NVAPIWrapper.NVAPIGSyncCapabilitiesDto.MaxMulDivValue
-  - NVAPIWrapper.NVAPIGSyncCapabilitiesDto.Revision
-  - NVAPIWrapper.NVAPIGSyncCapabilitiesDto.ToNative
   - NVAPIWrapper.NVAPIGSyncCapabilitiesDto.op_Equality(NVAPIWrapper.NVAPIGSyncCapabilitiesDto,NVAPIWrapper.NVAPIGSyncCapabilitiesDto)
   - NVAPIWrapper.NVAPIGSyncCapabilitiesDto.op_Inequality(NVAPIWrapper.NVAPIGSyncCapabilitiesDto,NVAPIWrapper.NVAPIGSyncCapabilitiesDto)
+  - NVAPIWrapper.NVAPIGSyncCapabilitiesDto.Revision
+  - NVAPIWrapper.NVAPIGSyncCapabilitiesDto.ToNative
   langs:
   - csharp
   - vb
@@ -532,7 +532,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

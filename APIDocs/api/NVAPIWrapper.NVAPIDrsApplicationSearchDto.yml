@@ -10,9 +10,9 @@ items:
   - NVAPIWrapper.NVAPIDrsApplicationSearchDto.Equals(NVAPIWrapper.NVAPIDrsApplicationSearchDto)
   - NVAPIWrapper.NVAPIDrsApplicationSearchDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIDrsApplicationSearchDto.GetHashCode
-  - NVAPIWrapper.NVAPIDrsApplicationSearchDto.Profile
   - NVAPIWrapper.NVAPIDrsApplicationSearchDto.op_Equality(NVAPIWrapper.NVAPIDrsApplicationSearchDto,NVAPIWrapper.NVAPIDrsApplicationSearchDto)
   - NVAPIWrapper.NVAPIDrsApplicationSearchDto.op_Inequality(NVAPIWrapper.NVAPIDrsApplicationSearchDto,NVAPIWrapper.NVAPIDrsApplicationSearchDto)
+  - NVAPIWrapper.NVAPIDrsApplicationSearchDto.Profile
   langs:
   - csharp
   - vb
@@ -332,7 +332,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

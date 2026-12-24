@@ -12,11 +12,11 @@ items:
   - NVAPIWrapper.NVAPIRectDto.FromNative(NVAPIWrapper._NV_RECT)
   - NVAPIWrapper.NVAPIRectDto.GetHashCode
   - NVAPIWrapper.NVAPIRectDto.Left
+  - NVAPIWrapper.NVAPIRectDto.op_Equality(NVAPIWrapper.NVAPIRectDto,NVAPIWrapper.NVAPIRectDto)
+  - NVAPIWrapper.NVAPIRectDto.op_Inequality(NVAPIWrapper.NVAPIRectDto,NVAPIWrapper.NVAPIRectDto)
   - NVAPIWrapper.NVAPIRectDto.Right
   - NVAPIWrapper.NVAPIRectDto.ToNative
   - NVAPIWrapper.NVAPIRectDto.Top
-  - NVAPIWrapper.NVAPIRectDto.op_Equality(NVAPIWrapper.NVAPIRectDto,NVAPIWrapper.NVAPIRectDto)
-  - NVAPIWrapper.NVAPIRectDto.op_Inequality(NVAPIWrapper.NVAPIRectDto,NVAPIWrapper.NVAPIRectDto)
   langs:
   - csharp
   - vb
@@ -466,7 +466,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

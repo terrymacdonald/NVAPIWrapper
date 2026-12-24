@@ -17,13 +17,13 @@ items:
   - NVAPIWrapper.NVAPIChipSetInfoDto.HbSubSystemDeviceId
   - NVAPIWrapper.NVAPIChipSetInfoDto.HbSubSystemVendorId
   - NVAPIWrapper.NVAPIChipSetInfoDto.HbVendorId
+  - NVAPIWrapper.NVAPIChipSetInfoDto.op_Equality(NVAPIWrapper.NVAPIChipSetInfoDto,NVAPIWrapper.NVAPIChipSetInfoDto)
+  - NVAPIWrapper.NVAPIChipSetInfoDto.op_Inequality(NVAPIWrapper.NVAPIChipSetInfoDto,NVAPIWrapper.NVAPIChipSetInfoDto)
   - NVAPIWrapper.NVAPIChipSetInfoDto.SubSystemDeviceId
   - NVAPIWrapper.NVAPIChipSetInfoDto.SubSystemVendorId
   - NVAPIWrapper.NVAPIChipSetInfoDto.SubSystemVendorName
   - NVAPIWrapper.NVAPIChipSetInfoDto.VendorId
   - NVAPIWrapper.NVAPIChipSetInfoDto.VendorName
-  - NVAPIWrapper.NVAPIChipSetInfoDto.op_Equality(NVAPIWrapper.NVAPIChipSetInfoDto,NVAPIWrapper.NVAPIChipSetInfoDto)
-  - NVAPIWrapper.NVAPIChipSetInfoDto.op_Inequality(NVAPIWrapper.NVAPIChipSetInfoDto,NVAPIWrapper.NVAPIChipSetInfoDto)
   langs:
   - csharp
   - vb
@@ -698,7 +698,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

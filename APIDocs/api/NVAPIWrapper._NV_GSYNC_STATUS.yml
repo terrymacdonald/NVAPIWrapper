@@ -6,8 +6,8 @@ items:
   parent: NVAPIWrapper
   children:
   - NVAPIWrapper._NV_GSYNC_STATUS.bIsStereoSynced
-  - NVAPIWrapper._NV_GSYNC_STATUS.bIsSyncSignalAvailable
   - NVAPIWrapper._NV_GSYNC_STATUS.bIsSynced
+  - NVAPIWrapper._NV_GSYNC_STATUS.bIsSyncSignalAvailable
   - NVAPIWrapper._NV_GSYNC_STATUS.version
   langs:
   - csharp
@@ -153,7 +153,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

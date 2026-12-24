@@ -5,14 +5,14 @@ items:
   id: _NV_GSYNC_STATUS_PARAMS_V2
   parent: NVAPIWrapper
   children:
-  - NVAPIWrapper._NV_GSYNC_STATUS_PARAMS_V2.RJ45_Ethernet
-  - NVAPIWrapper._NV_GSYNC_STATUS_PARAMS_V2.RJ45_IO
   - NVAPIWrapper._NV_GSYNC_STATUS_PARAMS_V2._bitfield
   - NVAPIWrapper._NV_GSYNC_STATUS_PARAMS_V2.bHouseSync
   - NVAPIWrapper._NV_GSYNC_STATUS_PARAMS_V2.bInternalSlave
   - NVAPIWrapper._NV_GSYNC_STATUS_PARAMS_V2.houseSyncIncoming
   - NVAPIWrapper._NV_GSYNC_STATUS_PARAMS_V2.refreshRate
   - NVAPIWrapper._NV_GSYNC_STATUS_PARAMS_V2.reserved
+  - NVAPIWrapper._NV_GSYNC_STATUS_PARAMS_V2.RJ45_Ethernet
+  - NVAPIWrapper._NV_GSYNC_STATUS_PARAMS_V2.RJ45_IO
   - NVAPIWrapper._NV_GSYNC_STATUS_PARAMS_V2.version
   langs:
   - csharp
@@ -301,7 +301,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

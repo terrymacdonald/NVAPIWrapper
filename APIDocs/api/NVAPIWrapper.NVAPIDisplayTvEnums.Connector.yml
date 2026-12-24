@@ -28,8 +28,8 @@ items:
   - NVAPIWrapper.NVAPIDisplayTvEnums.Connector.TvCompositeScartOnEiaj4120
   - NVAPIWrapper.NVAPIDisplayTvEnums.Connector.TvHdtvComponent
   - NVAPIWrapper.NVAPIDisplayTvEnums.Connector.TvHdtvEiaj4120
-  - NVAPIWrapper.NVAPIDisplayTvEnums.Connector.TvSVideo
   - NVAPIWrapper.NVAPIDisplayTvEnums.Connector.TvScart
+  - NVAPIWrapper.NVAPIDisplayTvEnums.Connector.TvSVideo
   - NVAPIWrapper.NVAPIDisplayTvEnums.Connector.Unknown
   - NVAPIWrapper.NVAPIDisplayTvEnums.Connector.UsbC
   - NVAPIWrapper.NVAPIDisplayTvEnums.Connector.Vga15Pin
@@ -853,7 +853,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

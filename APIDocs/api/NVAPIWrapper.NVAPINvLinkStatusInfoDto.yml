@@ -26,6 +26,8 @@ items:
   - NVAPIWrapper.NVAPINvLinkStatusInfoDto.NvlinkRefClkSpeedMhz
   - NVAPIWrapper.NVAPINvLinkStatusInfoDto.NvlinkRefClkType
   - NVAPIWrapper.NVAPINvLinkStatusInfoDto.NvlinkVersion
+  - NVAPIWrapper.NVAPINvLinkStatusInfoDto.op_Equality(NVAPIWrapper.NVAPINvLinkStatusInfoDto,NVAPIWrapper.NVAPINvLinkStatusInfoDto)
+  - NVAPIWrapper.NVAPINvLinkStatusInfoDto.op_Inequality(NVAPIWrapper.NVAPINvLinkStatusInfoDto,NVAPIWrapper.NVAPINvLinkStatusInfoDto)
   - NVAPIWrapper.NVAPINvLinkStatusInfoDto.PhyType
   - NVAPIWrapper.NVAPINvLinkStatusInfoDto.PhyVersion
   - NVAPIWrapper.NVAPINvLinkStatusInfoDto.RemoteDeviceInfo
@@ -36,8 +38,6 @@ items:
   - NVAPIWrapper.NVAPINvLinkStatusInfoDto.SubLinkWidth
   - NVAPIWrapper.NVAPINvLinkStatusInfoDto.ToNative
   - NVAPIWrapper.NVAPINvLinkStatusInfoDto.TxSublinkStatus
-  - NVAPIWrapper.NVAPINvLinkStatusInfoDto.op_Equality(NVAPIWrapper.NVAPINvLinkStatusInfoDto,NVAPIWrapper.NVAPINvLinkStatusInfoDto)
-  - NVAPIWrapper.NVAPINvLinkStatusInfoDto.op_Inequality(NVAPIWrapper.NVAPINvLinkStatusInfoDto,NVAPIWrapper.NVAPINvLinkStatusInfoDto)
   langs:
   - csharp
   - vb
@@ -1117,7 +1117,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

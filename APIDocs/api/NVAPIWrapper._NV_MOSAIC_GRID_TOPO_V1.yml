@@ -11,8 +11,8 @@ items:
   - NVAPIWrapper._NV_MOSAIC_GRID_TOPO_V1.baseMosaic
   - NVAPIWrapper._NV_MOSAIC_GRID_TOPO_V1.columns
   - NVAPIWrapper._NV_MOSAIC_GRID_TOPO_V1.displayCount
-  - NVAPIWrapper._NV_MOSAIC_GRID_TOPO_V1.displaySettings
   - NVAPIWrapper._NV_MOSAIC_GRID_TOPO_V1.displays
+  - NVAPIWrapper._NV_MOSAIC_GRID_TOPO_V1.displaySettings
   - NVAPIWrapper._NV_MOSAIC_GRID_TOPO_V1.driverReloadAllowed
   - NVAPIWrapper._NV_MOSAIC_GRID_TOPO_V1.immersiveGaming
   - NVAPIWrapper._NV_MOSAIC_GRID_TOPO_V1.reserved
@@ -425,7 +425,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

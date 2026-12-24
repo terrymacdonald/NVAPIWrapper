@@ -12,10 +12,10 @@ items:
   - NVAPIWrapper.NVAPIGpuIllumDeviceInfoDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIGpuIllumDeviceInfoDto.FromNative(NVAPIWrapper._NV_GPU_CLIENT_ILLUM_DEVICE_INFO_V1)
   - NVAPIWrapper.NVAPIGpuIllumDeviceInfoDto.GetHashCode
-  - NVAPIWrapper.NVAPIGpuIllumDeviceInfoDto.ToNative
-  - NVAPIWrapper.NVAPIGpuIllumDeviceInfoDto.Type
   - NVAPIWrapper.NVAPIGpuIllumDeviceInfoDto.op_Equality(NVAPIWrapper.NVAPIGpuIllumDeviceInfoDto,NVAPIWrapper.NVAPIGpuIllumDeviceInfoDto)
   - NVAPIWrapper.NVAPIGpuIllumDeviceInfoDto.op_Inequality(NVAPIWrapper.NVAPIGpuIllumDeviceInfoDto,NVAPIWrapper.NVAPIGpuIllumDeviceInfoDto)
+  - NVAPIWrapper.NVAPIGpuIllumDeviceInfoDto.ToNative
+  - NVAPIWrapper.NVAPIGpuIllumDeviceInfoDto.Type
   langs:
   - csharp
   - vb
@@ -434,7 +434,6 @@ references:
   fullName: NVAPIWrapper._NV_GPU_CLIENT_ILLUM_DEVICE_INFO_V1
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

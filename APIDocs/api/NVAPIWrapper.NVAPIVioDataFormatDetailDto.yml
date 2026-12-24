@@ -11,10 +11,10 @@ items:
   - NVAPIWrapper.NVAPIVioDataFormatDetailDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIVioDataFormatDetailDto.FromNative(NVAPIWrapper._NVVIODATAFORMATDETAIL)
   - NVAPIWrapper.NVAPIVioDataFormatDetailDto.GetHashCode
-  - NVAPIWrapper.NVAPIVioDataFormatDetailDto.ToNative
-  - NVAPIWrapper.NVAPIVioDataFormatDetailDto.VioCaps
   - NVAPIWrapper.NVAPIVioDataFormatDetailDto.op_Equality(NVAPIWrapper.NVAPIVioDataFormatDetailDto,NVAPIWrapper.NVAPIVioDataFormatDetailDto)
   - NVAPIWrapper.NVAPIVioDataFormatDetailDto.op_Inequality(NVAPIWrapper.NVAPIVioDataFormatDetailDto,NVAPIWrapper.NVAPIVioDataFormatDetailDto)
+  - NVAPIWrapper.NVAPIVioDataFormatDetailDto.ToNative
+  - NVAPIWrapper.NVAPIVioDataFormatDetailDto.VioCaps
   langs:
   - csharp
   - vb
@@ -379,7 +379,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

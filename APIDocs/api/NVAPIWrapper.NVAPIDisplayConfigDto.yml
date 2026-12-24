@@ -10,9 +10,9 @@ items:
   - NVAPIWrapper.NVAPIDisplayConfigDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIDisplayConfigDto.FromNative(System.UInt32,NVAPIWrapper._NV_DISPLAYCONFIG_PATH_INFO*)
   - NVAPIWrapper.NVAPIDisplayConfigDto.GetHashCode
-  - NVAPIWrapper.NVAPIDisplayConfigDto.Paths
   - NVAPIWrapper.NVAPIDisplayConfigDto.op_Equality(NVAPIWrapper.NVAPIDisplayConfigDto,NVAPIWrapper.NVAPIDisplayConfigDto)
   - NVAPIWrapper.NVAPIDisplayConfigDto.op_Inequality(NVAPIWrapper.NVAPIDisplayConfigDto,NVAPIWrapper.NVAPIDisplayConfigDto)
+  - NVAPIWrapper.NVAPIDisplayConfigDto.Paths
   langs:
   - csharp
   - vb
@@ -337,7 +337,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

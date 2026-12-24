@@ -75996,6 +75996,12 @@ references:
   commentId: F:NVAPIWrapper._NVDRS_SETTING_TYPE.NVDRS_DWORD_TYPE
   fullName: NVAPIWrapper._NVDRS_SETTING_TYPE.NVDRS_DWORD_TYPE
   nameWithType: _NVDRS_SETTING_TYPE.NVDRS_DWORD_TYPE
+- uid: NVAPIWrapper._NVDRS_SETTING_TYPE.NVDRS_FLOAT_TYPE
+  name: NVDRS_FLOAT_TYPE
+  href: api/NVAPIWrapper._NVDRS_SETTING_TYPE.html#NVAPIWrapper__NVDRS_SETTING_TYPE_NVDRS_FLOAT_TYPE
+  commentId: F:NVAPIWrapper._NVDRS_SETTING_TYPE.NVDRS_FLOAT_TYPE
+  fullName: NVAPIWrapper._NVDRS_SETTING_TYPE.NVDRS_FLOAT_TYPE
+  nameWithType: _NVDRS_SETTING_TYPE.NVDRS_FLOAT_TYPE
 - uid: NVAPIWrapper._NVDRS_SETTING_TYPE.NVDRS_QWORD_TYPE
   name: NVDRS_QWORD_TYPE
   href: api/NVAPIWrapper._NVDRS_SETTING_TYPE.html#NVAPIWrapper__NVDRS_SETTING_TYPE_NVDRS_QWORD_TYPE
@@ -76056,6 +76062,12 @@ references:
   commentId: F:NVAPIWrapper._NVDRS_SETTING_V1._Anonymous1_e__Union.binaryPredefinedValue
   fullName: NVAPIWrapper._NVDRS_SETTING_V1._Anonymous1_e__Union.binaryPredefinedValue
   nameWithType: _NVDRS_SETTING_V1._Anonymous1_e__Union.binaryPredefinedValue
+- uid: NVAPIWrapper._NVDRS_SETTING_V1._Anonymous1_e__Union.f32PredefinedValue
+  name: f32PredefinedValue
+  href: api/NVAPIWrapper._NVDRS_SETTING_V1._Anonymous1_e__Union.html#NVAPIWrapper__NVDRS_SETTING_V1__Anonymous1_e__Union_f32PredefinedValue
+  commentId: F:NVAPIWrapper._NVDRS_SETTING_V1._Anonymous1_e__Union.f32PredefinedValue
+  fullName: NVAPIWrapper._NVDRS_SETTING_V1._Anonymous1_e__Union.f32PredefinedValue
+  nameWithType: _NVDRS_SETTING_V1._Anonymous1_e__Union.f32PredefinedValue
 - uid: NVAPIWrapper._NVDRS_SETTING_V1._Anonymous1_e__Union.u32PredefinedValue
   name: u32PredefinedValue
   href: api/NVAPIWrapper._NVDRS_SETTING_V1._Anonymous1_e__Union.html#NVAPIWrapper__NVDRS_SETTING_V1__Anonymous1_e__Union_u32PredefinedValue
@@ -76098,6 +76110,12 @@ references:
   commentId: F:NVAPIWrapper._NVDRS_SETTING_V1._Anonymous2_e__Union.binaryCurrentValue
   fullName: NVAPIWrapper._NVDRS_SETTING_V1._Anonymous2_e__Union.binaryCurrentValue
   nameWithType: _NVDRS_SETTING_V1._Anonymous2_e__Union.binaryCurrentValue
+- uid: NVAPIWrapper._NVDRS_SETTING_V1._Anonymous2_e__Union.f32CurrentValue
+  name: f32CurrentValue
+  href: api/NVAPIWrapper._NVDRS_SETTING_V1._Anonymous2_e__Union.html#NVAPIWrapper__NVDRS_SETTING_V1__Anonymous2_e__Union_f32CurrentValue
+  commentId: F:NVAPIWrapper._NVDRS_SETTING_V1._Anonymous2_e__Union.f32CurrentValue
+  fullName: NVAPIWrapper._NVDRS_SETTING_V1._Anonymous2_e__Union.f32CurrentValue
+  nameWithType: _NVDRS_SETTING_V1._Anonymous2_e__Union.f32CurrentValue
 - uid: NVAPIWrapper._NVDRS_SETTING_V1._Anonymous2_e__Union.u32CurrentValue
   name: u32CurrentValue
   href: api/NVAPIWrapper._NVDRS_SETTING_V1._Anonymous2_e__Union.html#NVAPIWrapper__NVDRS_SETTING_V1__Anonymous2_e__Union_u32CurrentValue
@@ -76154,6 +76172,32 @@ references:
   isSpec: "True"
   fullName: NVAPIWrapper._NVDRS_SETTING_V1.binaryPredefinedValue
   nameWithType: _NVDRS_SETTING_V1.binaryPredefinedValue
+- uid: NVAPIWrapper._NVDRS_SETTING_V1.f32CurrentValue
+  name: f32CurrentValue
+  href: api/NVAPIWrapper._NVDRS_SETTING_V1.html#NVAPIWrapper__NVDRS_SETTING_V1_f32CurrentValue
+  commentId: P:NVAPIWrapper._NVDRS_SETTING_V1.f32CurrentValue
+  fullName: NVAPIWrapper._NVDRS_SETTING_V1.f32CurrentValue
+  nameWithType: _NVDRS_SETTING_V1.f32CurrentValue
+- uid: NVAPIWrapper._NVDRS_SETTING_V1.f32CurrentValue*
+  name: f32CurrentValue
+  href: api/NVAPIWrapper._NVDRS_SETTING_V1.html#NVAPIWrapper__NVDRS_SETTING_V1_f32CurrentValue_
+  commentId: Overload:NVAPIWrapper._NVDRS_SETTING_V1.f32CurrentValue
+  isSpec: "True"
+  fullName: NVAPIWrapper._NVDRS_SETTING_V1.f32CurrentValue
+  nameWithType: _NVDRS_SETTING_V1.f32CurrentValue
+- uid: NVAPIWrapper._NVDRS_SETTING_V1.f32PredefinedValue
+  name: f32PredefinedValue
+  href: api/NVAPIWrapper._NVDRS_SETTING_V1.html#NVAPIWrapper__NVDRS_SETTING_V1_f32PredefinedValue
+  commentId: P:NVAPIWrapper._NVDRS_SETTING_V1.f32PredefinedValue
+  fullName: NVAPIWrapper._NVDRS_SETTING_V1.f32PredefinedValue
+  nameWithType: _NVDRS_SETTING_V1.f32PredefinedValue
+- uid: NVAPIWrapper._NVDRS_SETTING_V1.f32PredefinedValue*
+  name: f32PredefinedValue
+  href: api/NVAPIWrapper._NVDRS_SETTING_V1.html#NVAPIWrapper__NVDRS_SETTING_V1_f32PredefinedValue_
+  commentId: Overload:NVAPIWrapper._NVDRS_SETTING_V1.f32PredefinedValue
+  isSpec: "True"
+  fullName: NVAPIWrapper._NVDRS_SETTING_V1.f32PredefinedValue
+  nameWithType: _NVDRS_SETTING_V1.f32PredefinedValue
 - uid: NVAPIWrapper._NVDRS_SETTING_V1.isCurrentPredefined
   name: isCurrentPredefined
   href: api/NVAPIWrapper._NVDRS_SETTING_V1.html#NVAPIWrapper__NVDRS_SETTING_V1_isCurrentPredefined
@@ -76310,6 +76354,12 @@ references:
   commentId: F:NVAPIWrapper._NVDRS_SETTING_VALUES._Anonymous_e__Union.binaryDefaultValue
   fullName: NVAPIWrapper._NVDRS_SETTING_VALUES._Anonymous_e__Union.binaryDefaultValue
   nameWithType: _NVDRS_SETTING_VALUES._Anonymous_e__Union.binaryDefaultValue
+- uid: NVAPIWrapper._NVDRS_SETTING_VALUES._Anonymous_e__Union.f32DefaultValue
+  name: f32DefaultValue
+  href: api/NVAPIWrapper._NVDRS_SETTING_VALUES._Anonymous_e__Union.html#NVAPIWrapper__NVDRS_SETTING_VALUES__Anonymous_e__Union_f32DefaultValue
+  commentId: F:NVAPIWrapper._NVDRS_SETTING_VALUES._Anonymous_e__Union.f32DefaultValue
+  fullName: NVAPIWrapper._NVDRS_SETTING_VALUES._Anonymous_e__Union.f32DefaultValue
+  nameWithType: _NVDRS_SETTING_VALUES._Anonymous_e__Union.f32DefaultValue
 - uid: NVAPIWrapper._NVDRS_SETTING_VALUES._Anonymous_e__Union.u32DefaultValue
   name: u32DefaultValue
   href: api/NVAPIWrapper._NVDRS_SETTING_VALUES._Anonymous_e__Union.html#NVAPIWrapper__NVDRS_SETTING_VALUES__Anonymous_e__Union_u32DefaultValue
@@ -76364,6 +76414,12 @@ references:
   commentId: F:NVAPIWrapper._NVDRS_SETTING_VALUES._settingValues_e__Union.binaryValue
   fullName: NVAPIWrapper._NVDRS_SETTING_VALUES._settingValues_e__Union.binaryValue
   nameWithType: _NVDRS_SETTING_VALUES._settingValues_e__Union.binaryValue
+- uid: NVAPIWrapper._NVDRS_SETTING_VALUES._settingValues_e__Union.f32Value
+  name: f32Value
+  href: api/NVAPIWrapper._NVDRS_SETTING_VALUES._settingValues_e__Union.html#NVAPIWrapper__NVDRS_SETTING_VALUES__settingValues_e__Union_f32Value
+  commentId: F:NVAPIWrapper._NVDRS_SETTING_VALUES._settingValues_e__Union.f32Value
+  fullName: NVAPIWrapper._NVDRS_SETTING_VALUES._settingValues_e__Union.f32Value
+  nameWithType: _NVDRS_SETTING_VALUES._settingValues_e__Union.f32Value
 - uid: NVAPIWrapper._NVDRS_SETTING_VALUES._settingValues_e__Union.u32Value
   name: u32Value
   href: api/NVAPIWrapper._NVDRS_SETTING_VALUES._settingValues_e__Union.html#NVAPIWrapper__NVDRS_SETTING_VALUES__settingValues_e__Union_u32Value
@@ -76395,6 +76451,19 @@ references:
   isSpec: "True"
   fullName: NVAPIWrapper._NVDRS_SETTING_VALUES.binaryDefaultValue
   nameWithType: _NVDRS_SETTING_VALUES.binaryDefaultValue
+- uid: NVAPIWrapper._NVDRS_SETTING_VALUES.f32DefaultValue
+  name: f32DefaultValue
+  href: api/NVAPIWrapper._NVDRS_SETTING_VALUES.html#NVAPIWrapper__NVDRS_SETTING_VALUES_f32DefaultValue
+  commentId: P:NVAPIWrapper._NVDRS_SETTING_VALUES.f32DefaultValue
+  fullName: NVAPIWrapper._NVDRS_SETTING_VALUES.f32DefaultValue
+  nameWithType: _NVDRS_SETTING_VALUES.f32DefaultValue
+- uid: NVAPIWrapper._NVDRS_SETTING_VALUES.f32DefaultValue*
+  name: f32DefaultValue
+  href: api/NVAPIWrapper._NVDRS_SETTING_VALUES.html#NVAPIWrapper__NVDRS_SETTING_VALUES_f32DefaultValue_
+  commentId: Overload:NVAPIWrapper._NVDRS_SETTING_VALUES.f32DefaultValue
+  isSpec: "True"
+  fullName: NVAPIWrapper._NVDRS_SETTING_VALUES.f32DefaultValue
+  nameWithType: _NVDRS_SETTING_VALUES.f32DefaultValue
 - uid: NVAPIWrapper._NVDRS_SETTING_VALUES.numSettingValues
   name: numSettingValues
   href: api/NVAPIWrapper._NVDRS_SETTING_VALUES.html#NVAPIWrapper__NVDRS_SETTING_VALUES_numSettingValues

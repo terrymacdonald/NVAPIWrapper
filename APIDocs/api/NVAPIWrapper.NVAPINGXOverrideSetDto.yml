@@ -11,9 +11,9 @@ items:
   - NVAPIWrapper.NVAPINGXOverrideSetDto.Feature
   - NVAPIWrapper.NVAPINGXOverrideSetDto.FeedbackMask
   - NVAPIWrapper.NVAPINGXOverrideSetDto.GetHashCode
-  - NVAPIWrapper.NVAPINGXOverrideSetDto.ProcessId
   - NVAPIWrapper.NVAPINGXOverrideSetDto.op_Equality(NVAPIWrapper.NVAPINGXOverrideSetDto,NVAPIWrapper.NVAPINGXOverrideSetDto)
   - NVAPIWrapper.NVAPINGXOverrideSetDto.op_Inequality(NVAPIWrapper.NVAPINGXOverrideSetDto,NVAPIWrapper.NVAPINGXOverrideSetDto)
+  - NVAPIWrapper.NVAPINGXOverrideSetDto.ProcessId
   langs:
   - csharp
   - vb
@@ -368,7 +368,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

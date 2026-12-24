@@ -15,10 +15,10 @@ items:
   - NVAPIWrapper.NVAPIDrsProfileDto.IsPredefined
   - NVAPIWrapper.NVAPIDrsProfileDto.NumOfApps
   - NVAPIWrapper.NVAPIDrsProfileDto.NumOfSettings
-  - NVAPIWrapper.NVAPIDrsProfileDto.ProfileName
-  - NVAPIWrapper.NVAPIDrsProfileDto.ToNative
   - NVAPIWrapper.NVAPIDrsProfileDto.op_Equality(NVAPIWrapper.NVAPIDrsProfileDto,NVAPIWrapper.NVAPIDrsProfileDto)
   - NVAPIWrapper.NVAPIDrsProfileDto.op_Inequality(NVAPIWrapper.NVAPIDrsProfileDto,NVAPIWrapper.NVAPIDrsProfileDto)
+  - NVAPIWrapper.NVAPIDrsProfileDto.ProfileName
+  - NVAPIWrapper.NVAPIDrsProfileDto.ToNative
   langs:
   - csharp
   - vb
@@ -541,7 +541,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

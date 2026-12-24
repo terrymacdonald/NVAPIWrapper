@@ -11,12 +11,12 @@ items:
   - NVAPIWrapper.NVAPISBoxDto.FromNative(NVAPIWrapper.NvSBox)
   - NVAPIWrapper.NVAPISBoxDto.GetHashCode
   - NVAPIWrapper.NVAPISBoxDto.Height
+  - NVAPIWrapper.NVAPISBoxDto.op_Equality(NVAPIWrapper.NVAPISBoxDto,NVAPIWrapper.NVAPISBoxDto)
+  - NVAPIWrapper.NVAPISBoxDto.op_Inequality(NVAPIWrapper.NVAPISBoxDto,NVAPIWrapper.NVAPISBoxDto)
   - NVAPIWrapper.NVAPISBoxDto.ToNative
   - NVAPIWrapper.NVAPISBoxDto.Width
   - NVAPIWrapper.NVAPISBoxDto.X
   - NVAPIWrapper.NVAPISBoxDto.Y
-  - NVAPIWrapper.NVAPISBoxDto.op_Equality(NVAPIWrapper.NVAPISBoxDto,NVAPIWrapper.NVAPISBoxDto)
-  - NVAPIWrapper.NVAPISBoxDto.op_Inequality(NVAPIWrapper.NVAPISBoxDto,NVAPIWrapper.NVAPISBoxDto)
   langs:
   - csharp
   - vb
@@ -443,7 +443,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

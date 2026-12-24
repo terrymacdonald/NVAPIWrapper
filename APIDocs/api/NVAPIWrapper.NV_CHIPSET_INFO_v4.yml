@@ -5,12 +5,12 @@ items:
   id: NV_CHIPSET_INFO_v4
   parent: NVAPIWrapper
   children:
+  - NVAPIWrapper.NV_CHIPSET_INFO_v4.deviceId
+  - NVAPIWrapper.NV_CHIPSET_INFO_v4.flags
   - NVAPIWrapper.NV_CHIPSET_INFO_v4.HBdeviceId
   - NVAPIWrapper.NV_CHIPSET_INFO_v4.HBsubSysDeviceId
   - NVAPIWrapper.NV_CHIPSET_INFO_v4.HBsubSysVendorId
   - NVAPIWrapper.NV_CHIPSET_INFO_v4.HBvendorId
-  - NVAPIWrapper.NV_CHIPSET_INFO_v4.deviceId
-  - NVAPIWrapper.NV_CHIPSET_INFO_v4.flags
   - NVAPIWrapper.NV_CHIPSET_INFO_v4.subSysDeviceId
   - NVAPIWrapper.NV_CHIPSET_INFO_v4.subSysVendorId
   - NVAPIWrapper.NV_CHIPSET_INFO_v4.szChipsetName
@@ -414,7 +414,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

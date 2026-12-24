@@ -11,9 +11,9 @@ items:
   - NVAPIWrapper.NVAPIPreferredStereoDisplayDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIPreferredStereoDisplayDto.FromNative(NVAPIWrapper.NV_GET_PREFERRED_STEREO_DISPLAY_V1)
   - NVAPIWrapper.NVAPIPreferredStereoDisplayDto.GetHashCode
-  - NVAPIWrapper.NVAPIPreferredStereoDisplayDto.ToNative
   - NVAPIWrapper.NVAPIPreferredStereoDisplayDto.op_Equality(NVAPIWrapper.NVAPIPreferredStereoDisplayDto,NVAPIWrapper.NVAPIPreferredStereoDisplayDto)
   - NVAPIWrapper.NVAPIPreferredStereoDisplayDto.op_Inequality(NVAPIWrapper.NVAPIPreferredStereoDisplayDto,NVAPIWrapper.NVAPIPreferredStereoDisplayDto)
+  - NVAPIWrapper.NVAPIPreferredStereoDisplayDto.ToNative
   langs:
   - csharp
   - vb
@@ -362,7 +362,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

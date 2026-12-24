@@ -12,12 +12,12 @@ items:
   - NVAPIWrapper.NVAPIMosaicGpuLayoutCellDto.FromNative(NVAPIWrapper.NVAPIApiHelper,NVAPIWrapper.NV_MOSAIC_GPU_LAYOUT_CELL)
   - NVAPIWrapper.NVAPIMosaicGpuLayoutCellDto.GetHashCode
   - NVAPIWrapper.NVAPIMosaicGpuLayoutCellDto.HasPhysicalGpu
+  - NVAPIWrapper.NVAPIMosaicGpuLayoutCellDto.op_Equality(NVAPIWrapper.NVAPIMosaicGpuLayoutCellDto,NVAPIWrapper.NVAPIMosaicGpuLayoutCellDto)
+  - NVAPIWrapper.NVAPIMosaicGpuLayoutCellDto.op_Inequality(NVAPIWrapper.NVAPIMosaicGpuLayoutCellDto,NVAPIWrapper.NVAPIMosaicGpuLayoutCellDto)
   - NVAPIWrapper.NVAPIMosaicGpuLayoutCellDto.OverlapX
   - NVAPIWrapper.NVAPIMosaicGpuLayoutCellDto.OverlapY
   - NVAPIWrapper.NVAPIMosaicGpuLayoutCellDto.PhysicalGpuHandleValue
   - NVAPIWrapper.NVAPIMosaicGpuLayoutCellDto.ToNative
-  - NVAPIWrapper.NVAPIMosaicGpuLayoutCellDto.op_Equality(NVAPIWrapper.NVAPIMosaicGpuLayoutCellDto,NVAPIWrapper.NVAPIMosaicGpuLayoutCellDto)
-  - NVAPIWrapper.NVAPIMosaicGpuLayoutCellDto.op_Inequality(NVAPIWrapper.NVAPIMosaicGpuLayoutCellDto,NVAPIWrapper.NVAPIMosaicGpuLayoutCellDto)
   langs:
   - csharp
   - vb
@@ -503,7 +503,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

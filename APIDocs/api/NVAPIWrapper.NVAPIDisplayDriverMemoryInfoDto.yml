@@ -15,11 +15,11 @@ items:
   - NVAPIWrapper.NVAPIDisplayDriverMemoryInfoDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIDisplayDriverMemoryInfoDto.FromNative(NVAPIWrapper.NV_DISPLAY_DRIVER_MEMORY_INFO_V3)
   - NVAPIWrapper.NVAPIDisplayDriverMemoryInfoDto.GetHashCode
+  - NVAPIWrapper.NVAPIDisplayDriverMemoryInfoDto.op_Equality(NVAPIWrapper.NVAPIDisplayDriverMemoryInfoDto,NVAPIWrapper.NVAPIDisplayDriverMemoryInfoDto)
+  - NVAPIWrapper.NVAPIDisplayDriverMemoryInfoDto.op_Inequality(NVAPIWrapper.NVAPIDisplayDriverMemoryInfoDto,NVAPIWrapper.NVAPIDisplayDriverMemoryInfoDto)
   - NVAPIWrapper.NVAPIDisplayDriverMemoryInfoDto.SharedSystemMemoryKb
   - NVAPIWrapper.NVAPIDisplayDriverMemoryInfoDto.SystemVideoMemoryKb
   - NVAPIWrapper.NVAPIDisplayDriverMemoryInfoDto.ToNative
-  - NVAPIWrapper.NVAPIDisplayDriverMemoryInfoDto.op_Equality(NVAPIWrapper.NVAPIDisplayDriverMemoryInfoDto,NVAPIWrapper.NVAPIDisplayDriverMemoryInfoDto)
-  - NVAPIWrapper.NVAPIDisplayDriverMemoryInfoDto.op_Inequality(NVAPIWrapper.NVAPIDisplayDriverMemoryInfoDto,NVAPIWrapper.NVAPIDisplayDriverMemoryInfoDto)
   langs:
   - csharp
   - vb
@@ -539,7 +539,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

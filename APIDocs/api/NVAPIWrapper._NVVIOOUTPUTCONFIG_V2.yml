@@ -7,14 +7,14 @@ items:
   children:
   - NVAPIWrapper._NVVIOOUTPUTCONFIG_V2.ancParityComputation
   - NVAPIWrapper._NVVIOOUTPUTCONFIG_V2.colorConversion
-  - NVAPIWrapper._NVVIOOUTPUTCONFIG_V2.compRange
   - NVAPIWrapper._NVVIOOUTPUTCONFIG_V2.compositeSyncType
   - NVAPIWrapper._NVVIOOUTPUTCONFIG_V2.compositeTerminate
+  - NVAPIWrapper._NVVIOOUTPUTCONFIG_V2.compRange
   - NVAPIWrapper._NVVIOOUTPUTCONFIG_V2.cscOverride
   - NVAPIWrapper._NVVIOOUTPUTCONFIG_V2.dataFormat
   - NVAPIWrapper._NVVIOOUTPUTCONFIG_V2.enable422Filter
-  - NVAPIWrapper._NVVIOOUTPUTCONFIG_V2.enableANCTimeCodeGeneration
   - NVAPIWrapper._NVVIOOUTPUTCONFIG_V2.enableAlphaKeyComposite
+  - NVAPIWrapper._NVVIOOUTPUTCONFIG_V2.enableANCTimeCodeGeneration
   - NVAPIWrapper._NVVIOOUTPUTCONFIG_V2.enableComposite
   - NVAPIWrapper._NVVIOOUTPUTCONFIG_V2.enableDataIntegrityCheck
   - NVAPIWrapper._NVVIOOUTPUTCONFIG_V2.enableFullColorRange
@@ -762,7 +762,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

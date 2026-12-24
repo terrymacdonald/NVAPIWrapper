@@ -18,9 +18,9 @@ items:
   - NVAPIWrapper.NVAPIDisplayDriverInfoDto.IsNvidiaRtxNewFeatureBranchPackage
   - NVAPIWrapper.NVAPIDisplayDriverInfoDto.IsNvidiaRtxProductionBranchPackage
   - NVAPIWrapper.NVAPIDisplayDriverInfoDto.IsNvidiaStudioPackage
-  - NVAPIWrapper.NVAPIDisplayDriverInfoDto.ReservedEx
   - NVAPIWrapper.NVAPIDisplayDriverInfoDto.op_Equality(NVAPIWrapper.NVAPIDisplayDriverInfoDto,NVAPIWrapper.NVAPIDisplayDriverInfoDto)
   - NVAPIWrapper.NVAPIDisplayDriverInfoDto.op_Inequality(NVAPIWrapper.NVAPIDisplayDriverInfoDto,NVAPIWrapper.NVAPIDisplayDriverInfoDto)
+  - NVAPIWrapper.NVAPIDisplayDriverInfoDto.ReservedEx
   langs:
   - csharp
   - vb
@@ -599,7 +599,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

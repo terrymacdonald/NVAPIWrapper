@@ -14,9 +14,9 @@ items:
   - NVAPIWrapper.NVAPIGSyncDelayDto.MinPixels
   - NVAPIWrapper.NVAPIGSyncDelayDto.NumLines
   - NVAPIWrapper.NVAPIGSyncDelayDto.NumPixels
-  - NVAPIWrapper.NVAPIGSyncDelayDto.ToNative
   - NVAPIWrapper.NVAPIGSyncDelayDto.op_Equality(NVAPIWrapper.NVAPIGSyncDelayDto,NVAPIWrapper.NVAPIGSyncDelayDto)
   - NVAPIWrapper.NVAPIGSyncDelayDto.op_Inequality(NVAPIWrapper.NVAPIGSyncDelayDto,NVAPIWrapper.NVAPIGSyncDelayDto)
+  - NVAPIWrapper.NVAPIGSyncDelayDto.ToNative
   langs:
   - csharp
   - vb
@@ -466,7 +466,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -11,10 +11,10 @@ items:
   - NVAPIWrapper.NVAPIGpuDynamicPstatesInfoExDto.Flags
   - NVAPIWrapper.NVAPIGpuDynamicPstatesInfoExDto.FromNative(NVAPIWrapper.NV_GPU_DYNAMIC_PSTATES_INFO_EX)
   - NVAPIWrapper.NVAPIGpuDynamicPstatesInfoExDto.GetHashCode
-  - NVAPIWrapper.NVAPIGpuDynamicPstatesInfoExDto.ToNative
-  - NVAPIWrapper.NVAPIGpuDynamicPstatesInfoExDto.Utilization
   - NVAPIWrapper.NVAPIGpuDynamicPstatesInfoExDto.op_Equality(NVAPIWrapper.NVAPIGpuDynamicPstatesInfoExDto,NVAPIWrapper.NVAPIGpuDynamicPstatesInfoExDto)
   - NVAPIWrapper.NVAPIGpuDynamicPstatesInfoExDto.op_Inequality(NVAPIWrapper.NVAPIGpuDynamicPstatesInfoExDto,NVAPIWrapper.NVAPIGpuDynamicPstatesInfoExDto)
+  - NVAPIWrapper.NVAPIGpuDynamicPstatesInfoExDto.ToNative
+  - NVAPIWrapper.NVAPIGpuDynamicPstatesInfoExDto.Utilization
   langs:
   - csharp
   - vb
@@ -381,7 +381,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

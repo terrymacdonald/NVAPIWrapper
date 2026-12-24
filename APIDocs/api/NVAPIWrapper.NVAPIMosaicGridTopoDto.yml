@@ -10,19 +10,19 @@ items:
   - NVAPIWrapper.NVAPIMosaicGridTopoDto.ApplyWithBezelCorrect
   - NVAPIWrapper.NVAPIMosaicGridTopoDto.BaseMosaic
   - NVAPIWrapper.NVAPIMosaicGridTopoDto.Columns
-  - NVAPIWrapper.NVAPIMosaicGridTopoDto.DisplaySettings
   - NVAPIWrapper.NVAPIMosaicGridTopoDto.Displays
+  - NVAPIWrapper.NVAPIMosaicGridTopoDto.DisplaySettings
   - NVAPIWrapper.NVAPIMosaicGridTopoDto.DriverReloadAllowed
   - NVAPIWrapper.NVAPIMosaicGridTopoDto.Equals(NVAPIWrapper.NVAPIMosaicGridTopoDto)
   - NVAPIWrapper.NVAPIMosaicGridTopoDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIMosaicGridTopoDto.FromNative(NVAPIWrapper._NV_MOSAIC_GRID_TOPO_V2)
   - NVAPIWrapper.NVAPIMosaicGridTopoDto.GetHashCode
   - NVAPIWrapper.NVAPIMosaicGridTopoDto.ImmersiveGaming
+  - NVAPIWrapper.NVAPIMosaicGridTopoDto.op_Equality(NVAPIWrapper.NVAPIMosaicGridTopoDto,NVAPIWrapper.NVAPIMosaicGridTopoDto)
+  - NVAPIWrapper.NVAPIMosaicGridTopoDto.op_Inequality(NVAPIWrapper.NVAPIMosaicGridTopoDto,NVAPIWrapper.NVAPIMosaicGridTopoDto)
   - NVAPIWrapper.NVAPIMosaicGridTopoDto.PixelShift
   - NVAPIWrapper.NVAPIMosaicGridTopoDto.Rows
   - NVAPIWrapper.NVAPIMosaicGridTopoDto.ToNative
-  - NVAPIWrapper.NVAPIMosaicGridTopoDto.op_Equality(NVAPIWrapper.NVAPIMosaicGridTopoDto,NVAPIWrapper.NVAPIMosaicGridTopoDto)
-  - NVAPIWrapper.NVAPIMosaicGridTopoDto.op_Inequality(NVAPIWrapper.NVAPIMosaicGridTopoDto,NVAPIWrapper.NVAPIMosaicGridTopoDto)
   langs:
   - csharp
   - vb
@@ -666,7 +666,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

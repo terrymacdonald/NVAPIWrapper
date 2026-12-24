@@ -13,11 +13,11 @@ items:
   - NVAPIWrapper.NVAPITargetInfoDto.Equals(System.Object)
   - NVAPIWrapper.NVAPITargetInfoDto.FromNative(NVAPIWrapper._NV_TARGET_INFO_DATA_V1)
   - NVAPIWrapper.NVAPITargetInfoDto.GetHashCode
+  - NVAPIWrapper.NVAPITargetInfoDto.op_Equality(NVAPIWrapper.NVAPITargetInfoDto,NVAPIWrapper.NVAPITargetInfoDto)
+  - NVAPIWrapper.NVAPITargetInfoDto.op_Inequality(NVAPIWrapper.NVAPITargetInfoDto,NVAPIWrapper.NVAPITargetInfoDto)
   - NVAPIWrapper.NVAPITargetInfoDto.Reserved
   - NVAPIWrapper.NVAPITargetInfoDto.TargetId
   - NVAPIWrapper.NVAPITargetInfoDto.ToNative
-  - NVAPIWrapper.NVAPITargetInfoDto.op_Equality(NVAPIWrapper.NVAPITargetInfoDto,NVAPIWrapper.NVAPITargetInfoDto)
-  - NVAPIWrapper.NVAPITargetInfoDto.op_Inequality(NVAPIWrapper.NVAPITargetInfoDto,NVAPIWrapper.NVAPITargetInfoDto)
   langs:
   - csharp
   - vb
@@ -499,7 +499,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -15,12 +15,12 @@ items:
   - NVAPIWrapper.NVAPIGpuPerfPstates20InfoDto.NumBaseVoltages
   - NVAPIWrapper.NVAPIGpuPerfPstates20InfoDto.NumClocks
   - NVAPIWrapper.NVAPIGpuPerfPstates20InfoDto.NumPstates
+  - NVAPIWrapper.NVAPIGpuPerfPstates20InfoDto.op_Equality(NVAPIWrapper.NVAPIGpuPerfPstates20InfoDto,NVAPIWrapper.NVAPIGpuPerfPstates20InfoDto)
+  - NVAPIWrapper.NVAPIGpuPerfPstates20InfoDto.op_Inequality(NVAPIWrapper.NVAPIGpuPerfPstates20InfoDto,NVAPIWrapper.NVAPIGpuPerfPstates20InfoDto)
   - NVAPIWrapper.NVAPIGpuPerfPstates20InfoDto.OvNumVoltages
   - NVAPIWrapper.NVAPIGpuPerfPstates20InfoDto.OvVoltages
   - NVAPIWrapper.NVAPIGpuPerfPstates20InfoDto.Pstates
   - NVAPIWrapper.NVAPIGpuPerfPstates20InfoDto.ToNative
-  - NVAPIWrapper.NVAPIGpuPerfPstates20InfoDto.op_Equality(NVAPIWrapper.NVAPIGpuPerfPstates20InfoDto,NVAPIWrapper.NVAPIGpuPerfPstates20InfoDto)
-  - NVAPIWrapper.NVAPIGpuPerfPstates20InfoDto.op_Inequality(NVAPIWrapper.NVAPIGpuPerfPstates20InfoDto,NVAPIWrapper.NVAPIGpuPerfPstates20InfoDto)
   langs:
   - csharp
   - vb
@@ -594,7 +594,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -18,10 +18,10 @@ items:
   - NVAPIWrapper.NVAPIDrsApplicationDto.IsMetro
   - NVAPIWrapper.NVAPIDrsApplicationDto.IsPredefined
   - NVAPIWrapper.NVAPIDrsApplicationDto.Launcher
-  - NVAPIWrapper.NVAPIDrsApplicationDto.ToNative
-  - NVAPIWrapper.NVAPIDrsApplicationDto.UserFriendlyName
   - NVAPIWrapper.NVAPIDrsApplicationDto.op_Equality(NVAPIWrapper.NVAPIDrsApplicationDto,NVAPIWrapper.NVAPIDrsApplicationDto)
   - NVAPIWrapper.NVAPIDrsApplicationDto.op_Inequality(NVAPIWrapper.NVAPIDrsApplicationDto,NVAPIWrapper.NVAPIDrsApplicationDto)
+  - NVAPIWrapper.NVAPIDrsApplicationDto.ToNative
+  - NVAPIWrapper.NVAPIDrsApplicationDto.UserFriendlyName
   langs:
   - csharp
   - vb
@@ -640,7 +640,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

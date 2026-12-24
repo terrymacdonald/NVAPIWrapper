@@ -19,6 +19,8 @@ items:
   - NVAPIWrapper.NVAPIDrsSettingDto.GetHashCode
   - NVAPIWrapper.NVAPIDrsSettingDto.IsCurrentPredefined
   - NVAPIWrapper.NVAPIDrsSettingDto.IsPredefinedValid
+  - NVAPIWrapper.NVAPIDrsSettingDto.op_Equality(NVAPIWrapper.NVAPIDrsSettingDto,NVAPIWrapper.NVAPIDrsSettingDto)
+  - NVAPIWrapper.NVAPIDrsSettingDto.op_Inequality(NVAPIWrapper.NVAPIDrsSettingDto,NVAPIWrapper.NVAPIDrsSettingDto)
   - NVAPIWrapper.NVAPIDrsSettingDto.PredefinedBinaryValue
   - NVAPIWrapper.NVAPIDrsSettingDto.PredefinedDwordValue
   - NVAPIWrapper.NVAPIDrsSettingDto.PredefinedStringValue
@@ -27,8 +29,6 @@ items:
   - NVAPIWrapper.NVAPIDrsSettingDto.SettingName
   - NVAPIWrapper.NVAPIDrsSettingDto.SettingType
   - NVAPIWrapper.NVAPIDrsSettingDto.ToNative
-  - NVAPIWrapper.NVAPIDrsSettingDto.op_Equality(NVAPIWrapper.NVAPIDrsSettingDto,NVAPIWrapper.NVAPIDrsSettingDto)
-  - NVAPIWrapper.NVAPIDrsSettingDto.op_Inequality(NVAPIWrapper.NVAPIDrsSettingDto,NVAPIWrapper.NVAPIDrsSettingDto)
   langs:
   - csharp
   - vb
@@ -958,7 +958,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

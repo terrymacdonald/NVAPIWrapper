@@ -6,8 +6,8 @@ items:
   parent: NVAPIWrapper
   children:
   - NVAPIWrapper.NV_GPU_PERF_PSTATES20_INFO_V1._pstates_e__Struct._bitfield
-  - NVAPIWrapper.NV_GPU_PERF_PSTATES20_INFO_V1._pstates_e__Struct.bIsEditable
   - NVAPIWrapper.NV_GPU_PERF_PSTATES20_INFO_V1._pstates_e__Struct.baseVoltages
+  - NVAPIWrapper.NV_GPU_PERF_PSTATES20_INFO_V1._pstates_e__Struct.bIsEditable
   - NVAPIWrapper.NV_GPU_PERF_PSTATES20_INFO_V1._pstates_e__Struct.clocks
   - NVAPIWrapper.NV_GPU_PERF_PSTATES20_INFO_V1._pstates_e__Struct.pstateId
   - NVAPIWrapper.NV_GPU_PERF_PSTATES20_INFO_V1._pstates_e__Struct.reserved
@@ -214,7 +214,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

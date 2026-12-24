@@ -11,11 +11,11 @@ items:
   - NVAPIWrapper.NVAPIOglExpertDefaultsDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIOglExpertDefaultsDto.FromNative(System.UInt32,System.UInt32,System.UInt32)
   - NVAPIWrapper.NVAPIOglExpertDefaultsDto.GetHashCode
+  - NVAPIWrapper.NVAPIOglExpertDefaultsDto.op_Equality(NVAPIWrapper.NVAPIOglExpertDefaultsDto,NVAPIWrapper.NVAPIOglExpertDefaultsDto)
+  - NVAPIWrapper.NVAPIOglExpertDefaultsDto.op_Inequality(NVAPIWrapper.NVAPIOglExpertDefaultsDto,NVAPIWrapper.NVAPIOglExpertDefaultsDto)
   - NVAPIWrapper.NVAPIOglExpertDefaultsDto.OutputMask
   - NVAPIWrapper.NVAPIOglExpertDefaultsDto.ReportMask
   - NVAPIWrapper.NVAPIOglExpertDefaultsDto.ToNative
-  - NVAPIWrapper.NVAPIOglExpertDefaultsDto.op_Equality(NVAPIWrapper.NVAPIOglExpertDefaultsDto,NVAPIWrapper.NVAPIOglExpertDefaultsDto)
-  - NVAPIWrapper.NVAPIOglExpertDefaultsDto.op_Inequality(NVAPIWrapper.NVAPIOglExpertDefaultsDto,NVAPIWrapper.NVAPIOglExpertDefaultsDto)
   langs:
   - csharp
   - vb
@@ -418,7 +418,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

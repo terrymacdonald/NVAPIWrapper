@@ -13,9 +13,9 @@ items:
   - NVAPIWrapper.NVAPIGpuThermalSensorDto.Equals(NVAPIWrapper.NVAPIGpuThermalSensorDto)
   - NVAPIWrapper.NVAPIGpuThermalSensorDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIGpuThermalSensorDto.GetHashCode
-  - NVAPIWrapper.NVAPIGpuThermalSensorDto.Target
   - NVAPIWrapper.NVAPIGpuThermalSensorDto.op_Equality(NVAPIWrapper.NVAPIGpuThermalSensorDto,NVAPIWrapper.NVAPIGpuThermalSensorDto)
   - NVAPIWrapper.NVAPIGpuThermalSensorDto.op_Inequality(NVAPIWrapper.NVAPIGpuThermalSensorDto,NVAPIWrapper.NVAPIGpuThermalSensorDto)
+  - NVAPIWrapper.NVAPIGpuThermalSensorDto.Target
   langs:
   - csharp
   - vb
@@ -414,7 +414,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

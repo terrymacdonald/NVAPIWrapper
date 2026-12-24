@@ -10,11 +10,11 @@ items:
   - NVAPIWrapper.NVAPIVioTopologyDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIVioTopologyDto.FromNative(NVAPIWrapper._NV_VIO_TOPOLOGY)
   - NVAPIWrapper.NVAPIVioTopologyDto.GetHashCode
+  - NVAPIWrapper.NVAPIVioTopologyDto.op_Equality(NVAPIWrapper.NVAPIVioTopologyDto,NVAPIWrapper.NVAPIVioTopologyDto)
+  - NVAPIWrapper.NVAPIVioTopologyDto.op_Inequality(NVAPIWrapper.NVAPIVioTopologyDto,NVAPIWrapper.NVAPIVioTopologyDto)
   - NVAPIWrapper.NVAPIVioTopologyDto.Targets
   - NVAPIWrapper.NVAPIVioTopologyDto.ToNative
   - NVAPIWrapper.NVAPIVioTopologyDto.TotalDeviceCount
-  - NVAPIWrapper.NVAPIVioTopologyDto.op_Equality(NVAPIWrapper.NVAPIVioTopologyDto,NVAPIWrapper.NVAPIVioTopologyDto)
-  - NVAPIWrapper.NVAPIVioTopologyDto.op_Inequality(NVAPIWrapper.NVAPIVioTopologyDto,NVAPIWrapper.NVAPIVioTopologyDto)
   langs:
   - csharp
   - vb
@@ -379,7 +379,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -11,9 +11,9 @@ items:
   - NVAPIWrapper.NVAPIAdaptiveSyncGetDataDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIAdaptiveSyncGetDataDto.FromNative(NVAPIWrapper._NV_GET_ADAPTIVE_SYNC_DATA_V1)
   - NVAPIWrapper.NVAPIAdaptiveSyncGetDataDto.GetHashCode
-  - NVAPIWrapper.NVAPIAdaptiveSyncGetDataDto.ToNative
   - NVAPIWrapper.NVAPIAdaptiveSyncGetDataDto.op_Equality(NVAPIWrapper.NVAPIAdaptiveSyncGetDataDto,NVAPIWrapper.NVAPIAdaptiveSyncGetDataDto)
   - NVAPIWrapper.NVAPIAdaptiveSyncGetDataDto.op_Inequality(NVAPIWrapper.NVAPIAdaptiveSyncGetDataDto,NVAPIWrapper.NVAPIAdaptiveSyncGetDataDto)
+  - NVAPIWrapper.NVAPIAdaptiveSyncGetDataDto.ToNative
   langs:
   - csharp
   - vb
@@ -362,7 +362,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

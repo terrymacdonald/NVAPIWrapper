@@ -7,6 +7,7 @@ items:
   children:
   - NVAPIWrapper._NVDRS_SETTING_VALUES.Anonymous
   - NVAPIWrapper._NVDRS_SETTING_VALUES.binaryDefaultValue
+  - NVAPIWrapper._NVDRS_SETTING_VALUES.f32DefaultValue
   - NVAPIWrapper._NVDRS_SETTING_VALUES.numSettingValues
   - NVAPIWrapper._NVDRS_SETTING_VALUES.settingType
   - NVAPIWrapper._NVDRS_SETTING_VALUES.settingValues
@@ -343,10 +344,49 @@ items:
   - type: System.Diagnostics.CodeAnalysis.UnscopedRefAttribute
     ctor: System.Diagnostics.CodeAnalysis.UnscopedRefAttribute.#ctor
     arguments: []
+- uid: NVAPIWrapper._NVDRS_SETTING_VALUES.f32DefaultValue
+  commentId: P:NVAPIWrapper._NVDRS_SETTING_VALUES.f32DefaultValue
+  id: f32DefaultValue
+  parent: NVAPIWrapper._NVDRS_SETTING_VALUES
+  langs:
+  - csharp
+  - vb
+  name: f32DefaultValue
+  nameWithType: _NVDRS_SETTING_VALUES.f32DefaultValue
+  fullName: NVAPIWrapper._NVDRS_SETTING_VALUES.f32DefaultValue
+  type: Property
+  source:
+    remote:
+      path: NVAPIWrapper/cs_generated/_NVDRS_SETTING_VALUES.cs
+      branch: develop
+      repo: https://github.com/terrymacdonald/NVAPIWrapper.git
+    id: f32DefaultValue
+    path: ../NVAPIWrapper/cs_generated/_NVDRS_SETTING_VALUES.cs
+    startLine: 71
+  assemblies:
+  - NVAPIWrapper
+  namespace: NVAPIWrapper
+  example: []
+  syntax:
+    content: >-
+      [UnscopedRef]
+
+      public ref float f32DefaultValue { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: >-
+      <UnscopedRef>
+
+      Public ReadOnly ByRef Property f32DefaultValue As Single
+  overload: NVAPIWrapper._NVDRS_SETTING_VALUES.f32DefaultValue*
+  attributes:
+  - type: System.Diagnostics.CodeAnalysis.UnscopedRefAttribute
+    ctor: System.Diagnostics.CodeAnalysis.UnscopedRefAttribute.#ctor
+    arguments: []
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper
@@ -736,3 +776,20 @@ references:
   nameWithType.vb: ULong
   fullName.vb: ULong
   name.vb: ULong
+- uid: NVAPIWrapper._NVDRS_SETTING_VALUES.f32DefaultValue*
+  commentId: Overload:NVAPIWrapper._NVDRS_SETTING_VALUES.f32DefaultValue
+  href: NVAPIWrapper._NVDRS_SETTING_VALUES.html#NVAPIWrapper__NVDRS_SETTING_VALUES_f32DefaultValue
+  name: f32DefaultValue
+  nameWithType: _NVDRS_SETTING_VALUES.f32DefaultValue
+  fullName: NVAPIWrapper._NVDRS_SETTING_VALUES.f32DefaultValue
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.single
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single

@@ -11,10 +11,10 @@ items:
   - NVAPIWrapper.NVAPIVioStatusDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIVioStatusDto.FromNative(NVAPIWrapper._NVVIOSTATUS)
   - NVAPIWrapper.NVAPIVioStatusDto.GetHashCode
-  - NVAPIWrapper.NVAPIVioStatusDto.RawBytes
-  - NVAPIWrapper.NVAPIVioStatusDto.ToNative
   - NVAPIWrapper.NVAPIVioStatusDto.op_Equality(NVAPIWrapper.NVAPIVioStatusDto,NVAPIWrapper.NVAPIVioStatusDto)
   - NVAPIWrapper.NVAPIVioStatusDto.op_Inequality(NVAPIWrapper.NVAPIVioStatusDto,NVAPIWrapper.NVAPIVioStatusDto)
+  - NVAPIWrapper.NVAPIVioStatusDto.RawBytes
+  - NVAPIWrapper.NVAPIVioStatusDto.ToNative
   langs:
   - csharp
   - vb
@@ -376,7 +376,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -5,16 +5,16 @@ items:
   id: _NV_HDMI_SUPPORT_INFO_V1
   parent: NVAPIWrapper
   children:
-  - NVAPIWrapper._NV_HDMI_SUPPORT_INFO_V1.EDID861ExtRev
   - NVAPIWrapper._NV_HDMI_SUPPORT_INFO_V1._bitfield
+  - NVAPIWrapper._NV_HDMI_SUPPORT_INFO_V1.EDID861ExtRev
   - NVAPIWrapper._NV_HDMI_SUPPORT_INFO_V1.isGpuHDMICapable
   - NVAPIWrapper._NV_HDMI_SUPPORT_INFO_V1.isMonBasicAudioCapable
   - NVAPIWrapper._NV_HDMI_SUPPORT_INFO_V1.isMonHDMI
   - NVAPIWrapper._NV_HDMI_SUPPORT_INFO_V1.isMonUnderscanCapable
-  - NVAPIWrapper._NV_HDMI_SUPPORT_INFO_V1.isMonYCbCr422Capable
-  - NVAPIWrapper._NV_HDMI_SUPPORT_INFO_V1.isMonYCbCr444Capable
   - NVAPIWrapper._NV_HDMI_SUPPORT_INFO_V1.isMonxvYCC601Capable
   - NVAPIWrapper._NV_HDMI_SUPPORT_INFO_V1.isMonxvYCC709Capable
+  - NVAPIWrapper._NV_HDMI_SUPPORT_INFO_V1.isMonYCbCr422Capable
+  - NVAPIWrapper._NV_HDMI_SUPPORT_INFO_V1.isMonYCbCr444Capable
   - NVAPIWrapper._NV_HDMI_SUPPORT_INFO_V1.reserved
   - NVAPIWrapper._NV_HDMI_SUPPORT_INFO_V1.version
   langs:
@@ -402,7 +402,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

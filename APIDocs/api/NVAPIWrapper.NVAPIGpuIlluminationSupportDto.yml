@@ -12,9 +12,9 @@ items:
   - NVAPIWrapper.NVAPIGpuIlluminationSupportDto.FromNative(NVAPIWrapper._NV_GPU_QUERY_ILLUMINATION_SUPPORT_PARM_V1)
   - NVAPIWrapper.NVAPIGpuIlluminationSupportDto.GetHashCode
   - NVAPIWrapper.NVAPIGpuIlluminationSupportDto.IsSupported
-  - NVAPIWrapper.NVAPIGpuIlluminationSupportDto.ToNative
   - NVAPIWrapper.NVAPIGpuIlluminationSupportDto.op_Equality(NVAPIWrapper.NVAPIGpuIlluminationSupportDto,NVAPIWrapper.NVAPIGpuIlluminationSupportDto)
   - NVAPIWrapper.NVAPIGpuIlluminationSupportDto.op_Inequality(NVAPIWrapper.NVAPIGpuIlluminationSupportDto,NVAPIWrapper.NVAPIGpuIlluminationSupportDto)
+  - NVAPIWrapper.NVAPIGpuIlluminationSupportDto.ToNative
   langs:
   - csharp
   - vb
@@ -379,7 +379,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

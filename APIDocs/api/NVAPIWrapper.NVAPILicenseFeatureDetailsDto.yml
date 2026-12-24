@@ -15,11 +15,11 @@ items:
   - NVAPIWrapper.NVAPILicenseFeatureDetailsDto.IsFeatureEnabled
   - NVAPIWrapper.NVAPILicenseFeatureDetailsDto.LicenseExpiry
   - NVAPIWrapper.NVAPILicenseFeatureDetailsDto.LicenseInfo
+  - NVAPIWrapper.NVAPILicenseFeatureDetailsDto.op_Equality(NVAPIWrapper.NVAPILicenseFeatureDetailsDto,NVAPIWrapper.NVAPILicenseFeatureDetailsDto)
+  - NVAPIWrapper.NVAPILicenseFeatureDetailsDto.op_Inequality(NVAPIWrapper.NVAPILicenseFeatureDetailsDto,NVAPIWrapper.NVAPILicenseFeatureDetailsDto)
   - NVAPIWrapper.NVAPILicenseFeatureDetailsDto.ProductName
   - NVAPIWrapper.NVAPILicenseFeatureDetailsDto.ToNative
   - NVAPIWrapper.NVAPILicenseFeatureDetailsDto.Version
-  - NVAPIWrapper.NVAPILicenseFeatureDetailsDto.op_Equality(NVAPIWrapper.NVAPILicenseFeatureDetailsDto,NVAPIWrapper.NVAPILicenseFeatureDetailsDto)
-  - NVAPIWrapper.NVAPILicenseFeatureDetailsDto.op_Inequality(NVAPIWrapper.NVAPILicenseFeatureDetailsDto,NVAPIWrapper.NVAPILicenseFeatureDetailsDto)
   langs:
   - csharp
   - vb
@@ -570,7 +570,6 @@ references:
   fullName: NVAPIWrapper._NV_LICENSE_FEATURE_DETAILS_V4
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

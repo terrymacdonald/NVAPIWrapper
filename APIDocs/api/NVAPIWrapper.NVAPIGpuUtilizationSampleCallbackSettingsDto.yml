@@ -12,12 +12,12 @@ items:
   - NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto.Equals(NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto)
   - NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto.GetHashCode
+  - NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto.op_Equality(NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto,NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto)
+  - NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto.op_Inequality(NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto,NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto)
   - NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto.PeriodicReserved
   - NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto.Reserved
   - NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto.SuperReserved
   - NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto.ToNative
-  - NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto.op_Equality(NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto,NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto)
-  - NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto.op_Inequality(NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto,NVAPIWrapper.NVAPIGpuUtilizationSampleCallbackSettingsDto)
   langs:
   - csharp
   - vb
@@ -481,7 +481,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -13,12 +13,12 @@ items:
   - NVAPIWrapper.NVAPIGSyncStatusParametersDto.HouseSyncIncoming
   - NVAPIWrapper.NVAPIGSyncStatusParametersDto.IsHouseSyncConnected
   - NVAPIWrapper.NVAPIGSyncStatusParametersDto.IsInternalSlave
+  - NVAPIWrapper.NVAPIGSyncStatusParametersDto.op_Equality(NVAPIWrapper.NVAPIGSyncStatusParametersDto,NVAPIWrapper.NVAPIGSyncStatusParametersDto)
+  - NVAPIWrapper.NVAPIGSyncStatusParametersDto.op_Inequality(NVAPIWrapper.NVAPIGSyncStatusParametersDto,NVAPIWrapper.NVAPIGSyncStatusParametersDto)
   - NVAPIWrapper.NVAPIGSyncStatusParametersDto.RefreshRate
   - NVAPIWrapper.NVAPIGSyncStatusParametersDto.Rj45Ethernet
   - NVAPIWrapper.NVAPIGSyncStatusParametersDto.Rj45Io
   - NVAPIWrapper.NVAPIGSyncStatusParametersDto.ToNative
-  - NVAPIWrapper.NVAPIGSyncStatusParametersDto.op_Equality(NVAPIWrapper.NVAPIGSyncStatusParametersDto,NVAPIWrapper.NVAPIGSyncStatusParametersDto)
-  - NVAPIWrapper.NVAPIGSyncStatusParametersDto.op_Inequality(NVAPIWrapper.NVAPIGSyncStatusParametersDto,NVAPIWrapper.NVAPIGSyncStatusParametersDto)
   langs:
   - csharp
   - vb
@@ -536,7 +536,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

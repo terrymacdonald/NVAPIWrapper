@@ -14,12 +14,12 @@ items:
   - NVAPIWrapper.NVAPIEncoderPerSessionInfoDto.FromNative(NVAPIWrapper._NV_ENCODER_PER_SESSION_INFO_V1)
   - NVAPIWrapper.NVAPIEncoderPerSessionInfoDto.GetHashCode
   - NVAPIWrapper.NVAPIEncoderPerSessionInfoDto.HResolution
-  - NVAPIWrapper.NVAPIEncoderPerSessionInfoDto.ProcessId
-  - NVAPIWrapper.NVAPIEncoderPerSessionInfoDto.SessionId
-  - NVAPIWrapper.NVAPIEncoderPerSessionInfoDto.VResolution
-  - NVAPIWrapper.NVAPIEncoderPerSessionInfoDto.VgpuInstance
   - NVAPIWrapper.NVAPIEncoderPerSessionInfoDto.op_Equality(NVAPIWrapper.NVAPIEncoderPerSessionInfoDto,NVAPIWrapper.NVAPIEncoderPerSessionInfoDto)
   - NVAPIWrapper.NVAPIEncoderPerSessionInfoDto.op_Inequality(NVAPIWrapper.NVAPIEncoderPerSessionInfoDto,NVAPIWrapper.NVAPIEncoderPerSessionInfoDto)
+  - NVAPIWrapper.NVAPIEncoderPerSessionInfoDto.ProcessId
+  - NVAPIWrapper.NVAPIEncoderPerSessionInfoDto.SessionId
+  - NVAPIWrapper.NVAPIEncoderPerSessionInfoDto.VgpuInstance
+  - NVAPIWrapper.NVAPIEncoderPerSessionInfoDto.VResolution
   langs:
   - csharp
   - vb
@@ -573,7 +573,6 @@ references:
   fullName: NVAPIWrapper._NV_ENCODER_PER_SESSION_INFO_V1
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

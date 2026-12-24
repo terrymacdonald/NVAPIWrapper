@@ -10,9 +10,9 @@ items:
   - NVAPIWrapper.NVAPIGpuUuidDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIGpuUuidDto.FromNative(NVAPIWrapper._NV_GPU_UUID_V1)
   - NVAPIWrapper.NVAPIGpuUuidDto.GetHashCode
-  - NVAPIWrapper.NVAPIGpuUuidDto.Value
   - NVAPIWrapper.NVAPIGpuUuidDto.op_Equality(NVAPIWrapper.NVAPIGpuUuidDto,NVAPIWrapper.NVAPIGpuUuidDto)
   - NVAPIWrapper.NVAPIGpuUuidDto.op_Inequality(NVAPIWrapper.NVAPIGpuUuidDto,NVAPIWrapper.NVAPIGpuUuidDto)
+  - NVAPIWrapper.NVAPIGpuUuidDto.Value
   langs:
   - csharp
   - vb
@@ -329,7 +329,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -12,9 +12,9 @@ items:
   - NVAPIWrapper.NVAPIGpuVrReadyDto.FromNative(NVAPIWrapper._NV_GPU_VR_READY_V1)
   - NVAPIWrapper.NVAPIGpuVrReadyDto.GetHashCode
   - NVAPIWrapper.NVAPIGpuVrReadyDto.IsVRReady
-  - NVAPIWrapper.NVAPIGpuVrReadyDto.ToNative
   - NVAPIWrapper.NVAPIGpuVrReadyDto.op_Equality(NVAPIWrapper.NVAPIGpuVrReadyDto,NVAPIWrapper.NVAPIGpuVrReadyDto)
   - NVAPIWrapper.NVAPIGpuVrReadyDto.op_Inequality(NVAPIWrapper.NVAPIGpuVrReadyDto,NVAPIWrapper.NVAPIGpuVrReadyDto)
+  - NVAPIWrapper.NVAPIGpuVrReadyDto.ToNative
   langs:
   - csharp
   - vb
@@ -390,7 +390,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

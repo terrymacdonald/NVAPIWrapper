@@ -11,9 +11,9 @@ items:
   - NVAPIWrapper.NVAPIMonitorCapabilitiesDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIMonitorCapabilitiesDto.FromNative(NVAPIWrapper._NV_MONITOR_CAPABILITIES_V1)
   - NVAPIWrapper.NVAPIMonitorCapabilitiesDto.GetHashCode
-  - NVAPIWrapper.NVAPIMonitorCapabilitiesDto.ToNative
   - NVAPIWrapper.NVAPIMonitorCapabilitiesDto.op_Equality(NVAPIWrapper.NVAPIMonitorCapabilitiesDto,NVAPIWrapper.NVAPIMonitorCapabilitiesDto)
   - NVAPIWrapper.NVAPIMonitorCapabilitiesDto.op_Inequality(NVAPIWrapper.NVAPIMonitorCapabilitiesDto,NVAPIWrapper.NVAPIMonitorCapabilitiesDto)
+  - NVAPIWrapper.NVAPIMonitorCapabilitiesDto.ToNative
   langs:
   - csharp
   - vb
@@ -362,7 +362,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

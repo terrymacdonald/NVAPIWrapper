@@ -10,16 +10,16 @@ items:
   - NVAPIWrapper.NVAPIMosaicDisplaySettingDto.Equals(NVAPIWrapper.NVAPIMosaicDisplaySettingDto)
   - NVAPIWrapper.NVAPIMosaicDisplaySettingDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIMosaicDisplaySettingDto.Frequency
-  - NVAPIWrapper.NVAPIMosaicDisplaySettingDto.FromNative(NVAPIWrapper.NV_MOSAIC_DISPLAY_SETTING_V2)
   - NVAPIWrapper.NVAPIMosaicDisplaySettingDto.FromNative(NVAPIWrapper._NV_MOSAIC_DISPLAY_SETTING_V1)
+  - NVAPIWrapper.NVAPIMosaicDisplaySettingDto.FromNative(NVAPIWrapper.NV_MOSAIC_DISPLAY_SETTING_V2)
   - NVAPIWrapper.NVAPIMosaicDisplaySettingDto.GetHashCode
   - NVAPIWrapper.NVAPIMosaicDisplaySettingDto.Height
+  - NVAPIWrapper.NVAPIMosaicDisplaySettingDto.op_Equality(NVAPIWrapper.NVAPIMosaicDisplaySettingDto,NVAPIWrapper.NVAPIMosaicDisplaySettingDto)
+  - NVAPIWrapper.NVAPIMosaicDisplaySettingDto.op_Inequality(NVAPIWrapper.NVAPIMosaicDisplaySettingDto,NVAPIWrapper.NVAPIMosaicDisplaySettingDto)
   - NVAPIWrapper.NVAPIMosaicDisplaySettingDto.RefreshRate1K
   - NVAPIWrapper.NVAPIMosaicDisplaySettingDto.ToNativeV1
   - NVAPIWrapper.NVAPIMosaicDisplaySettingDto.ToNativeV2
   - NVAPIWrapper.NVAPIMosaicDisplaySettingDto.Width
-  - NVAPIWrapper.NVAPIMosaicDisplaySettingDto.op_Equality(NVAPIWrapper.NVAPIMosaicDisplaySettingDto,NVAPIWrapper.NVAPIMosaicDisplaySettingDto)
-  - NVAPIWrapper.NVAPIMosaicDisplaySettingDto.op_Inequality(NVAPIWrapper.NVAPIMosaicDisplaySettingDto,NVAPIWrapper.NVAPIMosaicDisplaySettingDto)
   langs:
   - csharp
   - vb
@@ -567,7 +567,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

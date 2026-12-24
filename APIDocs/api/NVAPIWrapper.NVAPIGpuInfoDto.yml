@@ -12,14 +12,14 @@ items:
   - NVAPIWrapper.NVAPIGpuInfoDto.FromNative(NVAPIWrapper._NV_GPU_INFO_V2)
   - NVAPIWrapper.NVAPIGpuInfoDto.GetHashCode
   - NVAPIWrapper.NVAPIGpuInfoDto.IsExternalGpu
+  - NVAPIWrapper.NVAPIGpuInfoDto.op_Equality(NVAPIWrapper.NVAPIGpuInfoDto,NVAPIWrapper.NVAPIGpuInfoDto)
+  - NVAPIWrapper.NVAPIGpuInfoDto.op_Inequality(NVAPIWrapper.NVAPIGpuInfoDto,NVAPIWrapper.NVAPIGpuInfoDto)
   - NVAPIWrapper.NVAPIGpuInfoDto.RayTracingCores
   - NVAPIWrapper.NVAPIGpuInfoDto.Reserved1
   - NVAPIWrapper.NVAPIGpuInfoDto.Reserved2
   - NVAPIWrapper.NVAPIGpuInfoDto.TensorCores
   - NVAPIWrapper.NVAPIGpuInfoDto.ToNative
   - NVAPIWrapper.NVAPIGpuInfoDto.Version
-  - NVAPIWrapper.NVAPIGpuInfoDto.op_Equality(NVAPIWrapper.NVAPIGpuInfoDto,NVAPIWrapper.NVAPIGpuInfoDto)
-  - NVAPIWrapper.NVAPIGpuInfoDto.op_Inequality(NVAPIWrapper.NVAPIGpuInfoDto,NVAPIWrapper.NVAPIGpuInfoDto)
   langs:
   - csharp
   - vb
@@ -538,7 +538,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

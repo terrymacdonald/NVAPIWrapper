@@ -11,9 +11,9 @@ items:
   - NVAPIWrapper.NVAPIDisplayColorDataDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIDisplayColorDataDto.FromNative(NVAPIWrapper._NV_COLOR_DATA_V5)
   - NVAPIWrapper.NVAPIDisplayColorDataDto.GetHashCode
-  - NVAPIWrapper.NVAPIDisplayColorDataDto.ToNative
   - NVAPIWrapper.NVAPIDisplayColorDataDto.op_Equality(NVAPIWrapper.NVAPIDisplayColorDataDto,NVAPIWrapper.NVAPIDisplayColorDataDto)
   - NVAPIWrapper.NVAPIDisplayColorDataDto.op_Inequality(NVAPIWrapper.NVAPIDisplayColorDataDto,NVAPIWrapper.NVAPIDisplayColorDataDto)
+  - NVAPIWrapper.NVAPIDisplayColorDataDto.ToNative
   langs:
   - csharp
   - vb
@@ -362,7 +362,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

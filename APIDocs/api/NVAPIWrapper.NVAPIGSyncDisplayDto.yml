@@ -14,11 +14,11 @@ items:
   - NVAPIWrapper.NVAPIGSyncDisplayDto.FromNative(NVAPIWrapper._NV_GSYNC_DISPLAY_V2*,System.Int32)
   - NVAPIWrapper.NVAPIGSyncDisplayDto.GetHashCode
   - NVAPIWrapper.NVAPIGSyncDisplayDto.IsMasterable
+  - NVAPIWrapper.NVAPIGSyncDisplayDto.op_Equality(NVAPIWrapper.NVAPIGSyncDisplayDto,NVAPIWrapper.NVAPIGSyncDisplayDto)
+  - NVAPIWrapper.NVAPIGSyncDisplayDto.op_Inequality(NVAPIWrapper.NVAPIGSyncDisplayDto,NVAPIWrapper.NVAPIGSyncDisplayDto)
   - NVAPIWrapper.NVAPIGSyncDisplayDto.SyncState
   - NVAPIWrapper.NVAPIGSyncDisplayDto.ToNative
   - NVAPIWrapper.NVAPIGSyncDisplayDto.UseExactTiming
-  - NVAPIWrapper.NVAPIGSyncDisplayDto.op_Equality(NVAPIWrapper.NVAPIGSyncDisplayDto,NVAPIWrapper.NVAPIGSyncDisplayDto)
-  - NVAPIWrapper.NVAPIGSyncDisplayDto.op_Inequality(NVAPIWrapper.NVAPIGSyncDisplayDto,NVAPIWrapper.NVAPIGSyncDisplayDto)
   langs:
   - csharp
   - vb
@@ -552,7 +552,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

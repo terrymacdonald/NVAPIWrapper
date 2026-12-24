@@ -10,11 +10,11 @@ items:
   - NVAPIWrapper.NVAPIMosaicCurrentTopoDto.Equals(NVAPIWrapper.NVAPIMosaicCurrentTopoDto)
   - NVAPIWrapper.NVAPIMosaicCurrentTopoDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIMosaicCurrentTopoDto.GetHashCode
+  - NVAPIWrapper.NVAPIMosaicCurrentTopoDto.op_Equality(NVAPIWrapper.NVAPIMosaicCurrentTopoDto,NVAPIWrapper.NVAPIMosaicCurrentTopoDto)
+  - NVAPIWrapper.NVAPIMosaicCurrentTopoDto.op_Inequality(NVAPIWrapper.NVAPIMosaicCurrentTopoDto,NVAPIWrapper.NVAPIMosaicCurrentTopoDto)
   - NVAPIWrapper.NVAPIMosaicCurrentTopoDto.OverlapX
   - NVAPIWrapper.NVAPIMosaicCurrentTopoDto.OverlapY
   - NVAPIWrapper.NVAPIMosaicCurrentTopoDto.TopoBrief
-  - NVAPIWrapper.NVAPIMosaicCurrentTopoDto.op_Equality(NVAPIWrapper.NVAPIMosaicCurrentTopoDto,NVAPIWrapper.NVAPIMosaicCurrentTopoDto)
-  - NVAPIWrapper.NVAPIMosaicCurrentTopoDto.op_Inequality(NVAPIWrapper.NVAPIMosaicCurrentTopoDto,NVAPIWrapper.NVAPIMosaicCurrentTopoDto)
   langs:
   - csharp
   - vb
@@ -398,7 +398,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -9,9 +9,9 @@ items:
   - NVAPIWrapper.NVAPIMosaicDisplayTopoStatusesDto.Equals(NVAPIWrapper.NVAPIMosaicDisplayTopoStatusesDto)
   - NVAPIWrapper.NVAPIMosaicDisplayTopoStatusesDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIMosaicDisplayTopoStatusesDto.GetHashCode
-  - NVAPIWrapper.NVAPIMosaicDisplayTopoStatusesDto.Statuses
   - NVAPIWrapper.NVAPIMosaicDisplayTopoStatusesDto.op_Equality(NVAPIWrapper.NVAPIMosaicDisplayTopoStatusesDto,NVAPIWrapper.NVAPIMosaicDisplayTopoStatusesDto)
   - NVAPIWrapper.NVAPIMosaicDisplayTopoStatusesDto.op_Inequality(NVAPIWrapper.NVAPIMosaicDisplayTopoStatusesDto,NVAPIWrapper.NVAPIMosaicDisplayTopoStatusesDto)
+  - NVAPIWrapper.NVAPIMosaicDisplayTopoStatusesDto.Statuses
   langs:
   - csharp
   - vb
@@ -301,7 +301,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

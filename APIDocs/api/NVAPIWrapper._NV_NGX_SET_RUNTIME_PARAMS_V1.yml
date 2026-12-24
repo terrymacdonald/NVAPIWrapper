@@ -7,8 +7,8 @@ items:
   children:
   - NVAPIWrapper._NV_NGX_SET_RUNTIME_PARAMS_V1.count
   - NVAPIWrapper._NV_NGX_SET_RUNTIME_PARAMS_V1.hSession
-  - NVAPIWrapper._NV_NGX_SET_RUNTIME_PARAMS_V1.pRuntimeValues
   - NVAPIWrapper._NV_NGX_SET_RUNTIME_PARAMS_V1.persist
+  - NVAPIWrapper._NV_NGX_SET_RUNTIME_PARAMS_V1.pRuntimeValues
   - NVAPIWrapper._NV_NGX_SET_RUNTIME_PARAMS_V1.reserved
   - NVAPIWrapper._NV_NGX_SET_RUNTIME_PARAMS_V1.version
   langs:
@@ -211,7 +211,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -10,9 +10,9 @@ items:
   - NVAPIWrapper.NVAPIGSyncAdjustedDelayDto.Equals(NVAPIWrapper.NVAPIGSyncAdjustedDelayDto)
   - NVAPIWrapper.NVAPIGSyncAdjustedDelayDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIGSyncAdjustedDelayDto.GetHashCode
-  - NVAPIWrapper.NVAPIGSyncAdjustedDelayDto.SyncSteps
   - NVAPIWrapper.NVAPIGSyncAdjustedDelayDto.op_Equality(NVAPIWrapper.NVAPIGSyncAdjustedDelayDto,NVAPIWrapper.NVAPIGSyncAdjustedDelayDto)
   - NVAPIWrapper.NVAPIGSyncAdjustedDelayDto.op_Inequality(NVAPIWrapper.NVAPIGSyncAdjustedDelayDto,NVAPIWrapper.NVAPIGSyncAdjustedDelayDto)
+  - NVAPIWrapper.NVAPIGSyncAdjustedDelayDto.SyncSteps
   langs:
   - csharp
   - vb
@@ -332,7 +332,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

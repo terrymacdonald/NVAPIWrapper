@@ -11,9 +11,9 @@ items:
   - NVAPIWrapper.NVAPIInfoFrameDataDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIInfoFrameDataDto.FromNative(NVAPIWrapper.NV_INFOFRAME_DATA)
   - NVAPIWrapper.NVAPIInfoFrameDataDto.GetHashCode
-  - NVAPIWrapper.NVAPIInfoFrameDataDto.ToNative
   - NVAPIWrapper.NVAPIInfoFrameDataDto.op_Equality(NVAPIWrapper.NVAPIInfoFrameDataDto,NVAPIWrapper.NVAPIInfoFrameDataDto)
   - NVAPIWrapper.NVAPIInfoFrameDataDto.op_Inequality(NVAPIWrapper.NVAPIInfoFrameDataDto,NVAPIWrapper.NVAPIInfoFrameDataDto)
+  - NVAPIWrapper.NVAPIInfoFrameDataDto.ToNative
   langs:
   - csharp
   - vb
@@ -362,7 +362,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

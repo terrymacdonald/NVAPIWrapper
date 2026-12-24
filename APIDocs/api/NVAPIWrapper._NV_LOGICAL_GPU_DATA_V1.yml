@@ -5,9 +5,9 @@ items:
   id: _NV_LOGICAL_GPU_DATA_V1
   parent: NVAPIWrapper
   children:
-  - NVAPIWrapper._NV_LOGICAL_GPU_DATA_V1.pOSAdapterId
   - NVAPIWrapper._NV_LOGICAL_GPU_DATA_V1.physicalGpuCount
   - NVAPIWrapper._NV_LOGICAL_GPU_DATA_V1.physicalGpuHandles
+  - NVAPIWrapper._NV_LOGICAL_GPU_DATA_V1.pOSAdapterId
   - NVAPIWrapper._NV_LOGICAL_GPU_DATA_V1.reserved
   - NVAPIWrapper._NV_LOGICAL_GPU_DATA_V1.version
   langs:
@@ -182,7 +182,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

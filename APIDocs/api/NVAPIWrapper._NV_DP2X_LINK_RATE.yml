@@ -5,14 +5,14 @@ items:
   id: _NV_DP2X_LINK_RATE
   parent: NVAPIWrapper
   children:
+  - NVAPIWrapper._NV_DP2X_LINK_RATE.NV_DP2X_1_62Gbps
   - NVAPIWrapper._NV_DP2X_LINK_RATE.NV_DP2X_10_0Gbps
   - NVAPIWrapper._NV_DP2X_LINK_RATE.NV_DP2X_13_5Gbps
-  - NVAPIWrapper._NV_DP2X_LINK_RATE.NV_DP2X_1_62Gbps
-  - NVAPIWrapper._NV_DP2X_LINK_RATE.NV_DP2X_20_0Gbps
   - NVAPIWrapper._NV_DP2X_LINK_RATE.NV_DP2X_2_16Gbps
   - NVAPIWrapper._NV_DP2X_LINK_RATE.NV_DP2X_2_43Gbps
   - NVAPIWrapper._NV_DP2X_LINK_RATE.NV_DP2X_2_50Gbps
   - NVAPIWrapper._NV_DP2X_LINK_RATE.NV_DP2X_2_70Gbps
+  - NVAPIWrapper._NV_DP2X_LINK_RATE.NV_DP2X_20_0Gbps
   - NVAPIWrapper._NV_DP2X_LINK_RATE.NV_DP2X_3_24Gbps
   - NVAPIWrapper._NV_DP2X_LINK_RATE.NV_DP2X_4_32Gbps
   - NVAPIWrapper._NV_DP2X_LINK_RATE.NV_DP2X_5_40Gbps
@@ -394,7 +394,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

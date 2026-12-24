@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -90,7 +96,8 @@
 
 
   <h1 id="NVAPIWrapper__NvAPI_Status" data-uid="NVAPIWrapper._NvAPI_Status" class="text-break">
-Enum _NvAPI_Status  <a class="header-action link-secondary" title="View source" href="https://github.com/terrymacdonald/NVAPIWrapper/blob/develop/NVAPIWrapper/cs_generated/_NvAPI_Status.cs/#L4"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Enum _NvAPI_Status</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/terrymacdonald/NVAPIWrapper/blob/develop/NVAPIWrapper/cs_generated/_NvAPI_Status.cs/#L4"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -140,12 +147,6 @@ Enum _NvAPI_Status  <a class="header-action link-secondary" title="View source" 
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_CLUSTER_ALREADY_EXISTS"><code>NVAPI_CLUSTER_ALREADY_EXISTS = -185</code></dt>
   
   <dd></dd>
-    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_D3D10_1_LIBRARY_NOT_FOUND"><code>NVAPI_D3D10_1_LIBRARY_NOT_FOUND = -135</code></dt>
-  
-  <dd></dd>
-    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_D3D11_LIBRARY_NOT_FOUND"><code>NVAPI_D3D11_LIBRARY_NOT_FOUND = -151</code></dt>
-  
-  <dd></dd>
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_D3D_CONTEXT_NOT_FOUND"><code>NVAPI_D3D_CONTEXT_NOT_FOUND = -218</code></dt>
   
   <dd></dd>
@@ -155,10 +156,16 @@ Enum _NvAPI_Status  <a class="header-action link-secondary" title="View source" 
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_D3D_DEVICE_NOT_REGISTERED"><code>NVAPI_D3D_DEVICE_NOT_REGISTERED = -202</code></dt>
   
   <dd></dd>
-    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_DATATYPE_MISMATCH"><code>NVAPI_DATATYPE_MISMATCH = -168</code></dt>
+    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_D3D10_1_LIBRARY_NOT_FOUND"><code>NVAPI_D3D10_1_LIBRARY_NOT_FOUND = -135</code></dt>
+  
+  <dd></dd>
+    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_D3D11_LIBRARY_NOT_FOUND"><code>NVAPI_D3D11_LIBRARY_NOT_FOUND = -151</code></dt>
   
   <dd></dd>
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_DATA_NOT_FOUND"><code>NVAPI_DATA_NOT_FOUND = -121</code></dt>
+  
+  <dd></dd>
+    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_DATATYPE_MISMATCH"><code>NVAPI_DATATYPE_MISMATCH = -168</code></dt>
   
   <dd></dd>
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_DEFAULT_STEREO_PROFILE_DOES_NOT_EXIST"><code>NVAPI_DEFAULT_STEREO_PROFILE_DOES_NOT_EXIST = -184</code></dt>
@@ -173,13 +180,13 @@ Enum _NvAPI_Status  <a class="header-action link-secondary" title="View source" 
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_DEVICE_SWITCHING_NOT_ALLOWED"><code>NVAPI_DEVICE_SWITCHING_NOT_ALLOWED = -117</code></dt>
   
   <dd></dd>
-    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_DISPLAYCONFIG_VALIDATION_FAILED"><code>NVAPI_DISPLAYCONFIG_VALIDATION_FAILED = -172</code></dt>
-  
-  <dd></dd>
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_DISPLAY_IN_USE"><code>NVAPI_DISPLAY_IN_USE = -213</code></dt>
   
   <dd></dd>
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_DISPLAY_MUX_TRANSITION_FAILED"><code>NVAPI_DISPLAY_MUX_TRANSITION_FAILED = -224</code></dt>
+  
+  <dd></dd>
+    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_DISPLAYCONFIG_VALIDATION_FAILED"><code>NVAPI_DISPLAYCONFIG_VALIDATION_FAILED = -172</code></dt>
   
   <dd></dd>
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_DPMST_CHANGED"><code>NVAPI_DPMST_CHANGED = -173</code></dt>
@@ -398,12 +405,6 @@ Enum _NvAPI_Status  <a class="header-action link-secondary" title="View source" 
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_MOSAIC_NOT_ACTIVE"><code>NVAPI_MOSAIC_NOT_ACTIVE = -176</code></dt>
   
   <dd></dd>
-    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_NOT_PERMITTED"><code>NVAPI_NOT_PERMITTED = -240</code></dt>
-  
-  <dd></dd>
-    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_NOT_SUPPORTED"><code>NVAPI_NOT_SUPPORTED = -104</code></dt>
-  
-  <dd></dd>
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_NO_ACTIVE_SLI_TOPOLOGY"><code>NVAPI_NO_ACTIVE_SLI_TOPOLOGY = -113</code></dt>
   
   <dd></dd>
@@ -425,6 +426,15 @@ Enum _NvAPI_Status  <a class="header-action link-secondary" title="View source" 
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_NO_VULKAN"><code>NVAPI_NO_VULKAN = -229</code></dt>
   
   <dd></dd>
+    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_NOT_PERMITTED"><code>NVAPI_NOT_PERMITTED = -240</code></dt>
+  
+  <dd></dd>
+    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_NOT_SUPPORTED"><code>NVAPI_NOT_SUPPORTED = -104</code></dt>
+  
+  <dd></dd>
+    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_NV_PERSIST_FILE_NOT_FOUND"><code>NVAPI_NV_PERSIST_FILE_NOT_FOUND = -109</code></dt>
+  
+  <dd></dd>
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_NVIDIA_DEVICE_NOT_FOUND"><code>NVAPI_NVIDIA_DEVICE_NOT_FOUND = -6</code></dt>
   
   <dd></dd>
@@ -432,9 +442,6 @@ Enum _NvAPI_Status  <a class="header-action link-secondary" title="View source" 
   
   <dd></dd>
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_NVLINK_UNCORRECTABLE"><code>NVAPI_NVLINK_UNCORRECTABLE = -234</code></dt>
-  
-  <dd></dd>
-    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_NV_PERSIST_FILE_NOT_FOUND"><code>NVAPI_NV_PERSIST_FILE_NOT_FOUND = -109</code></dt>
   
   <dd></dd>
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_OK"><code>NVAPI_OK = 0</code></dt>
@@ -479,10 +486,10 @@ Enum _NvAPI_Status  <a class="header-action link-secondary" title="View source" 
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_REQUEST_USER_TO_DISABLE_DWM"><code>NVAPI_REQUEST_USER_TO_DISABLE_DWM = -178</code></dt>
   
   <dd></dd>
-    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_REQUIRES_REBOOT"><code>NVAPI_REQUIRES_REBOOT = -124</code></dt>
+    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_REQUIRE_FURTHER_HDCP_ACTION"><code>NVAPI_REQUIRE_FURTHER_HDCP_ACTION = -223</code></dt>
   
   <dd></dd>
-    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_REQUIRE_FURTHER_HDCP_ACTION"><code>NVAPI_REQUIRE_FURTHER_HDCP_ACTION = -223</code></dt>
+    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_REQUIRES_REBOOT"><code>NVAPI_REQUIRES_REBOOT = -124</code></dt>
   
   <dd></dd>
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_RESOURCE_IN_USE"><code>NVAPI_RESOURCE_IN_USE = -231</code></dt>
@@ -491,13 +498,13 @@ Enum _NvAPI_Status  <a class="header-action link-secondary" title="View source" 
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_RESOURCE_NOT_ACQUIRED"><code>NVAPI_RESOURCE_NOT_ACQUIRED = -203</code></dt>
   
   <dd></dd>
+    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_SET_NOT_ALLOWED"><code>NVAPI_SET_NOT_ALLOWED = -158</code></dt>
+  
+  <dd></dd>
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_SETTING_NOT_FOUND"><code>NVAPI_SETTING_NOT_FOUND = -160</code></dt>
   
   <dd></dd>
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_SETTING_SIZE_TOO_LARGE"><code>NVAPI_SETTING_SIZE_TOO_LARGE = -161</code></dt>
-  
-  <dd></dd>
-    <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_SET_NOT_ALLOWED"><code>NVAPI_SET_NOT_ALLOWED = -158</code></dt>
   
   <dd></dd>
     <dt id="NVAPIWrapper__NvAPI_Status_NVAPI_SHARE_RESOURCE_RELOCATED"><code>NVAPI_SHARE_RESOURCE_RELOCATED = -177</code></dt>

@@ -13,10 +13,10 @@ items:
   - NVAPIWrapper.NVAPIGpuIllumZoneControlParamsDto.GetHashCode
   - NVAPIWrapper.NVAPIGpuIllumZoneControlParamsDto.IsDefault
   - NVAPIWrapper.NVAPIGpuIllumZoneControlParamsDto.NumIllumZonesControl
-  - NVAPIWrapper.NVAPIGpuIllumZoneControlParamsDto.ToNative
-  - NVAPIWrapper.NVAPIGpuIllumZoneControlParamsDto.Zones
   - NVAPIWrapper.NVAPIGpuIllumZoneControlParamsDto.op_Equality(NVAPIWrapper.NVAPIGpuIllumZoneControlParamsDto,NVAPIWrapper.NVAPIGpuIllumZoneControlParamsDto)
   - NVAPIWrapper.NVAPIGpuIllumZoneControlParamsDto.op_Inequality(NVAPIWrapper.NVAPIGpuIllumZoneControlParamsDto,NVAPIWrapper.NVAPIGpuIllumZoneControlParamsDto)
+  - NVAPIWrapper.NVAPIGpuIllumZoneControlParamsDto.ToNative
+  - NVAPIWrapper.NVAPIGpuIllumZoneControlParamsDto.Zones
   langs:
   - csharp
   - vb
@@ -458,7 +458,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

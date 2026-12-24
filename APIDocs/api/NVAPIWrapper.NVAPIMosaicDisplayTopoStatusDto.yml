@@ -12,9 +12,9 @@ items:
   - NVAPIWrapper.NVAPIMosaicDisplayTopoStatusDto.ErrorFlags
   - NVAPIWrapper.NVAPIMosaicDisplayTopoStatusDto.FromNative(NVAPIWrapper.NV_MOSAIC_DISPLAY_TOPO_STATUS)
   - NVAPIWrapper.NVAPIMosaicDisplayTopoStatusDto.GetHashCode
-  - NVAPIWrapper.NVAPIMosaicDisplayTopoStatusDto.WarningFlags
   - NVAPIWrapper.NVAPIMosaicDisplayTopoStatusDto.op_Equality(NVAPIWrapper.NVAPIMosaicDisplayTopoStatusDto,NVAPIWrapper.NVAPIMosaicDisplayTopoStatusDto)
   - NVAPIWrapper.NVAPIMosaicDisplayTopoStatusDto.op_Inequality(NVAPIWrapper.NVAPIMosaicDisplayTopoStatusDto,NVAPIWrapper.NVAPIMosaicDisplayTopoStatusDto)
+  - NVAPIWrapper.NVAPIMosaicDisplayTopoStatusDto.WarningFlags
   langs:
   - csharp
   - vb
@@ -403,7 +403,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

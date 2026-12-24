@@ -5,9 +5,9 @@ items:
   id: _NV_DISPLAYCONFIG_PATH_INFO
   parent: NVAPIWrapper
   children:
+  - NVAPIWrapper._NV_DISPLAYCONFIG_PATH_INFO._bitfield
   - NVAPIWrapper._NV_DISPLAYCONFIG_PATH_INFO.Anonymous
   - NVAPIWrapper._NV_DISPLAYCONFIG_PATH_INFO.IsNonNVIDIAAdapter
-  - NVAPIWrapper._NV_DISPLAYCONFIG_PATH_INFO._bitfield
   - NVAPIWrapper._NV_DISPLAYCONFIG_PATH_INFO.pOSAdapterID
   - NVAPIWrapper._NV_DISPLAYCONFIG_PATH_INFO.reserved
   - NVAPIWrapper._NV_DISPLAYCONFIG_PATH_INFO.reserved_sourceId
@@ -383,7 +383,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

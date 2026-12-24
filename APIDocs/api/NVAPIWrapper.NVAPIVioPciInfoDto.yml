@@ -10,6 +10,8 @@ items:
   - NVAPIWrapper.NVAPIVioPciInfoDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIVioPciInfoDto.FromNative(NVAPIWrapper._NVVIOPCIINFO)
   - NVAPIWrapper.NVAPIVioPciInfoDto.GetHashCode
+  - NVAPIWrapper.NVAPIVioPciInfoDto.op_Equality(NVAPIWrapper.NVAPIVioPciInfoDto,NVAPIWrapper.NVAPIVioPciInfoDto)
+  - NVAPIWrapper.NVAPIVioPciInfoDto.op_Inequality(NVAPIWrapper.NVAPIVioPciInfoDto,NVAPIWrapper.NVAPIVioPciInfoDto)
   - NVAPIWrapper.NVAPIVioPciInfoDto.PciBus
   - NVAPIWrapper.NVAPIVioPciInfoDto.PciDeviceId
   - NVAPIWrapper.NVAPIVioPciInfoDto.PciDomain
@@ -19,8 +21,6 @@ items:
   - NVAPIWrapper.NVAPIVioPciInfoDto.PciSlot
   - NVAPIWrapper.NVAPIVioPciInfoDto.PciSubSystemId
   - NVAPIWrapper.NVAPIVioPciInfoDto.ToNative
-  - NVAPIWrapper.NVAPIVioPciInfoDto.op_Equality(NVAPIWrapper.NVAPIVioPciInfoDto,NVAPIWrapper.NVAPIVioPciInfoDto)
-  - NVAPIWrapper.NVAPIVioPciInfoDto.op_Inequality(NVAPIWrapper.NVAPIVioPciInfoDto,NVAPIWrapper.NVAPIVioPciInfoDto)
   langs:
   - csharp
   - vb
@@ -571,7 +571,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

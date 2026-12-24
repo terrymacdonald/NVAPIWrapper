@@ -13,6 +13,8 @@ items:
   - NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto.GetHashCode
   - NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto.Name
   - NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto.NameIsAvailable
+  - NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto.op_Equality(NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto,NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto)
+  - NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto.op_Inequality(NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto,NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto)
   - NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto.PositionIsAvailable
   - NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto.PositionX
   - NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto.PositionY
@@ -22,8 +24,6 @@ items:
   - NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto.SetName
   - NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto.SetPosition
   - NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto.ToNative
-  - NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto.op_Equality(NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto,NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto)
-  - NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto.op_Inequality(NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto,NVAPIWrapper.NVAPINvManagedDedicatedDisplayMetadataDto)
   langs:
   - csharp
   - vb
@@ -697,7 +697,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

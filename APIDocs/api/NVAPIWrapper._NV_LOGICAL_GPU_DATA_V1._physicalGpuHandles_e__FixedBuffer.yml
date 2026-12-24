@@ -5,7 +5,6 @@ items:
   id: _NV_LOGICAL_GPU_DATA_V1._physicalGpuHandles_e__FixedBuffer
   parent: NVAPIWrapper
   children:
-  - NVAPIWrapper._NV_LOGICAL_GPU_DATA_V1._physicalGpuHandles_e__FixedBuffer.Item(System.Int32)
   - NVAPIWrapper._NV_LOGICAL_GPU_DATA_V1._physicalGpuHandles_e__FixedBuffer.e0
   - NVAPIWrapper._NV_LOGICAL_GPU_DATA_V1._physicalGpuHandles_e__FixedBuffer.e1
   - NVAPIWrapper._NV_LOGICAL_GPU_DATA_V1._physicalGpuHandles_e__FixedBuffer.e10
@@ -70,6 +69,7 @@ items:
   - NVAPIWrapper._NV_LOGICAL_GPU_DATA_V1._physicalGpuHandles_e__FixedBuffer.e7
   - NVAPIWrapper._NV_LOGICAL_GPU_DATA_V1._physicalGpuHandles_e__FixedBuffer.e8
   - NVAPIWrapper._NV_LOGICAL_GPU_DATA_V1._physicalGpuHandles_e__FixedBuffer.e9
+  - NVAPIWrapper._NV_LOGICAL_GPU_DATA_V1._physicalGpuHandles_e__FixedBuffer.Item(System.Int32)
   langs:
   - csharp
   - vb
@@ -1864,7 +1864,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -7,6 +7,7 @@ items:
   children:
   - NVAPIWrapper._NVDRS_SETTING_TYPE.NVDRS_BINARY_TYPE
   - NVAPIWrapper._NVDRS_SETTING_TYPE.NVDRS_DWORD_TYPE
+  - NVAPIWrapper._NVDRS_SETTING_TYPE.NVDRS_FLOAT_TYPE
   - NVAPIWrapper._NVDRS_SETTING_TYPE.NVDRS_QWORD_TYPE
   - NVAPIWrapper._NVDRS_SETTING_TYPE.NVDRS_STRING_TYPE
   - NVAPIWrapper._NVDRS_SETTING_TYPE.NVDRS_WSTRING_TYPE
@@ -167,10 +168,36 @@ items:
     content: NVDRS_QWORD_TYPE = 4
     return:
       type: NVAPIWrapper._NVDRS_SETTING_TYPE
+- uid: NVAPIWrapper._NVDRS_SETTING_TYPE.NVDRS_FLOAT_TYPE
+  commentId: F:NVAPIWrapper._NVDRS_SETTING_TYPE.NVDRS_FLOAT_TYPE
+  id: NVDRS_FLOAT_TYPE
+  parent: NVAPIWrapper._NVDRS_SETTING_TYPE
+  langs:
+  - csharp
+  - vb
+  name: NVDRS_FLOAT_TYPE
+  nameWithType: _NVDRS_SETTING_TYPE.NVDRS_FLOAT_TYPE
+  fullName: NVAPIWrapper._NVDRS_SETTING_TYPE.NVDRS_FLOAT_TYPE
+  type: Field
+  source:
+    remote:
+      path: NVAPIWrapper/cs_generated/_NVDRS_SETTING_TYPE.cs
+      branch: develop
+      repo: https://github.com/terrymacdonald/NVAPIWrapper.git
+    id: NVDRS_FLOAT_TYPE
+    path: ../NVAPIWrapper/cs_generated/_NVDRS_SETTING_TYPE.cs
+    startLine: 21
+  assemblies:
+  - NVAPIWrapper
+  namespace: NVAPIWrapper
+  example: []
+  syntax:
+    content: NVDRS_FLOAT_TYPE = 5
+    return:
+      type: NVAPIWrapper._NVDRS_SETTING_TYPE
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -10,9 +10,9 @@ items:
   - NVAPIWrapper.NVAPIGpuDynamicPstateUtilizationDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIGpuDynamicPstateUtilizationDto.GetHashCode
   - NVAPIWrapper.NVAPIGpuDynamicPstateUtilizationDto.IsPresent
-  - NVAPIWrapper.NVAPIGpuDynamicPstateUtilizationDto.Percentage
   - NVAPIWrapper.NVAPIGpuDynamicPstateUtilizationDto.op_Equality(NVAPIWrapper.NVAPIGpuDynamicPstateUtilizationDto,NVAPIWrapper.NVAPIGpuDynamicPstateUtilizationDto)
   - NVAPIWrapper.NVAPIGpuDynamicPstateUtilizationDto.op_Inequality(NVAPIWrapper.NVAPIGpuDynamicPstateUtilizationDto,NVAPIWrapper.NVAPIGpuDynamicPstateUtilizationDto)
+  - NVAPIWrapper.NVAPIGpuDynamicPstateUtilizationDto.Percentage
   langs:
   - csharp
   - vb
@@ -318,7 +318,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

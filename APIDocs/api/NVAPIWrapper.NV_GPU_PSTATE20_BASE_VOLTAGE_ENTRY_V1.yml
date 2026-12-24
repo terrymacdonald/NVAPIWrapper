@@ -9,8 +9,8 @@ items:
   - NVAPIWrapper.NV_GPU_PSTATE20_BASE_VOLTAGE_ENTRY_V1.bIsEditable
   - NVAPIWrapper.NV_GPU_PSTATE20_BASE_VOLTAGE_ENTRY_V1.domainId
   - NVAPIWrapper.NV_GPU_PSTATE20_BASE_VOLTAGE_ENTRY_V1.reserved
-  - NVAPIWrapper.NV_GPU_PSTATE20_BASE_VOLTAGE_ENTRY_V1.voltDelta_uV
   - NVAPIWrapper.NV_GPU_PSTATE20_BASE_VOLTAGE_ENTRY_V1.volt_uV
+  - NVAPIWrapper.NV_GPU_PSTATE20_BASE_VOLTAGE_ENTRY_V1.voltDelta_uV
   langs:
   - csharp
   - vb
@@ -214,7 +214,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

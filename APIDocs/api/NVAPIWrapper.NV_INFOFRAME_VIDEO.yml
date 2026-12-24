@@ -5,8 +5,6 @@ items:
   id: NV_INFOFRAME_VIDEO
   parent: NVAPIWrapper
   children:
-  - NVAPIWrapper.NV_INFOFRAME_VIDEO.Future17
-  - NVAPIWrapper.NV_INFOFRAME_VIDEO.Future47
   - NVAPIWrapper.NV_INFOFRAME_VIDEO._bitfield1
   - NVAPIWrapper.NV_INFOFRAME_VIDEO._bitfield2
   - NVAPIWrapper.NV_INFOFRAME_VIDEO._bitfield3
@@ -17,10 +15,12 @@ items:
   - NVAPIWrapper.NV_INFOFRAME_VIDEO.activeFormatInfoPresent
   - NVAPIWrapper.NV_INFOFRAME_VIDEO.barInfo
   - NVAPIWrapper.NV_INFOFRAME_VIDEO.bottom_bar
-  - NVAPIWrapper.NV_INFOFRAME_VIDEO.colorSpace
   - NVAPIWrapper.NV_INFOFRAME_VIDEO.colorimetry
+  - NVAPIWrapper.NV_INFOFRAME_VIDEO.colorSpace
   - NVAPIWrapper.NV_INFOFRAME_VIDEO.contentTypes
   - NVAPIWrapper.NV_INFOFRAME_VIDEO.extendedColorimetry
+  - NVAPIWrapper.NV_INFOFRAME_VIDEO.Future17
+  - NVAPIWrapper.NV_INFOFRAME_VIDEO.Future47
   - NVAPIWrapper.NV_INFOFRAME_VIDEO.itContent
   - NVAPIWrapper.NV_INFOFRAME_VIDEO.left_bar
   - NVAPIWrapper.NV_INFOFRAME_VIDEO.nonuniformScaling
@@ -856,7 +856,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

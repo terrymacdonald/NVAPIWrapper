@@ -14,10 +14,10 @@ items:
   - NVAPIWrapper.NVAPILicensableFeaturesDto.IsLicenseSupported
   - NVAPIWrapper.NVAPILicensableFeaturesDto.LicensableFeatureCount
   - NVAPIWrapper.NVAPILicensableFeaturesDto.LicenseDetails
-  - NVAPIWrapper.NVAPILicensableFeaturesDto.Signature
-  - NVAPIWrapper.NVAPILicensableFeaturesDto.ToNative
   - NVAPIWrapper.NVAPILicensableFeaturesDto.op_Equality(NVAPIWrapper.NVAPILicensableFeaturesDto,NVAPIWrapper.NVAPILicensableFeaturesDto)
   - NVAPIWrapper.NVAPILicensableFeaturesDto.op_Inequality(NVAPIWrapper.NVAPILicensableFeaturesDto,NVAPIWrapper.NVAPILicensableFeaturesDto)
+  - NVAPIWrapper.NVAPILicensableFeaturesDto.Signature
+  - NVAPIWrapper.NVAPILicensableFeaturesDto.ToNative
   langs:
   - csharp
   - vb
@@ -492,7 +492,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

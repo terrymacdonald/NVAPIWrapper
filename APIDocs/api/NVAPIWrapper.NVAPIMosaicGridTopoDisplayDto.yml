@@ -12,13 +12,13 @@ items:
   - NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto.FromNative(NVAPIWrapper._NV_MOSAIC_GRID_TOPO_DISPLAY_V2)
   - NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto.GetHashCode
+  - NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto.op_Equality(NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto,NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto)
+  - NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto.op_Inequality(NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto,NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto)
   - NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto.OverlapX
   - NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto.OverlapY
   - NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto.PixelShiftType
   - NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto.Rotation
   - NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto.ToNative
-  - NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto.op_Equality(NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto,NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto)
-  - NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto.op_Inequality(NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto,NVAPIWrapper.NVAPIMosaicGridTopoDisplayDto)
   langs:
   - csharp
   - vb
@@ -532,7 +532,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

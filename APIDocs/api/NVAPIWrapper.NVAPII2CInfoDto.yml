@@ -17,11 +17,11 @@ items:
   - NVAPIWrapper.NVAPII2CInfoDto.I2cSpeedKhz
   - NVAPIWrapper.NVAPII2CInfoDto.IsDDCPort
   - NVAPIWrapper.NVAPII2CInfoDto.IsPortIdSet
+  - NVAPIWrapper.NVAPII2CInfoDto.op_Equality(NVAPIWrapper.NVAPII2CInfoDto,NVAPIWrapper.NVAPII2CInfoDto)
+  - NVAPIWrapper.NVAPII2CInfoDto.op_Inequality(NVAPIWrapper.NVAPII2CInfoDto,NVAPIWrapper.NVAPII2CInfoDto)
   - NVAPIWrapper.NVAPII2CInfoDto.PortId
   - NVAPIWrapper.NVAPII2CInfoDto.RegisterAddress
   - NVAPIWrapper.NVAPII2CInfoDto.ToNative
-  - NVAPIWrapper.NVAPII2CInfoDto.op_Equality(NVAPIWrapper.NVAPII2CInfoDto,NVAPIWrapper.NVAPII2CInfoDto)
-  - NVAPIWrapper.NVAPII2CInfoDto.op_Inequality(NVAPIWrapper.NVAPII2CInfoDto,NVAPIWrapper.NVAPII2CInfoDto)
   langs:
   - csharp
   - vb
@@ -609,7 +609,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

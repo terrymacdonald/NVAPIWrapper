@@ -17,9 +17,9 @@ items:
   - NVAPIWrapper.NVAPINvLinkCapsDto.LinkMask
   - NVAPIWrapper.NVAPINvLinkCapsDto.LowestNciVersion
   - NVAPIWrapper.NVAPINvLinkCapsDto.LowestNvlinkVersion
-  - NVAPIWrapper.NVAPINvLinkCapsDto.ToNative
   - NVAPIWrapper.NVAPINvLinkCapsDto.op_Equality(NVAPIWrapper.NVAPINvLinkCapsDto,NVAPIWrapper.NVAPINvLinkCapsDto)
   - NVAPIWrapper.NVAPINvLinkCapsDto.op_Inequality(NVAPIWrapper.NVAPINvLinkCapsDto,NVAPIWrapper.NVAPINvLinkCapsDto)
+  - NVAPIWrapper.NVAPINvLinkCapsDto.ToNative
   langs:
   - csharp
   - vb
@@ -560,7 +560,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -14,11 +14,11 @@ items:
   - NVAPIWrapper.NVAPIMosaicTopoDetailsDto.GpuLayout
   - NVAPIWrapper.NVAPIMosaicTopoDetailsDto.HasLogicalGpu
   - NVAPIWrapper.NVAPIMosaicTopoDetailsDto.LogicalGpuHandleValue
+  - NVAPIWrapper.NVAPIMosaicTopoDetailsDto.op_Equality(NVAPIWrapper.NVAPIMosaicTopoDetailsDto,NVAPIWrapper.NVAPIMosaicTopoDetailsDto)
+  - NVAPIWrapper.NVAPIMosaicTopoDetailsDto.op_Inequality(NVAPIWrapper.NVAPIMosaicTopoDetailsDto,NVAPIWrapper.NVAPIMosaicTopoDetailsDto)
   - NVAPIWrapper.NVAPIMosaicTopoDetailsDto.RowCount
   - NVAPIWrapper.NVAPIMosaicTopoDetailsDto.ToNative
   - NVAPIWrapper.NVAPIMosaicTopoDetailsDto.ValidityMask
-  - NVAPIWrapper.NVAPIMosaicTopoDetailsDto.op_Equality(NVAPIWrapper.NVAPIMosaicTopoDetailsDto,NVAPIWrapper.NVAPIMosaicTopoDetailsDto)
-  - NVAPIWrapper.NVAPIMosaicTopoDetailsDto.op_Inequality(NVAPIWrapper.NVAPIMosaicTopoDetailsDto,NVAPIWrapper.NVAPIMosaicTopoDetailsDto)
   langs:
   - csharp
   - vb
@@ -538,7 +538,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

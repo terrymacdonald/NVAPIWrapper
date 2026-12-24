@@ -12,9 +12,9 @@ items:
   - NVAPIWrapper.NVAPIGpuBoardInfoDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIGpuBoardInfoDto.FromNative(NVAPIWrapper._NV_BOARD_INFO)
   - NVAPIWrapper.NVAPIGpuBoardInfoDto.GetHashCode
-  - NVAPIWrapper.NVAPIGpuBoardInfoDto.ToNative
   - NVAPIWrapper.NVAPIGpuBoardInfoDto.op_Equality(NVAPIWrapper.NVAPIGpuBoardInfoDto,NVAPIWrapper.NVAPIGpuBoardInfoDto)
   - NVAPIWrapper.NVAPIGpuBoardInfoDto.op_Inequality(NVAPIWrapper.NVAPIGpuBoardInfoDto,NVAPIWrapper.NVAPIGpuBoardInfoDto)
+  - NVAPIWrapper.NVAPIGpuBoardInfoDto.ToNative
   langs:
   - csharp
   - vb
@@ -383,7 +383,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

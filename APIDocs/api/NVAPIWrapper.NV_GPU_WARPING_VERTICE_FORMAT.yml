@@ -5,8 +5,8 @@ items:
   id: NV_GPU_WARPING_VERTICE_FORMAT
   parent: NVAPIWrapper
   children:
-  - NVAPIWrapper.NV_GPU_WARPING_VERTICE_FORMAT.NV_GPU_WARPING_VERTICE_FORMAT_TRIANGLESTRIP_XYUVRQ
   - NVAPIWrapper.NV_GPU_WARPING_VERTICE_FORMAT.NV_GPU_WARPING_VERTICE_FORMAT_TRIANGLES_XYUVRQ
+  - NVAPIWrapper.NV_GPU_WARPING_VERTICE_FORMAT.NV_GPU_WARPING_VERTICE_FORMAT_TRIANGLESTRIP_XYUVRQ
   langs:
   - csharp
   - vb
@@ -86,7 +86,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

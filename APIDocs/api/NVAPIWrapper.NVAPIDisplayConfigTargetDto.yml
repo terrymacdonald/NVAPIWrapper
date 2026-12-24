@@ -13,10 +13,10 @@ items:
   - NVAPIWrapper.NVAPIDisplayConfigTargetDto.FromNative(NVAPIWrapper._NV_DISPLAYCONFIG_PATH_TARGET_INFO_V2)
   - NVAPIWrapper.NVAPIDisplayConfigTargetDto.GetHashCode
   - NVAPIWrapper.NVAPIDisplayConfigTargetDto.HasDetails
-  - NVAPIWrapper.NVAPIDisplayConfigTargetDto.TargetId
-  - NVAPIWrapper.NVAPIDisplayConfigTargetDto.ToNative(NVAPIWrapper._NV_DISPLAYCONFIG_PATH_ADVANCED_TARGET_INFO_V1*)
   - NVAPIWrapper.NVAPIDisplayConfigTargetDto.op_Equality(NVAPIWrapper.NVAPIDisplayConfigTargetDto,NVAPIWrapper.NVAPIDisplayConfigTargetDto)
   - NVAPIWrapper.NVAPIDisplayConfigTargetDto.op_Inequality(NVAPIWrapper.NVAPIDisplayConfigTargetDto,NVAPIWrapper.NVAPIDisplayConfigTargetDto)
+  - NVAPIWrapper.NVAPIDisplayConfigTargetDto.TargetId
+  - NVAPIWrapper.NVAPIDisplayConfigTargetDto.ToNative(NVAPIWrapper._NV_DISPLAYCONFIG_PATH_ADVANCED_TARGET_INFO_V1*)
   langs:
   - csharp
   - vb
@@ -472,7 +472,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

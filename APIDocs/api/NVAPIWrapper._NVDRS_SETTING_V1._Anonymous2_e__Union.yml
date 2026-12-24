@@ -6,6 +6,7 @@ items:
   parent: NVAPIWrapper
   children:
   - NVAPIWrapper._NVDRS_SETTING_V1._Anonymous2_e__Union.binaryCurrentValue
+  - NVAPIWrapper._NVDRS_SETTING_V1._Anonymous2_e__Union.f32CurrentValue
   - NVAPIWrapper._NVDRS_SETTING_V1._Anonymous2_e__Union.u32CurrentValue
   - NVAPIWrapper._NVDRS_SETTING_V1._Anonymous2_e__Union.u64CurrentValue
   - NVAPIWrapper._NVDRS_SETTING_V1._Anonymous2_e__Union.wszCurrentValue
@@ -23,7 +24,7 @@ items:
       repo: https://github.com/terrymacdonald/NVAPIWrapper.git
     id: _Anonymous2_e__Union
     path: ../NVAPIWrapper/cs_generated/_NVDRS_SETTING_V1.cs
-    startLine: 160
+    startLine: 185
   assemblies:
   - NVAPIWrapper
   namespace: NVAPIWrapper
@@ -56,7 +57,7 @@ items:
       repo: https://github.com/terrymacdonald/NVAPIWrapper.git
     id: u32CurrentValue
     path: ../NVAPIWrapper/cs_generated/_NVDRS_SETTING_V1.cs
-    startLine: 166
+    startLine: 191
   assemblies:
   - NVAPIWrapper
   namespace: NVAPIWrapper
@@ -84,7 +85,7 @@ items:
       repo: https://github.com/terrymacdonald/NVAPIWrapper.git
     id: binaryCurrentValue
     path: ../NVAPIWrapper/cs_generated/_NVDRS_SETTING_V1.cs
-    startLine: 171
+    startLine: 196
   assemblies:
   - NVAPIWrapper
   namespace: NVAPIWrapper
@@ -112,7 +113,7 @@ items:
       repo: https://github.com/terrymacdonald/NVAPIWrapper.git
     id: wszCurrentValue
     path: ../NVAPIWrapper/cs_generated/_NVDRS_SETTING_V1.cs
-    startLine: 176
+    startLine: 201
   assemblies:
   - NVAPIWrapper
   namespace: NVAPIWrapper
@@ -140,7 +141,7 @@ items:
       repo: https://github.com/terrymacdonald/NVAPIWrapper.git
     id: u64CurrentValue
     path: ../NVAPIWrapper/cs_generated/_NVDRS_SETTING_V1.cs
-    startLine: 181
+    startLine: 206
   assemblies:
   - NVAPIWrapper
   namespace: NVAPIWrapper
@@ -150,10 +151,37 @@ items:
     return:
       type: System.UInt64
     content.vb: Public u64CurrentValue As ULong
+- uid: NVAPIWrapper._NVDRS_SETTING_V1._Anonymous2_e__Union.f32CurrentValue
+  commentId: F:NVAPIWrapper._NVDRS_SETTING_V1._Anonymous2_e__Union.f32CurrentValue
+  id: f32CurrentValue
+  parent: NVAPIWrapper._NVDRS_SETTING_V1._Anonymous2_e__Union
+  langs:
+  - csharp
+  - vb
+  name: f32CurrentValue
+  nameWithType: _NVDRS_SETTING_V1._Anonymous2_e__Union.f32CurrentValue
+  fullName: NVAPIWrapper._NVDRS_SETTING_V1._Anonymous2_e__Union.f32CurrentValue
+  type: Field
+  source:
+    remote:
+      path: NVAPIWrapper/cs_generated/_NVDRS_SETTING_V1.cs
+      branch: develop
+      repo: https://github.com/terrymacdonald/NVAPIWrapper.git
+    id: f32CurrentValue
+    path: ../NVAPIWrapper/cs_generated/_NVDRS_SETTING_V1.cs
+    startLine: 211
+  assemblies:
+  - NVAPIWrapper
+  namespace: NVAPIWrapper
+  example: []
+  syntax:
+    content: public float f32CurrentValue
+    return:
+      type: System.Single
+    content.vb: Public f32CurrentValue As Single
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper
@@ -434,3 +462,14 @@ references:
   nameWithType.vb: ULong
   fullName.vb: ULong
   name.vb: ULong
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.single
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single

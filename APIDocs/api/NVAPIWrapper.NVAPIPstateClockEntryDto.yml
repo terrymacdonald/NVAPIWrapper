@@ -17,13 +17,13 @@ items:
   - NVAPIWrapper.NVAPIPstateClockEntryDto.IsEditable
   - NVAPIWrapper.NVAPIPstateClockEntryDto.MaxFreqKHz
   - NVAPIWrapper.NVAPIPstateClockEntryDto.MinFreqKHz
+  - NVAPIWrapper.NVAPIPstateClockEntryDto.op_Equality(NVAPIWrapper.NVAPIPstateClockEntryDto,NVAPIWrapper.NVAPIPstateClockEntryDto)
+  - NVAPIWrapper.NVAPIPstateClockEntryDto.op_Inequality(NVAPIWrapper.NVAPIPstateClockEntryDto,NVAPIWrapper.NVAPIPstateClockEntryDto)
   - NVAPIWrapper.NVAPIPstateClockEntryDto.RangeMaxVoltageUv
   - NVAPIWrapper.NVAPIPstateClockEntryDto.RangeMinVoltageUv
   - NVAPIWrapper.NVAPIPstateClockEntryDto.RangeVoltageDomainId
   - NVAPIWrapper.NVAPIPstateClockEntryDto.ToNative
   - NVAPIWrapper.NVAPIPstateClockEntryDto.TypeId
-  - NVAPIWrapper.NVAPIPstateClockEntryDto.op_Equality(NVAPIWrapper.NVAPIPstateClockEntryDto,NVAPIWrapper.NVAPIPstateClockEntryDto)
-  - NVAPIWrapper.NVAPIPstateClockEntryDto.op_Inequality(NVAPIWrapper.NVAPIPstateClockEntryDto,NVAPIWrapper.NVAPIPstateClockEntryDto)
   langs:
   - csharp
   - vb
@@ -709,7 +709,6 @@ references:
   fullName: NVAPIWrapper.NV_GPU_PSTATE20_CLOCK_ENTRY_V1
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

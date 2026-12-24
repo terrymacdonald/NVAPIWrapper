@@ -9,9 +9,9 @@ items:
   - NVAPIWrapper.NVAPIMosaicDisplaySettingsDto.Equals(NVAPIWrapper.NVAPIMosaicDisplaySettingsDto)
   - NVAPIWrapper.NVAPIMosaicDisplaySettingsDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIMosaicDisplaySettingsDto.GetHashCode
-  - NVAPIWrapper.NVAPIMosaicDisplaySettingsDto.Settings
   - NVAPIWrapper.NVAPIMosaicDisplaySettingsDto.op_Equality(NVAPIWrapper.NVAPIMosaicDisplaySettingsDto,NVAPIWrapper.NVAPIMosaicDisplaySettingsDto)
   - NVAPIWrapper.NVAPIMosaicDisplaySettingsDto.op_Inequality(NVAPIWrapper.NVAPIMosaicDisplaySettingsDto,NVAPIWrapper.NVAPIMosaicDisplaySettingsDto)
+  - NVAPIWrapper.NVAPIMosaicDisplaySettingsDto.Settings
   langs:
   - csharp
   - vb
@@ -301,7 +301,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

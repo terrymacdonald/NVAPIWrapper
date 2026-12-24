@@ -14,12 +14,12 @@ items:
   - NVAPIWrapper.NVAPINGXOverrideStateDto.FrameGenerationCount
   - NVAPIWrapper.NVAPINGXOverrideStateDto.FrameGenerationPreset
   - NVAPIWrapper.NVAPINGXOverrideStateDto.GetHashCode
+  - NVAPIWrapper.NVAPINGXOverrideStateDto.op_Equality(NVAPIWrapper.NVAPINGXOverrideStateDto,NVAPIWrapper.NVAPINGXOverrideStateDto)
+  - NVAPIWrapper.NVAPINGXOverrideStateDto.op_Inequality(NVAPIWrapper.NVAPINGXOverrideStateDto,NVAPIWrapper.NVAPINGXOverrideStateDto)
   - NVAPIWrapper.NVAPINGXOverrideStateDto.PerformanceMode
   - NVAPIWrapper.NVAPINGXOverrideStateDto.ProcessId
   - NVAPIWrapper.NVAPINGXOverrideStateDto.RenderPreset
   - NVAPIWrapper.NVAPINGXOverrideStateDto.ScalingRatio
-  - NVAPIWrapper.NVAPINGXOverrideStateDto.op_Equality(NVAPIWrapper.NVAPINGXOverrideStateDto,NVAPIWrapper.NVAPINGXOverrideStateDto)
-  - NVAPIWrapper.NVAPINGXOverrideStateDto.op_Inequality(NVAPIWrapper.NVAPINGXOverrideStateDto,NVAPIWrapper.NVAPINGXOverrideStateDto)
   langs:
   - csharp
   - vb
@@ -572,7 +572,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -11,10 +11,10 @@ items:
   - NVAPIWrapper.NVAPIGpuVirtualizationInfoDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIGpuVirtualizationInfoDto.FromNative(NVAPIWrapper._NV_GPU_VIRTUALIZATION_INFO)
   - NVAPIWrapper.NVAPIGpuVirtualizationInfoDto.GetHashCode
-  - NVAPIWrapper.NVAPIGpuVirtualizationInfoDto.ToNative
-  - NVAPIWrapper.NVAPIGpuVirtualizationInfoDto.VirtualizationMode
   - NVAPIWrapper.NVAPIGpuVirtualizationInfoDto.op_Equality(NVAPIWrapper.NVAPIGpuVirtualizationInfoDto,NVAPIWrapper.NVAPIGpuVirtualizationInfoDto)
   - NVAPIWrapper.NVAPIGpuVirtualizationInfoDto.op_Inequality(NVAPIWrapper.NVAPIGpuVirtualizationInfoDto,NVAPIWrapper.NVAPIGpuVirtualizationInfoDto)
+  - NVAPIWrapper.NVAPIGpuVirtualizationInfoDto.ToNative
+  - NVAPIWrapper.NVAPIGpuVirtualizationInfoDto.VirtualizationMode
   langs:
   - csharp
   - vb
@@ -390,7 +390,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

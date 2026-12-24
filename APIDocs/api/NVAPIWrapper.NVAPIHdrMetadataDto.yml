@@ -11,9 +11,9 @@ items:
   - NVAPIWrapper.NVAPIHdrMetadataDto.FromNative(NVAPIWrapper._NV_HDR_METADATA_V1)
   - NVAPIWrapper.NVAPIHdrMetadataDto.GetHashCode
   - NVAPIWrapper.NVAPIHdrMetadataDto.Metadata
-  - NVAPIWrapper.NVAPIHdrMetadataDto.ToNative
   - NVAPIWrapper.NVAPIHdrMetadataDto.op_Equality(NVAPIWrapper.NVAPIHdrMetadataDto,NVAPIWrapper.NVAPIHdrMetadataDto)
   - NVAPIWrapper.NVAPIHdrMetadataDto.op_Inequality(NVAPIWrapper.NVAPIHdrMetadataDto,NVAPIWrapper.NVAPIHdrMetadataDto)
+  - NVAPIWrapper.NVAPIHdrMetadataDto.ToNative
   langs:
   - csharp
   - vb
@@ -362,7 +362,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -5,7 +5,6 @@ items:
   id: _NV_HDR_CAPABILITIES_V3._dv_static_metadata_e__Struct
   parent: NVAPIWrapper
   children:
-  - NVAPIWrapper._NV_HDR_CAPABILITIES_V3._dv_static_metadata_e__Struct.VSVDB_version
   - NVAPIWrapper._NV_HDR_CAPABILITIES_V3._dv_static_metadata_e__Struct._bitfield
   - NVAPIWrapper._NV_HDR_CAPABILITIES_V3._dv_static_metadata_e__Struct.backlt_min_luma
   - NVAPIWrapper._NV_HDR_CAPABILITIES_V3._dv_static_metadata_e__Struct.cc_blue_x
@@ -23,11 +22,12 @@ items:
   - NVAPIWrapper._NV_HDR_CAPABILITIES_V3._dv_static_metadata_e__Struct.reserved
   - NVAPIWrapper._NV_HDR_CAPABILITIES_V3._dv_static_metadata_e__Struct.supports_10b_12b_444
   - NVAPIWrapper._NV_HDR_CAPABILITIES_V3._dv_static_metadata_e__Struct.supports_2160p60hz
-  - NVAPIWrapper._NV_HDR_CAPABILITIES_V3._dv_static_metadata_e__Struct.supports_YUV422_12bit
   - NVAPIWrapper._NV_HDR_CAPABILITIES_V3._dv_static_metadata_e__Struct.supports_backlight_control
   - NVAPIWrapper._NV_HDR_CAPABILITIES_V3._dv_static_metadata_e__Struct.supports_global_dimming
+  - NVAPIWrapper._NV_HDR_CAPABILITIES_V3._dv_static_metadata_e__Struct.supports_YUV422_12bit
   - NVAPIWrapper._NV_HDR_CAPABILITIES_V3._dv_static_metadata_e__Struct.target_max_luminance
   - NVAPIWrapper._NV_HDR_CAPABILITIES_V3._dv_static_metadata_e__Struct.target_min_luminance
+  - NVAPIWrapper._NV_HDR_CAPABILITIES_V3._dv_static_metadata_e__Struct.VSVDB_version
   langs:
   - csharp
   - vb
@@ -727,7 +727,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -12,12 +12,12 @@ items:
   - NVAPIWrapper.NVAPITimingInputDto.FromNative(NVAPIWrapper._NV_TIMING_INPUT)
   - NVAPIWrapper.NVAPITimingInputDto.GetHashCode
   - NVAPIWrapper.NVAPITimingInputDto.Height
+  - NVAPIWrapper.NVAPITimingInputDto.op_Equality(NVAPIWrapper.NVAPITimingInputDto,NVAPIWrapper.NVAPITimingInputDto)
+  - NVAPIWrapper.NVAPITimingInputDto.op_Inequality(NVAPIWrapper.NVAPITimingInputDto,NVAPIWrapper.NVAPITimingInputDto)
   - NVAPIWrapper.NVAPITimingInputDto.OverrideType
   - NVAPIWrapper.NVAPITimingInputDto.RefreshRate
   - NVAPIWrapper.NVAPITimingInputDto.ToNative
   - NVAPIWrapper.NVAPITimingInputDto.Width
-  - NVAPIWrapper.NVAPITimingInputDto.op_Equality(NVAPIWrapper.NVAPITimingInputDto,NVAPIWrapper.NVAPITimingInputDto)
-  - NVAPIWrapper.NVAPITimingInputDto.op_Inequality(NVAPIWrapper.NVAPITimingInputDto,NVAPIWrapper.NVAPITimingInputDto)
   langs:
   - csharp
   - vb
@@ -498,7 +498,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

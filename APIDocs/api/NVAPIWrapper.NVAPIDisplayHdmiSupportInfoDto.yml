@@ -11,9 +11,9 @@ items:
   - NVAPIWrapper.NVAPIDisplayHdmiSupportInfoDto.FromNative(NVAPIWrapper._NV_HDMI_SUPPORT_INFO_V2)
   - NVAPIWrapper.NVAPIDisplayHdmiSupportInfoDto.GetHashCode
   - NVAPIWrapper.NVAPIDisplayHdmiSupportInfoDto.Info
-  - NVAPIWrapper.NVAPIDisplayHdmiSupportInfoDto.ToNative
   - NVAPIWrapper.NVAPIDisplayHdmiSupportInfoDto.op_Equality(NVAPIWrapper.NVAPIDisplayHdmiSupportInfoDto,NVAPIWrapper.NVAPIDisplayHdmiSupportInfoDto)
   - NVAPIWrapper.NVAPIDisplayHdmiSupportInfoDto.op_Inequality(NVAPIWrapper.NVAPIDisplayHdmiSupportInfoDto,NVAPIWrapper.NVAPIDisplayHdmiSupportInfoDto)
+  - NVAPIWrapper.NVAPIDisplayHdmiSupportInfoDto.ToNative
   langs:
   - csharp
   - vb
@@ -362,7 +362,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

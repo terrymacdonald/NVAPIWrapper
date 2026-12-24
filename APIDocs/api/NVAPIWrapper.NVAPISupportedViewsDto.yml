@@ -10,10 +10,10 @@ items:
   - NVAPIWrapper.NVAPISupportedViewsDto.Equals(System.Object)
   - NVAPIWrapper.NVAPISupportedViewsDto.FromNative(NVAPIWrapper._NV_TARGET_VIEW_MODE[])
   - NVAPIWrapper.NVAPISupportedViewsDto.GetHashCode
-  - NVAPIWrapper.NVAPISupportedViewsDto.ToNative
-  - NVAPIWrapper.NVAPISupportedViewsDto.Views
   - NVAPIWrapper.NVAPISupportedViewsDto.op_Equality(NVAPIWrapper.NVAPISupportedViewsDto,NVAPIWrapper.NVAPISupportedViewsDto)
   - NVAPIWrapper.NVAPISupportedViewsDto.op_Inequality(NVAPIWrapper.NVAPISupportedViewsDto,NVAPIWrapper.NVAPISupportedViewsDto)
+  - NVAPIWrapper.NVAPISupportedViewsDto.ToNative
+  - NVAPIWrapper.NVAPISupportedViewsDto.Views
   langs:
   - csharp
   - vb
@@ -365,7 +365,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

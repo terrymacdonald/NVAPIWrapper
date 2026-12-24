@@ -12,10 +12,10 @@ items:
   - NVAPIWrapper.NVAPIPciIdentifiers.ExtDeviceId
   - NVAPIWrapper.NVAPIPciIdentifiers.FromNative(System.UInt32,System.UInt32,System.UInt32,System.UInt32)
   - NVAPIWrapper.NVAPIPciIdentifiers.GetHashCode
-  - NVAPIWrapper.NVAPIPciIdentifiers.RevisionId
-  - NVAPIWrapper.NVAPIPciIdentifiers.SubSystemId
   - NVAPIWrapper.NVAPIPciIdentifiers.op_Equality(NVAPIWrapper.NVAPIPciIdentifiers,NVAPIWrapper.NVAPIPciIdentifiers)
   - NVAPIWrapper.NVAPIPciIdentifiers.op_Inequality(NVAPIWrapper.NVAPIPciIdentifiers,NVAPIWrapper.NVAPIPciIdentifiers)
+  - NVAPIWrapper.NVAPIPciIdentifiers.RevisionId
+  - NVAPIWrapper.NVAPIPciIdentifiers.SubSystemId
   langs:
   - csharp
   - vb
@@ -435,7 +435,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

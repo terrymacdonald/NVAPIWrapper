@@ -12,9 +12,9 @@ items:
   - NVAPIWrapper.NVAPIHdrCapabilitiesDto.FromNative(NVAPIWrapper._NV_HDR_CAPABILITIES_V3)
   - NVAPIWrapper.NVAPIHdrCapabilitiesDto.GetHashCode
   - NVAPIWrapper.NVAPIHdrCapabilitiesDto.IsHdrSupported
-  - NVAPIWrapper.NVAPIHdrCapabilitiesDto.ToNative
   - NVAPIWrapper.NVAPIHdrCapabilitiesDto.op_Equality(NVAPIWrapper.NVAPIHdrCapabilitiesDto,NVAPIWrapper.NVAPIHdrCapabilitiesDto)
   - NVAPIWrapper.NVAPIHdrCapabilitiesDto.op_Inequality(NVAPIWrapper.NVAPIHdrCapabilitiesDto,NVAPIWrapper.NVAPIHdrCapabilitiesDto)
+  - NVAPIWrapper.NVAPIHdrCapabilitiesDto.ToNative
   langs:
   - csharp
   - vb
@@ -394,7 +394,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

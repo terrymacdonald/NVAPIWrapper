@@ -11,9 +11,9 @@ items:
   - NVAPIWrapper.NVAPIDisplayPortInfoDto.FromNative(NVAPIWrapper._NV_DISPLAY_PORT_INFO_V1)
   - NVAPIWrapper.NVAPIDisplayPortInfoDto.GetHashCode
   - NVAPIWrapper.NVAPIDisplayPortInfoDto.Info
-  - NVAPIWrapper.NVAPIDisplayPortInfoDto.ToNative
   - NVAPIWrapper.NVAPIDisplayPortInfoDto.op_Equality(NVAPIWrapper.NVAPIDisplayPortInfoDto,NVAPIWrapper.NVAPIDisplayPortInfoDto)
   - NVAPIWrapper.NVAPIDisplayPortInfoDto.op_Inequality(NVAPIWrapper.NVAPIDisplayPortInfoDto,NVAPIWrapper.NVAPIDisplayPortInfoDto)
+  - NVAPIWrapper.NVAPIDisplayPortInfoDto.ToNative
   langs:
   - csharp
   - vb
@@ -362,7 +362,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

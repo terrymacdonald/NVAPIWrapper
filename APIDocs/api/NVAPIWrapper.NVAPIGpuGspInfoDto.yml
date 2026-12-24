@@ -12,9 +12,9 @@ items:
   - NVAPIWrapper.NVAPIGpuGspInfoDto.FirmwareVersion
   - NVAPIWrapper.NVAPIGpuGspInfoDto.FromNative(NVAPIWrapper._NV_GPU_GSP_INFO_V1)
   - NVAPIWrapper.NVAPIGpuGspInfoDto.GetHashCode
-  - NVAPIWrapper.NVAPIGpuGspInfoDto.ToNative
   - NVAPIWrapper.NVAPIGpuGspInfoDto.op_Equality(NVAPIWrapper.NVAPIGpuGspInfoDto,NVAPIWrapper.NVAPIGpuGspInfoDto)
   - NVAPIWrapper.NVAPIGpuGspInfoDto.op_Inequality(NVAPIWrapper.NVAPIGpuGspInfoDto,NVAPIWrapper.NVAPIGpuGspInfoDto)
+  - NVAPIWrapper.NVAPIGpuGspInfoDto.ToNative
   langs:
   - csharp
   - vb
@@ -390,7 +390,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

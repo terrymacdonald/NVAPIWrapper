@@ -12,13 +12,13 @@ items:
   - NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto.FromNative(NVAPIWrapper.NV_GPU_PSTATE20_BASE_VOLTAGE_ENTRY_V1)
   - NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto.GetHashCode
   - NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto.IsEditable
+  - NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto.op_Equality(NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto,NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto)
+  - NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto.op_Inequality(NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto,NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto)
   - NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto.ToNative
   - NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto.VoltDeltaMax
   - NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto.VoltDeltaMin
   - NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto.VoltDeltaValue
   - NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto.VoltUv
-  - NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto.op_Equality(NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto,NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto)
-  - NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto.op_Inequality(NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto,NVAPIWrapper.NVAPIPstateBaseVoltageEntryDto)
   langs:
   - csharp
   - vb
@@ -536,7 +536,6 @@ references:
   fullName: NVAPIWrapper.NV_GPU_PSTATE20_BASE_VOLTAGE_ENTRY_V1
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

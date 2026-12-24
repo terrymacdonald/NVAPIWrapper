@@ -13,10 +13,10 @@ items:
   - NVAPIWrapper.NVAPIVirtualRefreshRateDataDto.FromNative(NVAPIWrapper._NV_GET_VIRTUAL_REFRESH_RATE_DATA_V2)
   - NVAPIWrapper.NVAPIVirtualRefreshRateDataDto.GetHashCode
   - NVAPIWrapper.NVAPIVirtualRefreshRateDataDto.IsGamingVrr
-  - NVAPIWrapper.NVAPIVirtualRefreshRateDataDto.RefreshRate1K
-  - NVAPIWrapper.NVAPIVirtualRefreshRateDataDto.ToNative
   - NVAPIWrapper.NVAPIVirtualRefreshRateDataDto.op_Equality(NVAPIWrapper.NVAPIVirtualRefreshRateDataDto,NVAPIWrapper.NVAPIVirtualRefreshRateDataDto)
   - NVAPIWrapper.NVAPIVirtualRefreshRateDataDto.op_Inequality(NVAPIWrapper.NVAPIVirtualRefreshRateDataDto,NVAPIWrapper.NVAPIVirtualRefreshRateDataDto)
+  - NVAPIWrapper.NVAPIVirtualRefreshRateDataDto.RefreshRate1K
+  - NVAPIWrapper.NVAPIVirtualRefreshRateDataDto.ToNative
   langs:
   - csharp
   - vb
@@ -464,7 +464,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

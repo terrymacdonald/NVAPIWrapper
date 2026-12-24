@@ -5,12 +5,12 @@ items:
   id: _NV_PRESENT_BARRIER_FRAME_STATISTICS
   parent: NVAPIWrapper
   children:
+  - NVAPIWrapper._NV_PRESENT_BARRIER_FRAME_STATISTICS.dwVersion
   - NVAPIWrapper._NV_PRESENT_BARRIER_FRAME_STATISTICS.FlipInSyncCount
   - NVAPIWrapper._NV_PRESENT_BARRIER_FRAME_STATISTICS.PresentCount
   - NVAPIWrapper._NV_PRESENT_BARRIER_FRAME_STATISTICS.PresentInSyncCount
   - NVAPIWrapper._NV_PRESENT_BARRIER_FRAME_STATISTICS.RefreshCount
   - NVAPIWrapper._NV_PRESENT_BARRIER_FRAME_STATISTICS.SyncMode
-  - NVAPIWrapper._NV_PRESENT_BARRIER_FRAME_STATISTICS.dwVersion
   langs:
   - csharp
   - vb
@@ -211,7 +211,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

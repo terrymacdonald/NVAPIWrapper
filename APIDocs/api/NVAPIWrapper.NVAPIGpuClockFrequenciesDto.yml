@@ -12,9 +12,9 @@ items:
   - NVAPIWrapper.NVAPIGpuClockFrequenciesDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIGpuClockFrequenciesDto.FromNative(NVAPIWrapper.NV_GPU_CLOCK_FREQUENCIES_V2)
   - NVAPIWrapper.NVAPIGpuClockFrequenciesDto.GetHashCode
-  - NVAPIWrapper.NVAPIGpuClockFrequenciesDto.ToNative
   - NVAPIWrapper.NVAPIGpuClockFrequenciesDto.op_Equality(NVAPIWrapper.NVAPIGpuClockFrequenciesDto,NVAPIWrapper.NVAPIGpuClockFrequenciesDto)
   - NVAPIWrapper.NVAPIGpuClockFrequenciesDto.op_Inequality(NVAPIWrapper.NVAPIGpuClockFrequenciesDto,NVAPIWrapper.NVAPIGpuClockFrequenciesDto)
+  - NVAPIWrapper.NVAPIGpuClockFrequenciesDto.ToNative
   langs:
   - csharp
   - vb
@@ -381,7 +381,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

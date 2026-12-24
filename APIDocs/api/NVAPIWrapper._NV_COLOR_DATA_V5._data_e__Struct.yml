@@ -7,8 +7,8 @@ items:
   children:
   - NVAPIWrapper._NV_COLOR_DATA_V5._data_e__Struct.bpc
   - NVAPIWrapper._NV_COLOR_DATA_V5._data_e__Struct.colorFormat
-  - NVAPIWrapper._NV_COLOR_DATA_V5._data_e__Struct.colorSelectionPolicy
   - NVAPIWrapper._NV_COLOR_DATA_V5._data_e__Struct.colorimetry
+  - NVAPIWrapper._NV_COLOR_DATA_V5._data_e__Struct.colorSelectionPolicy
   - NVAPIWrapper._NV_COLOR_DATA_V5._data_e__Struct.depth
   - NVAPIWrapper._NV_COLOR_DATA_V5._data_e__Struct.dynamicRange
   langs:
@@ -211,7 +211,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

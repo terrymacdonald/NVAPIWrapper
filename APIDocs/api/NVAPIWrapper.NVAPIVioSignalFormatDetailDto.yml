@@ -10,11 +10,11 @@ items:
   - NVAPIWrapper.NVAPIVioSignalFormatDetailDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIVioSignalFormatDetailDto.FromNative(NVAPIWrapper._NVVIOSIGNALFORMATDETAIL)
   - NVAPIWrapper.NVAPIVioSignalFormatDetailDto.GetHashCode
+  - NVAPIWrapper.NVAPIVioSignalFormatDetailDto.op_Equality(NVAPIWrapper.NVAPIVioSignalFormatDetailDto,NVAPIWrapper.NVAPIVioSignalFormatDetailDto)
+  - NVAPIWrapper.NVAPIVioSignalFormatDetailDto.op_Inequality(NVAPIWrapper.NVAPIVioSignalFormatDetailDto,NVAPIWrapper.NVAPIVioSignalFormatDetailDto)
   - NVAPIWrapper.NVAPIVioSignalFormatDetailDto.SignalFormat
   - NVAPIWrapper.NVAPIVioSignalFormatDetailDto.ToNative
   - NVAPIWrapper.NVAPIVioSignalFormatDetailDto.VideoMode
-  - NVAPIWrapper.NVAPIVioSignalFormatDetailDto.op_Equality(NVAPIWrapper.NVAPIVioSignalFormatDetailDto,NVAPIWrapper.NVAPIVioSignalFormatDetailDto)
-  - NVAPIWrapper.NVAPIVioSignalFormatDetailDto.op_Inequality(NVAPIWrapper.NVAPIVioSignalFormatDetailDto,NVAPIWrapper.NVAPIVioSignalFormatDetailDto)
   langs:
   - csharp
   - vb
@@ -379,7 +379,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

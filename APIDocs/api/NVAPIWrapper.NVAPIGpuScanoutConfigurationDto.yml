@@ -11,9 +11,9 @@ items:
   - NVAPIWrapper.NVAPIGpuScanoutConfigurationDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIGpuScanoutConfigurationDto.FromNative(NVAPIWrapper.NvSBox,NVAPIWrapper.NvSBox)
   - NVAPIWrapper.NVAPIGpuScanoutConfigurationDto.GetHashCode
-  - NVAPIWrapper.NVAPIGpuScanoutConfigurationDto.ScanoutRect
   - NVAPIWrapper.NVAPIGpuScanoutConfigurationDto.op_Equality(NVAPIWrapper.NVAPIGpuScanoutConfigurationDto,NVAPIWrapper.NVAPIGpuScanoutConfigurationDto)
   - NVAPIWrapper.NVAPIGpuScanoutConfigurationDto.op_Inequality(NVAPIWrapper.NVAPIGpuScanoutConfigurationDto,NVAPIWrapper.NVAPIGpuScanoutConfigurationDto)
+  - NVAPIWrapper.NVAPIGpuScanoutConfigurationDto.ScanoutRect
   langs:
   - csharp
   - vb
@@ -352,7 +352,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

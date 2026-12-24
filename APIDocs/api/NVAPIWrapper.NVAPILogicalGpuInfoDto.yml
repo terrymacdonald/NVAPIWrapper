@@ -10,12 +10,12 @@ items:
   - NVAPIWrapper.NVAPILogicalGpuInfoDto.FromNative(NVAPIWrapper.NVAPIApiHelper,NVAPIWrapper._NV_LOGICAL_GPU_DATA_V1)
   - NVAPIWrapper.NVAPILogicalGpuInfoDto.GetHashCode
   - NVAPIWrapper.NVAPILogicalGpuInfoDto.HasOsAdapterId
+  - NVAPIWrapper.NVAPILogicalGpuInfoDto.op_Equality(NVAPIWrapper.NVAPILogicalGpuInfoDto,NVAPIWrapper.NVAPILogicalGpuInfoDto)
+  - NVAPIWrapper.NVAPILogicalGpuInfoDto.op_Inequality(NVAPIWrapper.NVAPILogicalGpuInfoDto,NVAPIWrapper.NVAPILogicalGpuInfoDto)
   - NVAPIWrapper.NVAPILogicalGpuInfoDto.OsAdapterId
   - NVAPIWrapper.NVAPILogicalGpuInfoDto.PhysicalGpuCount
   - NVAPIWrapper.NVAPILogicalGpuInfoDto.PhysicalGpus
   - NVAPIWrapper.NVAPILogicalGpuInfoDto.Reserved
-  - NVAPIWrapper.NVAPILogicalGpuInfoDto.op_Equality(NVAPIWrapper.NVAPILogicalGpuInfoDto,NVAPIWrapper.NVAPILogicalGpuInfoDto)
-  - NVAPIWrapper.NVAPILogicalGpuInfoDto.op_Inequality(NVAPIWrapper.NVAPILogicalGpuInfoDto,NVAPIWrapper.NVAPILogicalGpuInfoDto)
   langs:
   - csharp
   - vb
@@ -426,7 +426,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

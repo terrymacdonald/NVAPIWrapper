@@ -15,10 +15,10 @@ items:
   - NVAPIWrapper.NVAPIDrsSettingValuesDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIDrsSettingValuesDto.FromNative(NVAPIWrapper._NVDRS_SETTING_VALUES)
   - NVAPIWrapper.NVAPIDrsSettingValuesDto.GetHashCode
-  - NVAPIWrapper.NVAPIDrsSettingValuesDto.SettingType
-  - NVAPIWrapper.NVAPIDrsSettingValuesDto.StringValues
   - NVAPIWrapper.NVAPIDrsSettingValuesDto.op_Equality(NVAPIWrapper.NVAPIDrsSettingValuesDto,NVAPIWrapper.NVAPIDrsSettingValuesDto)
   - NVAPIWrapper.NVAPIDrsSettingValuesDto.op_Inequality(NVAPIWrapper.NVAPIDrsSettingValuesDto,NVAPIWrapper.NVAPIDrsSettingValuesDto)
+  - NVAPIWrapper.NVAPIDrsSettingValuesDto.SettingType
+  - NVAPIWrapper.NVAPIDrsSettingValuesDto.StringValues
   langs:
   - csharp
   - vb
@@ -533,7 +533,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

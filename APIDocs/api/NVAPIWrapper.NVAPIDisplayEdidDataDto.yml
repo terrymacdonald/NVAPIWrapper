@@ -12,10 +12,10 @@ items:
   - NVAPIWrapper.NVAPIDisplayEdidDataDto.Flags
   - NVAPIWrapper.NVAPIDisplayEdidDataDto.FromNative(NVAPIWrapper._NV_EDID_DATA_V2,NVAPIWrapper.NV_EDID_FLAG)
   - NVAPIWrapper.NVAPIDisplayEdidDataDto.GetHashCode
-  - NVAPIWrapper.NVAPIDisplayEdidDataDto.SizeOfEdid
-  - NVAPIWrapper.NVAPIDisplayEdidDataDto.ToNative(System.Runtime.InteropServices.GCHandle@)
   - NVAPIWrapper.NVAPIDisplayEdidDataDto.op_Equality(NVAPIWrapper.NVAPIDisplayEdidDataDto,NVAPIWrapper.NVAPIDisplayEdidDataDto)
   - NVAPIWrapper.NVAPIDisplayEdidDataDto.op_Inequality(NVAPIWrapper.NVAPIDisplayEdidDataDto,NVAPIWrapper.NVAPIDisplayEdidDataDto)
+  - NVAPIWrapper.NVAPIDisplayEdidDataDto.SizeOfEdid
+  - NVAPIWrapper.NVAPIDisplayEdidDataDto.ToNative(System.Runtime.InteropServices.GCHandle@)
   langs:
   - csharp
   - vb
@@ -440,7 +440,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

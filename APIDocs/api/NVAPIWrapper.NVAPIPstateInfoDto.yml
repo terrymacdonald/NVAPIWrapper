@@ -13,10 +13,10 @@ items:
   - NVAPIWrapper.NVAPIPstateInfoDto.FromNative(NVAPIWrapper._NV_GPU_PERF_PSTATES20_INFO_V2._pstates_e__Struct)
   - NVAPIWrapper.NVAPIPstateInfoDto.GetHashCode
   - NVAPIWrapper.NVAPIPstateInfoDto.IsEditable
-  - NVAPIWrapper.NVAPIPstateInfoDto.PstateId
-  - NVAPIWrapper.NVAPIPstateInfoDto.ToNative
   - NVAPIWrapper.NVAPIPstateInfoDto.op_Equality(NVAPIWrapper.NVAPIPstateInfoDto,NVAPIWrapper.NVAPIPstateInfoDto)
   - NVAPIWrapper.NVAPIPstateInfoDto.op_Inequality(NVAPIWrapper.NVAPIPstateInfoDto,NVAPIWrapper.NVAPIPstateInfoDto)
+  - NVAPIWrapper.NVAPIPstateInfoDto.PstateId
+  - NVAPIWrapper.NVAPIPstateInfoDto.ToNative
   langs:
   - csharp
   - vb
@@ -468,7 +468,6 @@ references:
   fullName: NVAPIWrapper._NV_GPU_PERF_PSTATES20_INFO_V2
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

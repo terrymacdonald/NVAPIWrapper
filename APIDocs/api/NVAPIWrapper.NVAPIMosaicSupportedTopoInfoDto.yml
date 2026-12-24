@@ -11,9 +11,9 @@ items:
   - NVAPIWrapper.NVAPIMosaicSupportedTopoInfoDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIMosaicSupportedTopoInfoDto.FromNative(NVAPIWrapper._NV_MOSAIC_SUPPORTED_TOPO_INFO_V2)
   - NVAPIWrapper.NVAPIMosaicSupportedTopoInfoDto.GetHashCode
-  - NVAPIWrapper.NVAPIMosaicSupportedTopoInfoDto.TopoBriefs
   - NVAPIWrapper.NVAPIMosaicSupportedTopoInfoDto.op_Equality(NVAPIWrapper.NVAPIMosaicSupportedTopoInfoDto,NVAPIWrapper.NVAPIMosaicSupportedTopoInfoDto)
   - NVAPIWrapper.NVAPIMosaicSupportedTopoInfoDto.op_Inequality(NVAPIWrapper.NVAPIMosaicSupportedTopoInfoDto,NVAPIWrapper.NVAPIMosaicSupportedTopoInfoDto)
+  - NVAPIWrapper.NVAPIMosaicSupportedTopoInfoDto.TopoBriefs
   langs:
   - csharp
   - vb
@@ -372,7 +372,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

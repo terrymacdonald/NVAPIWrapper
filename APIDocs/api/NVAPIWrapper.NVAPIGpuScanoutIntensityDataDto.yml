@@ -13,10 +13,10 @@ items:
   - NVAPIWrapper.NVAPIGpuScanoutIntensityDataDto.Height
   - NVAPIWrapper.NVAPIGpuScanoutIntensityDataDto.OffsetTexChannels
   - NVAPIWrapper.NVAPIGpuScanoutIntensityDataDto.OffsetTexture
-  - NVAPIWrapper.NVAPIGpuScanoutIntensityDataDto.ToNative
-  - NVAPIWrapper.NVAPIGpuScanoutIntensityDataDto.Width
   - NVAPIWrapper.NVAPIGpuScanoutIntensityDataDto.op_Equality(NVAPIWrapper.NVAPIGpuScanoutIntensityDataDto,NVAPIWrapper.NVAPIGpuScanoutIntensityDataDto)
   - NVAPIWrapper.NVAPIGpuScanoutIntensityDataDto.op_Inequality(NVAPIWrapper.NVAPIGpuScanoutIntensityDataDto,NVAPIWrapper.NVAPIGpuScanoutIntensityDataDto)
+  - NVAPIWrapper.NVAPIGpuScanoutIntensityDataDto.ToNative
+  - NVAPIWrapper.NVAPIGpuScanoutIntensityDataDto.Width
   langs:
   - csharp
   - vb
@@ -443,7 +443,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

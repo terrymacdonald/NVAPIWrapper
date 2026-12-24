@@ -11,9 +11,9 @@ items:
   - NVAPIWrapper.NVAPIGpuScanoutWarpingStateDto.FromNative(NVAPIWrapper._NV_SCANOUT_WARPING_STATE_DATA)
   - NVAPIWrapper.NVAPIGpuScanoutWarpingStateDto.GetHashCode
   - NVAPIWrapper.NVAPIGpuScanoutWarpingStateDto.IsEnabled
-  - NVAPIWrapper.NVAPIGpuScanoutWarpingStateDto.ToNative
   - NVAPIWrapper.NVAPIGpuScanoutWarpingStateDto.op_Equality(NVAPIWrapper.NVAPIGpuScanoutWarpingStateDto,NVAPIWrapper.NVAPIGpuScanoutWarpingStateDto)
   - NVAPIWrapper.NVAPIGpuScanoutWarpingStateDto.op_Inequality(NVAPIWrapper.NVAPIGpuScanoutWarpingStateDto,NVAPIWrapper.NVAPIGpuScanoutWarpingStateDto)
+  - NVAPIWrapper.NVAPIGpuScanoutWarpingStateDto.ToNative
   langs:
   - csharp
   - vb
@@ -347,7 +347,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

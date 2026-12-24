@@ -11,9 +11,9 @@ items:
   - NVAPIWrapper.NVAPIMonitorColorCapabilitiesDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIMonitorColorCapabilitiesDto.FromNative(NVAPIWrapper._NV_MONITOR_COLOR_DATA[])
   - NVAPIWrapper.NVAPIMonitorColorCapabilitiesDto.GetHashCode
-  - NVAPIWrapper.NVAPIMonitorColorCapabilitiesDto.ToNative
   - NVAPIWrapper.NVAPIMonitorColorCapabilitiesDto.op_Equality(NVAPIWrapper.NVAPIMonitorColorCapabilitiesDto,NVAPIWrapper.NVAPIMonitorColorCapabilitiesDto)
   - NVAPIWrapper.NVAPIMonitorColorCapabilitiesDto.op_Inequality(NVAPIWrapper.NVAPIMonitorColorCapabilitiesDto,NVAPIWrapper.NVAPIMonitorColorCapabilitiesDto)
+  - NVAPIWrapper.NVAPIMonitorColorCapabilitiesDto.ToNative
   langs:
   - csharp
   - vb
@@ -69,11 +69,11 @@ items:
   summary: Color capability entries. Empty array when no capabilities are present.
   example: []
   syntax:
-    content: public _NV_MONITOR_COLOR_DATA[] Capabilities { get; }
+    content: public _NV_MONITOR_COLOR_DATA[] Capabilities { get; set; }
     parameters: []
     return:
       type: NVAPIWrapper._NV_MONITOR_COLOR_DATA[]
-    content.vb: Public ReadOnly Property Capabilities As _NV_MONITOR_COLOR_DATA()
+    content.vb: Public Property Capabilities As _NV_MONITOR_COLOR_DATA()
   overload: NVAPIWrapper.NVAPIMonitorColorCapabilitiesDto.Capabilities*
 - uid: NVAPIWrapper.NVAPIMonitorColorCapabilitiesDto.#ctor(NVAPIWrapper._NV_MONITOR_COLOR_DATA[])
   commentId: M:NVAPIWrapper.NVAPIMonitorColorCapabilitiesDto.#ctor(NVAPIWrapper._NV_MONITOR_COLOR_DATA[])
@@ -365,7 +365,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

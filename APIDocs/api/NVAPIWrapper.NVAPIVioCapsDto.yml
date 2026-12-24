@@ -20,11 +20,11 @@ items:
   - NVAPIWrapper.NVAPIVioCapsDto.FirmwareMinorVersion
   - NVAPIWrapper.NVAPIVioCapsDto.FromNative(NVAPIWrapper._NVVIOCAPS)
   - NVAPIWrapper.NVAPIVioCapsDto.GetHashCode
+  - NVAPIWrapper.NVAPIVioCapsDto.op_Equality(NVAPIWrapper.NVAPIVioCapsDto,NVAPIWrapper.NVAPIVioCapsDto)
+  - NVAPIWrapper.NVAPIVioCapsDto.op_Inequality(NVAPIWrapper.NVAPIVioCapsDto,NVAPIWrapper.NVAPIVioCapsDto)
   - NVAPIWrapper.NVAPIVioCapsDto.OwnerId
   - NVAPIWrapper.NVAPIVioCapsDto.OwnerType
   - NVAPIWrapper.NVAPIVioCapsDto.ToNative
-  - NVAPIWrapper.NVAPIVioCapsDto.op_Equality(NVAPIWrapper.NVAPIVioCapsDto,NVAPIWrapper.NVAPIVioCapsDto)
-  - NVAPIWrapper.NVAPIVioCapsDto.op_Inequality(NVAPIWrapper.NVAPIVioCapsDto,NVAPIWrapper.NVAPIVioCapsDto)
   langs:
   - csharp
   - vb
@@ -730,7 +730,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -12,10 +12,10 @@ items:
   - NVAPIWrapper.NVAPIMosaicTopoBriefDto.FromNative(NVAPIWrapper.NV_MOSAIC_TOPO_BRIEF)
   - NVAPIWrapper.NVAPIMosaicTopoBriefDto.GetHashCode
   - NVAPIWrapper.NVAPIMosaicTopoBriefDto.IsPossible
-  - NVAPIWrapper.NVAPIMosaicTopoBriefDto.ToNative
-  - NVAPIWrapper.NVAPIMosaicTopoBriefDto.Topo
   - NVAPIWrapper.NVAPIMosaicTopoBriefDto.op_Equality(NVAPIWrapper.NVAPIMosaicTopoBriefDto,NVAPIWrapper.NVAPIMosaicTopoBriefDto)
   - NVAPIWrapper.NVAPIMosaicTopoBriefDto.op_Inequality(NVAPIWrapper.NVAPIMosaicTopoBriefDto,NVAPIWrapper.NVAPIMosaicTopoBriefDto)
+  - NVAPIWrapper.NVAPIMosaicTopoBriefDto.ToNative
+  - NVAPIWrapper.NVAPIMosaicTopoBriefDto.Topo
   langs:
   - csharp
   - vb
@@ -433,7 +433,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

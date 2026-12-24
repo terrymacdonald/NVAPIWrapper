@@ -14,6 +14,8 @@ items:
   - NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto.GetHashCode
   - NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto.Interlaced
   - NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto.IsPreferredUnscaledTarget
+  - NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto.op_Equality(NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto,NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto)
+  - NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto.op_Inequality(NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto,NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto)
   - NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto.Primary
   - NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto.RefreshRate1K
   - NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto.Rotation
@@ -22,8 +24,6 @@ items:
   - NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto.TimingOverride
   - NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto.ToNative
   - NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto.TvFormat
-  - NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto.op_Equality(NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto,NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto)
-  - NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto.op_Inequality(NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto,NVAPIWrapper.NVAPIDisplayConfigAdvancedTargetDto)
   langs:
   - csharp
   - vb
@@ -702,7 +702,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

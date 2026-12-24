@@ -21,9 +21,9 @@ items:
   - NVAPIWrapper.NVAPIGpuDisplayIdDto.IsOSVisible
   - NVAPIWrapper.NVAPIGpuDisplayIdDto.IsPhysicallyConnected
   - NVAPIWrapper.NVAPIGpuDisplayIdDto.IsWfd
-  - NVAPIWrapper.NVAPIGpuDisplayIdDto.ToNative
   - NVAPIWrapper.NVAPIGpuDisplayIdDto.op_Equality(NVAPIWrapper.NVAPIGpuDisplayIdDto,NVAPIWrapper.NVAPIGpuDisplayIdDto)
   - NVAPIWrapper.NVAPIGpuDisplayIdDto.op_Inequality(NVAPIWrapper.NVAPIGpuDisplayIdDto,NVAPIWrapper.NVAPIGpuDisplayIdDto)
+  - NVAPIWrapper.NVAPIGpuDisplayIdDto.ToNative
   langs:
   - csharp
   - vb
@@ -672,7 +672,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -14,6 +14,8 @@ items:
   - NVAPIWrapper.NVAPIGSyncControlParametersDto.Interval
   - NVAPIWrapper.NVAPIGSyncControlParametersDto.MultiplyDivideMode
   - NVAPIWrapper.NVAPIGSyncControlParametersDto.MultiplyDivideValue
+  - NVAPIWrapper.NVAPIGSyncControlParametersDto.op_Equality(NVAPIWrapper.NVAPIGSyncControlParametersDto,NVAPIWrapper.NVAPIGSyncControlParametersDto)
+  - NVAPIWrapper.NVAPIGSyncControlParametersDto.op_Inequality(NVAPIWrapper.NVAPIGSyncControlParametersDto,NVAPIWrapper.NVAPIGSyncControlParametersDto)
   - NVAPIWrapper.NVAPIGSyncControlParametersDto.Polarity
   - NVAPIWrapper.NVAPIGSyncControlParametersDto.Source
   - NVAPIWrapper.NVAPIGSyncControlParametersDto.StartupDelay
@@ -21,8 +23,6 @@ items:
   - NVAPIWrapper.NVAPIGSyncControlParametersDto.SyncSourceIsOutput
   - NVAPIWrapper.NVAPIGSyncControlParametersDto.ToNative
   - NVAPIWrapper.NVAPIGSyncControlParametersDto.VideoMode
-  - NVAPIWrapper.NVAPIGSyncControlParametersDto.op_Equality(NVAPIWrapper.NVAPIGSyncControlParametersDto,NVAPIWrapper.NVAPIGSyncControlParametersDto)
-  - NVAPIWrapper.NVAPIGSyncControlParametersDto.op_Inequality(NVAPIWrapper.NVAPIGSyncControlParametersDto,NVAPIWrapper.NVAPIGSyncControlParametersDto)
   langs:
   - csharp
   - vb
@@ -664,7 +664,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

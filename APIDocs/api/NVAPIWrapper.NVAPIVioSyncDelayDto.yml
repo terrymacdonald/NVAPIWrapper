@@ -11,10 +11,10 @@ items:
   - NVAPIWrapper.NVAPIVioSyncDelayDto.FromNative(NVAPIWrapper._NVVIOSYNCDELAY)
   - NVAPIWrapper.NVAPIVioSyncDelayDto.GetHashCode
   - NVAPIWrapper.NVAPIVioSyncDelayDto.HorizontalDelay
-  - NVAPIWrapper.NVAPIVioSyncDelayDto.ToNative
-  - NVAPIWrapper.NVAPIVioSyncDelayDto.VerticalDelay
   - NVAPIWrapper.NVAPIVioSyncDelayDto.op_Equality(NVAPIWrapper.NVAPIVioSyncDelayDto,NVAPIWrapper.NVAPIVioSyncDelayDto)
   - NVAPIWrapper.NVAPIVioSyncDelayDto.op_Inequality(NVAPIWrapper.NVAPIVioSyncDelayDto,NVAPIWrapper.NVAPIVioSyncDelayDto)
+  - NVAPIWrapper.NVAPIVioSyncDelayDto.ToNative
+  - NVAPIWrapper.NVAPIVioSyncDelayDto.VerticalDelay
   langs:
   - csharp
   - vb
@@ -379,7 +379,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -11,8 +11,8 @@ items:
   - NVAPIWrapper._NV_ENCODER_PER_SESSION_INFO_V1.hResolution
   - NVAPIWrapper._NV_ENCODER_PER_SESSION_INFO_V1.processId
   - NVAPIWrapper._NV_ENCODER_PER_SESSION_INFO_V1.sessionId
-  - NVAPIWrapper._NV_ENCODER_PER_SESSION_INFO_V1.vResolution
   - NVAPIWrapper._NV_ENCODER_PER_SESSION_INFO_V1.vgpuInstance
+  - NVAPIWrapper._NV_ENCODER_PER_SESSION_INFO_V1.vResolution
   langs:
   - csharp
   - vb
@@ -269,7 +269,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

@@ -11,9 +11,9 @@ items:
   - NVAPIWrapper.NVAPIVrrInfoDto.FromNative(NVAPIWrapper._NV_GET_VRR_INFO_V1)
   - NVAPIWrapper.NVAPIVrrInfoDto.GetHashCode
   - NVAPIWrapper.NVAPIVrrInfoDto.Info
-  - NVAPIWrapper.NVAPIVrrInfoDto.ToNative
   - NVAPIWrapper.NVAPIVrrInfoDto.op_Equality(NVAPIWrapper.NVAPIVrrInfoDto,NVAPIWrapper.NVAPIVrrInfoDto)
   - NVAPIWrapper.NVAPIVrrInfoDto.op_Inequality(NVAPIWrapper.NVAPIVrrInfoDto,NVAPIWrapper.NVAPIVrrInfoDto)
+  - NVAPIWrapper.NVAPIVrrInfoDto.ToNative
   langs:
   - csharp
   - vb
@@ -362,7 +362,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

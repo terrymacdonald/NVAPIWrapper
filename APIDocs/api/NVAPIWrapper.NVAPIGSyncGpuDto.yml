@@ -15,12 +15,12 @@ items:
   - NVAPIWrapper.NVAPIGSyncGpuDto.HasPhysicalGpu
   - NVAPIWrapper.NVAPIGSyncGpuDto.HasProxyPhysicalGpu
   - NVAPIWrapper.NVAPIGSyncGpuDto.IsSynced
+  - NVAPIWrapper.NVAPIGSyncGpuDto.op_Equality(NVAPIWrapper.NVAPIGSyncGpuDto,NVAPIWrapper.NVAPIGSyncGpuDto)
+  - NVAPIWrapper.NVAPIGSyncGpuDto.op_Inequality(NVAPIWrapper.NVAPIGSyncGpuDto,NVAPIWrapper.NVAPIGSyncGpuDto)
   - NVAPIWrapper.NVAPIGSyncGpuDto.PhysicalGpu
   - NVAPIWrapper.NVAPIGSyncGpuDto.PhysicalGpuHandleValue
   - NVAPIWrapper.NVAPIGSyncGpuDto.ProxyPhysicalGpuHandleValue
   - NVAPIWrapper.NVAPIGSyncGpuDto.ToNative
-  - NVAPIWrapper.NVAPIGSyncGpuDto.op_Equality(NVAPIWrapper.NVAPIGSyncGpuDto,NVAPIWrapper.NVAPIGSyncGpuDto)
-  - NVAPIWrapper.NVAPIGSyncGpuDto.op_Inequality(NVAPIWrapper.NVAPIGSyncGpuDto,NVAPIWrapper.NVAPIGSyncGpuDto)
   langs:
   - csharp
   - vb
@@ -624,7 +624,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

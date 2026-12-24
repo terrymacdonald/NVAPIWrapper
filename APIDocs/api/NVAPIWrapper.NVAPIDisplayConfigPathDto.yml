@@ -12,14 +12,14 @@ items:
   - NVAPIWrapper.NVAPIDisplayConfigPathDto.GetHashCode
   - NVAPIWrapper.NVAPIDisplayConfigPathDto.HasSourceModeInfo
   - NVAPIWrapper.NVAPIDisplayConfigPathDto.IsNonNvidiaAdapter
+  - NVAPIWrapper.NVAPIDisplayConfigPathDto.op_Equality(NVAPIWrapper.NVAPIDisplayConfigPathDto,NVAPIWrapper.NVAPIDisplayConfigPathDto)
+  - NVAPIWrapper.NVAPIDisplayConfigPathDto.op_Inequality(NVAPIWrapper.NVAPIDisplayConfigPathDto,NVAPIWrapper.NVAPIDisplayConfigPathDto)
   - NVAPIWrapper.NVAPIDisplayConfigPathDto.OsAdapterLuid
   - NVAPIWrapper.NVAPIDisplayConfigPathDto.SourceId
   - NVAPIWrapper.NVAPIDisplayConfigPathDto.SourceModeInfo
   - NVAPIWrapper.NVAPIDisplayConfigPathDto.Targets
   - NVAPIWrapper.NVAPIDisplayConfigPathDto.ToNative(NVAPIWrapper._NV_DISPLAYCONFIG_PATH_TARGET_INFO_V2*,System.UInt32,NVAPIWrapper._NV_DISPLAYCONFIG_SOURCE_MODE_INFO_V1*,System.Void*)
   - NVAPIWrapper.NVAPIDisplayConfigPathDto.Version
-  - NVAPIWrapper.NVAPIDisplayConfigPathDto.op_Equality(NVAPIWrapper.NVAPIDisplayConfigPathDto,NVAPIWrapper.NVAPIDisplayConfigPathDto)
-  - NVAPIWrapper.NVAPIDisplayConfigPathDto.op_Inequality(NVAPIWrapper.NVAPIDisplayConfigPathDto,NVAPIWrapper.NVAPIDisplayConfigPathDto)
   langs:
   - csharp
   - vb
@@ -589,7 +589,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

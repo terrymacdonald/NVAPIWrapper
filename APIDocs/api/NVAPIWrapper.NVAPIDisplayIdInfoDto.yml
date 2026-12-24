@@ -11,11 +11,11 @@ items:
   - NVAPIWrapper.NVAPIDisplayIdInfoDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIDisplayIdInfoDto.FromNative(NVAPIWrapper._NV_DISPLAY_ID_INFO_DATA_V1)
   - NVAPIWrapper.NVAPIDisplayIdInfoDto.GetHashCode
+  - NVAPIWrapper.NVAPIDisplayIdInfoDto.op_Equality(NVAPIWrapper.NVAPIDisplayIdInfoDto,NVAPIWrapper.NVAPIDisplayIdInfoDto)
+  - NVAPIWrapper.NVAPIDisplayIdInfoDto.op_Inequality(NVAPIWrapper.NVAPIDisplayIdInfoDto,NVAPIWrapper.NVAPIDisplayIdInfoDto)
   - NVAPIWrapper.NVAPIDisplayIdInfoDto.Reserved
   - NVAPIWrapper.NVAPIDisplayIdInfoDto.TargetId
   - NVAPIWrapper.NVAPIDisplayIdInfoDto.ToNative
-  - NVAPIWrapper.NVAPIDisplayIdInfoDto.op_Equality(NVAPIWrapper.NVAPIDisplayIdInfoDto,NVAPIWrapper.NVAPIDisplayIdInfoDto)
-  - NVAPIWrapper.NVAPIDisplayIdInfoDto.op_Inequality(NVAPIWrapper.NVAPIDisplayIdInfoDto,NVAPIWrapper.NVAPIDisplayIdInfoDto)
   langs:
   - csharp
   - vb
@@ -433,7 +433,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

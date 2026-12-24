@@ -13,9 +13,9 @@ items:
   - NVAPIWrapper.NVAPIGpuHdcpSupportStatusDto.HdcpFuseState
   - NVAPIWrapper.NVAPIGpuHdcpSupportStatusDto.HdcpKeySource
   - NVAPIWrapper.NVAPIGpuHdcpSupportStatusDto.HdcpKeySourceState
-  - NVAPIWrapper.NVAPIGpuHdcpSupportStatusDto.ToNative
   - NVAPIWrapper.NVAPIGpuHdcpSupportStatusDto.op_Equality(NVAPIWrapper.NVAPIGpuHdcpSupportStatusDto,NVAPIWrapper.NVAPIGpuHdcpSupportStatusDto)
   - NVAPIWrapper.NVAPIGpuHdcpSupportStatusDto.op_Inequality(NVAPIWrapper.NVAPIGpuHdcpSupportStatusDto,NVAPIWrapper.NVAPIGpuHdcpSupportStatusDto)
+  - NVAPIWrapper.NVAPIGpuHdcpSupportStatusDto.ToNative
   langs:
   - csharp
   - vb
@@ -411,7 +411,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

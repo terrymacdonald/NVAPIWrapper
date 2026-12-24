@@ -28,9 +28,9 @@ items:
   - NVAPIWrapper._NV_DISPLAY_PORT_INFO_V1.isInternalDp
   - NVAPIWrapper._NV_DISPLAY_PORT_INFO_V1.isMonAdobeRGBCapable
   - NVAPIWrapper._NV_DISPLAY_PORT_INFO_V1.isMonAdobeYCC601Capable
+  - NVAPIWrapper._NV_DISPLAY_PORT_INFO_V1.isMonBT2020cYCCCapable
   - NVAPIWrapper._NV_DISPLAY_PORT_INFO_V1.isMonBT2020RGBCapable
   - NVAPIWrapper._NV_DISPLAY_PORT_INFO_V1.isMonBT2020YCCCapable
-  - NVAPIWrapper._NV_DISPLAY_PORT_INFO_V1.isMonBT2020cYCCCapable
   - NVAPIWrapper._NV_DISPLAY_PORT_INFO_V1.isMonsYCC601Capable
   - NVAPIWrapper._NV_DISPLAY_PORT_INFO_V1.isMonxvYCC601Capable
   - NVAPIWrapper._NV_DISPLAY_PORT_INFO_V1.isMonxvYCC709Capable
@@ -1254,7 +1254,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

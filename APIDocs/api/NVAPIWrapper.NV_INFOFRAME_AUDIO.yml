@@ -5,6 +5,14 @@ items:
   id: NV_INFOFRAME_AUDIO
   parent: NVAPIWrapper
   children:
+  - NVAPIWrapper.NV_INFOFRAME_AUDIO._bitfield1
+  - NVAPIWrapper.NV_INFOFRAME_AUDIO._bitfield2
+  - NVAPIWrapper.NV_INFOFRAME_AUDIO._bitfield3
+  - NVAPIWrapper.NV_INFOFRAME_AUDIO._bitfield4
+  - NVAPIWrapper.NV_INFOFRAME_AUDIO.channelCount
+  - NVAPIWrapper.NV_INFOFRAME_AUDIO.codingExtensionType
+  - NVAPIWrapper.NV_INFOFRAME_AUDIO.codingType
+  - NVAPIWrapper.NV_INFOFRAME_AUDIO.downmixInhibit
   - NVAPIWrapper.NV_INFOFRAME_AUDIO.Future10
   - NVAPIWrapper.NV_INFOFRAME_AUDIO.Future12
   - NVAPIWrapper.NV_INFOFRAME_AUDIO.Future2x
@@ -14,14 +22,6 @@ items:
   - NVAPIWrapper.NV_INFOFRAME_AUDIO.Future7
   - NVAPIWrapper.NV_INFOFRAME_AUDIO.Future8
   - NVAPIWrapper.NV_INFOFRAME_AUDIO.Future9
-  - NVAPIWrapper.NV_INFOFRAME_AUDIO._bitfield1
-  - NVAPIWrapper.NV_INFOFRAME_AUDIO._bitfield2
-  - NVAPIWrapper.NV_INFOFRAME_AUDIO._bitfield3
-  - NVAPIWrapper.NV_INFOFRAME_AUDIO._bitfield4
-  - NVAPIWrapper.NV_INFOFRAME_AUDIO.channelCount
-  - NVAPIWrapper.NV_INFOFRAME_AUDIO.codingExtensionType
-  - NVAPIWrapper.NV_INFOFRAME_AUDIO.codingType
-  - NVAPIWrapper.NV_INFOFRAME_AUDIO.downmixInhibit
   - NVAPIWrapper.NV_INFOFRAME_AUDIO.levelShift
   - NVAPIWrapper.NV_INFOFRAME_AUDIO.lfePlaybackLevel
   - NVAPIWrapper.NV_INFOFRAME_AUDIO.sampleRate
@@ -707,7 +707,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

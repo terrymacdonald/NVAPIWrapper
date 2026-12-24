@@ -10,13 +10,13 @@ items:
   - NVAPIWrapper.NVAPIVioTopologyTargetDto.Equals(System.Object)
   - NVAPIWrapper.NVAPIVioTopologyTargetDto.FromNative(NVAPIWrapper.NVVIOTOPOLOGYTARGET)
   - NVAPIWrapper.NVAPIVioTopologyTargetDto.GetHashCode
+  - NVAPIWrapper.NVAPIVioTopologyTargetDto.op_Equality(NVAPIWrapper.NVAPIVioTopologyTargetDto,NVAPIWrapper.NVAPIVioTopologyTargetDto)
+  - NVAPIWrapper.NVAPIVioTopologyTargetDto.op_Inequality(NVAPIWrapper.NVAPIVioTopologyTargetDto,NVAPIWrapper.NVAPIVioTopologyTargetDto)
   - NVAPIWrapper.NVAPIVioTopologyTargetDto.OutputId
   - NVAPIWrapper.NVAPIVioTopologyTargetDto.PhysicalGpuHandle
   - NVAPIWrapper.NVAPIVioTopologyTargetDto.ToNative
   - NVAPIWrapper.NVAPIVioTopologyTargetDto.VioHandle
   - NVAPIWrapper.NVAPIVioTopologyTargetDto.VioId
-  - NVAPIWrapper.NVAPIVioTopologyTargetDto.op_Equality(NVAPIWrapper.NVAPIVioTopologyTargetDto,NVAPIWrapper.NVAPIVioTopologyTargetDto)
-  - NVAPIWrapper.NVAPIVioTopologyTargetDto.op_Inequality(NVAPIWrapper.NVAPIVioTopologyTargetDto,NVAPIWrapper.NVAPIVioTopologyTargetDto)
   langs:
   - csharp
   - vb
@@ -443,7 +443,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper

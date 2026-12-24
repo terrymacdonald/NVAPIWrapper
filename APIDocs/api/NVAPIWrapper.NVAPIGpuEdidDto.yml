@@ -13,10 +13,10 @@ items:
   - NVAPIWrapper.NVAPIGpuEdidDto.FromNative(NVAPIWrapper.NV_EDID_V3)
   - NVAPIWrapper.NVAPIGpuEdidDto.GetHashCode
   - NVAPIWrapper.NVAPIGpuEdidDto.Offset
-  - NVAPIWrapper.NVAPIGpuEdidDto.SizeOfEdid
-  - NVAPIWrapper.NVAPIGpuEdidDto.ToNative
   - NVAPIWrapper.NVAPIGpuEdidDto.op_Equality(NVAPIWrapper.NVAPIGpuEdidDto,NVAPIWrapper.NVAPIGpuEdidDto)
   - NVAPIWrapper.NVAPIGpuEdidDto.op_Inequality(NVAPIWrapper.NVAPIGpuEdidDto,NVAPIWrapper.NVAPIGpuEdidDto)
+  - NVAPIWrapper.NVAPIGpuEdidDto.SizeOfEdid
+  - NVAPIWrapper.NVAPIGpuEdidDto.ToNative
   langs:
   - csharp
   - vb
@@ -445,7 +445,6 @@ items:
 references:
 - uid: NVAPIWrapper
   commentId: N:NVAPIWrapper
-  href: NVAPIWrapper.html
   name: NVAPIWrapper
   nameWithType: NVAPIWrapper
   fullName: NVAPIWrapper
