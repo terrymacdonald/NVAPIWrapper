@@ -35,6 +35,7 @@
 	<Target Name="CleanClangSharpGenerated" AfterTargets="Clean">
 		<Message Text="Removing ClangSharp generated directory $(ClangSharpGeneratedDir)... " Importance="high" />
 		<RemoveDir Directories="$(ClangSharpGeneratedDir)" Condition="Exists('$(ClangSharpGeneratedDir)')" />
+		<RemoveDir Directories="$(MSBuildProjectDirectory)\..\NVAPIWrapper.NativeTests\generated_tests" Condition="Exists('$(MSBuildProjectDirectory)\..\NVAPIWrapper.NativeTests\generated_tests')" />
 		<Delete Files="$(BaseIntermediateOutputPath)ClangSharp.stamp" Condition="Exists('$(BaseIntermediateOutputPath)ClangSharp.stamp')" />
 	</Target>
 

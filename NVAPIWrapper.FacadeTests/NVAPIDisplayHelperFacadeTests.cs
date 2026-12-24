@@ -1018,4 +1018,47 @@ namespace NVAPIWrapper.FacadeTests
             Assert.Equal(timing, roundTripped);
         }
     }
+
+    public class NVAPIMonitorColorCapabilitiesSerializationTests
+    {
+        [Fact]
+        public void JsonNetRoundTrip_PreservesCapabilities()
+        {
+            var original = new NVAPIMonitorColorCapabilitiesDto(new[]
+            {
+                new _NV_MONITOR_COLOR_DATA { version = 42, colorFormat = _NV_DP_COLOR_FORMAT.NV_DP_COLOR_FORMAT_YCbCr422, backendBitDepths = _NV_DP_BPC.NV_DP_BPC_10 },
+                new _NV_MONITOR_COLOR_DATA { version = 43, colorFormat = _NV_DP_COLOR_FORMAT.NV_DP_COLOR_FORMAT_YCbCr444, backendBitDepths = _NV_DP_BPC.NV_DP_BPC_12 }
+            });
+            var settings = new Newtonsoft.Json.JsonSerializerSettings
+            {
+                MissingMemberHandling = Newtonsoft.Json.MissingMemberHandling.Ignore,
+                NullValueHandling = Newtonsoft.Json.NullValueHandling.Ignore,
+                DefaultValueHandling = Newtonsoft.Json.DefaultValueHandling.Populate,
+                TypeNameHandling = Newtonsoft.Json.TypeNameHandling.Auto,
+                ObjectCreationHandling = Newtonsoft.Json.ObjectCreationHandling.Replace
+            };
+
+            string json = Newtonsoft.Json.JsonConvert.SerializeObject(original, settings);
+            var restored = Newtonsoft.Json.JsonConvert.DeserializeObject<NVAPIMonitorColorCapabilitiesDto>(json, settings);
+
+            Assert.Equal(2, restored.Capabilities.Length);
+            Assert.Equal(original, restored);
+        }
+
+        [Fact]
+        public void SystemTextJsonRoundTrip_PreservesCapabilities()
+        {
+            var original = new NVAPIMonitorColorCapabilitiesDto(new[]
+            {
+                new _NV_MONITOR_COLOR_DATA { version = 42, colorFormat = _NV_DP_COLOR_FORMAT.NV_DP_COLOR_FORMAT_YCbCr422, backendBitDepths = _NV_DP_BPC.NV_DP_BPC_10 }
+            });
+            var options = new System.Text.Json.JsonSerializerOptions { IncludeFields = true };
+
+            string json = System.Text.Json.JsonSerializer.Serialize(original, options);
+            var restored = System.Text.Json.JsonSerializer.Deserialize<NVAPIMonitorColorCapabilitiesDto>(json, options);
+
+            Assert.Single(restored.Capabilities);
+            Assert.Equal(original, restored);
+        }
+    }
 }

@@ -27,6 +27,13 @@
 
   <ItemGroup>
     <ProjectReference Include="..\NVAPIWrapper\NVAPIWrapper.csproj" />
+    <Compile Remove="generated_tests\**\*.cs" />
   </ItemGroup>
+
+  <Target Name="IncludeClangSharpGeneratedTests" BeforeTargets="CoreCompile">
+    <ItemGroup>
+      <Compile Include="generated_tests\**\*.cs" />
+    </ItemGroup>
+  </Target>
 
 </Project>

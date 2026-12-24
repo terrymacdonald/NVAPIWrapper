@@ -4320,9 +4320,9 @@ namespace NVAPIWrapper
     /// </summary>
     public struct NVAPIMonitorColorCapabilitiesDto : IEquatable<NVAPIMonitorColorCapabilitiesDto>
     {
-        private readonly _NV_MONITOR_COLOR_DATA[]? _capabilities;
+        private _NV_MONITOR_COLOR_DATA[]? _capabilities;
         /// <summary>Color capability entries. Empty array when no capabilities are present.</summary>
-        public _NV_MONITOR_COLOR_DATA[] Capabilities => _capabilities ?? Array.Empty<_NV_MONITOR_COLOR_DATA>();
+        public _NV_MONITOR_COLOR_DATA[] Capabilities { get => _capabilities ?? Array.Empty<_NV_MONITOR_COLOR_DATA>(); set => _capabilities = value ?? Array.Empty<_NV_MONITOR_COLOR_DATA>(); }
 
         /// <summary>Create a monitor color capabilities DTO.</summary>
         public NVAPIMonitorColorCapabilitiesDto(_NV_MONITOR_COLOR_DATA[] capabilities)

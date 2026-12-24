@@ -5300,12 +5300,12 @@ namespace NVAPIWrapper
         /// <summary>NVLINK_GET_STATUS_V2.linkMask — bitmask of active links (bit i = link i is in use).</summary>
         public uint LinkMask { get; set; }
 
-        private readonly List<NVAPINvLinkStatusInfoDto>? _linkInfo;
+        private List<NVAPINvLinkStatusInfoDto>? _linkInfo;
         /// <summary>
         /// Active link info entries, one per set bit in <see cref="LinkMask"/> (ordered by ascending link index).
         /// Only links that are active per the bitmask are stored, keeping the list compact.
         /// </summary>
-        public List<NVAPINvLinkStatusInfoDto> LinkInfo => _linkInfo ?? new List<NVAPINvLinkStatusInfoDto>();
+        public List<NVAPINvLinkStatusInfoDto> LinkInfo { get => _linkInfo ?? new List<NVAPINvLinkStatusInfoDto>(); set => _linkInfo = value ?? new List<NVAPINvLinkStatusInfoDto>(); }
 
         /// <summary>Create an NVLINK status DTO.</summary>
         /// <param name="version">Structure version.</param>

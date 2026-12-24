@@ -33,6 +33,14 @@ cd NVAPIWrapper
 ./build_NVAPI.ps1     # restores, regenerates bindings, builds, tests
 ```
 
+The preparation script requires NVAPI SDK 62115 or newer. It downloads NVIDIA's
+current `main` SDK when the installed SDK is outdated or incomplete, validates it
+before replacement, and preserves the previous SDK in a `nvapi-backup-*` folder.
+Updating the SDK also invalidates the binding-generation stamp so the next build
+regenerates bindings from the new headers.
+Clean builds remove both generated bindings and generated native tests, preventing
+obsolete SDK types from leaving stale tests behind.
+
 ### Install / consume the wrapper
 - Local build artifacts: after `./build_NVAPI.ps1`, reference `NVAPIWrapper\bin\Debug\net10.0\NVAPIWrapper.dll` (or `Release` if you build release) from your project.
 - Add as a project reference: add `NVAPIWrapper/NVAPIWrapper.csproj` to your solution and reference it.

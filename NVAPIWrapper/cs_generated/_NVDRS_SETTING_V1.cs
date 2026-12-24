@@ -37,11 +37,11 @@ namespace NVAPIWrapper
         public uint isPredefinedValid;
 
         /// <include file='_NVDRS_SETTING_V1.xml' path='doc/member[@name="_NVDRS_SETTING_V1.Anonymous1"]/*' />
-        [NativeTypeName("__AnonymousRecord_nvapi_L24496_C6")]
+        [NativeTypeName("__AnonymousRecord_nvapi_L24617_C6")]
         public _Anonymous1_e__Union Anonymous1;
 
         /// <include file='_NVDRS_SETTING_V1.xml' path='doc/member[@name="_NVDRS_SETTING_V1.Anonymous2"]/*' />
-        [NativeTypeName("__AnonymousRecord_nvapi_L24505_C6")]
+        [NativeTypeName("__AnonymousRecord_nvapi_L24627_C6")]
         public _Anonymous2_e__Union Anonymous2;
 
         /// <include file='_Anonymous1_e__Union.xml' path='doc/member[@name="_Anonymous1_e__Union.u32PredefinedValue"]/*' />
@@ -81,6 +81,16 @@ namespace NVAPIWrapper
             get
             {
                 return ref Anonymous1.u64PredefinedValue;
+            }
+        }
+
+        /// <include file='_Anonymous1_e__Union.xml' path='doc/member[@name="_Anonymous1_e__Union.f32PredefinedValue"]/*' />
+        [UnscopedRef]
+        public ref float f32PredefinedValue
+        {
+            get
+            {
+                return ref Anonymous1.f32PredefinedValue;
             }
         }
 
@@ -124,6 +134,16 @@ namespace NVAPIWrapper
             }
         }
 
+        /// <include file='_Anonymous2_e__Union.xml' path='doc/member[@name="_Anonymous2_e__Union.f32CurrentValue"]/*' />
+        [UnscopedRef]
+        public ref float f32CurrentValue
+        {
+            get
+            {
+                return ref Anonymous2.f32CurrentValue;
+            }
+        }
+
         /// <include file='_Anonymous1_e__Union.xml' path='doc/member[@name="_Anonymous1_e__Union"]/*' />
         [StructLayout(LayoutKind.Explicit, Pack = 4)]
         public partial struct _Anonymous1_e__Union
@@ -147,6 +167,11 @@ namespace NVAPIWrapper
             [FieldOffset(0)]
             [NativeTypeName("NvU64")]
             public ulong u64PredefinedValue;
+
+            /// <include file='_Anonymous1_e__Union.xml' path='doc/member[@name="_Anonymous1_e__Union.f32PredefinedValue"]/*' />
+            [FieldOffset(0)]
+            [NativeTypeName("NvF32")]
+            public float f32PredefinedValue;
 
             /// <include file='_wszPredefinedValue_e__FixedBuffer.xml' path='doc/member[@name="_wszPredefinedValue_e__FixedBuffer"]/*' />
             [StructLayout(LayoutKind.Sequential, Pack = 4)]
@@ -180,6 +205,11 @@ namespace NVAPIWrapper
             [FieldOffset(0)]
             [NativeTypeName("NvU64")]
             public ulong u64CurrentValue;
+
+            /// <include file='_Anonymous2_e__Union.xml' path='doc/member[@name="_Anonymous2_e__Union.f32CurrentValue"]/*' />
+            [FieldOffset(0)]
+            [NativeTypeName("NvF32")]
+            public float f32CurrentValue;
 
             /// <include file='_wszCurrentValue_e__FixedBuffer.xml' path='doc/member[@name="_wszCurrentValue_e__FixedBuffer"]/*' />
             [StructLayout(LayoutKind.Sequential, Pack = 4)]

@@ -398,6 +398,8 @@ namespace NVAPIWrapper
             new Entry("NvAPI_D3D11_GetCudaTextureObject", 0x9006fa68u),
             new Entry("NvAPI_D3D11_GetResourceGPUVirtualAddress", 0x1819b423u),
             new Entry("NvAPI_D3D12_GetRaytracingCaps", 0x85a6c2a0u),
+            new Entry("NvAPI_D3D12_GetRaytracingShaderIdentifierCaptureReplayData", 0xfa998e93u),
+            new Entry("NvAPI_D3D12_CreateStateObjectWithShaderIdentifierCaptureReplay", 0xe6d0011du),
             new Entry("NvAPI_D3D12_EnableRaytracingValidation", 0x1de5991bu),
             new Entry("NvAPI_D3D12_RegisterRaytracingValidationMessageCallback", 0x8554eb38u),
             new Entry("NvAPI_D3D12_UnregisterRaytracingValidationMessageCallback", 0x26975da6u),

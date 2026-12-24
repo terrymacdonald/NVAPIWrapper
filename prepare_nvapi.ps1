@@ -14,10 +14,8 @@ Write-Host ""
 
 # Define NVAPI-related variables
 $zipUrl = "https://github.com/NVIDIA/nvapi/archive/refs/heads/main.zip"
-$zipFilePath = Join-Path $scriptRoot "nvapi-main.zip"
 $destinationFolder = Join-Path $scriptRoot "nvapi"
-$tempExtractFolder = Join-Path $scriptRoot "nvapi-main"
-$outFolder = Join-Path $scriptRoot "out"
+$minimumSdkVersion = 62115
 
 # Function to validate NVAPI SDK completeness
 function Test-NVAPISDKCompleteness {
@@ -25,7 +23,8 @@ function Test-NVAPISDKCompleteness {
     
     $requiredPaths = @(
         "$NVAPIPath\amd64\nvapi64.lib",
-        "$NVAPIPath\nvapi.h"
+        "$NVAPIPath\nvapi.h",
+        "$NVAPIPath\nvapi_lite_common.h"
     )
     
     $missingFiles = @()
@@ -43,14 +42,31 @@ function Test-NVAPISDKCompleteness {
         return $false
     }
     
-    Write-Host "NVAPI SDK validation passed - all required files present." -ForegroundColor Green
+    try {
+        $header = Get-Content -LiteralPath "$NVAPIPath\nvapi_lite_common.h" -Raw -ErrorAction Stop
+        $versionMatch = [regex]::Match($header, '(?m)^#define\s+NVAPI_SDK_VERSION\s+(\d+)')
+        if (-not $versionMatch.Success) {
+            Write-Host "ERROR: Cannot determine NVAPI SDK version in $NVAPIPath." -ForegroundColor Red
+            return $false
+        }
+        $sdkVersion = [int]$versionMatch.Groups[1].Value
+        if ($sdkVersion -lt $minimumSdkVersion) {
+            Write-Host "NVAPI SDK $sdkVersion is outdated; this wrapper requires $minimumSdkVersion or newer." -ForegroundColor Yellow
+            return $false
+        }
+    } catch {
+        Write-Host "ERROR: Failed to read NVAPI SDK version in ${NVAPIPath}: $_" -ForegroundColor Red
+        return $false
+    }
+
+    Write-Host "NVAPI SDK $sdkVersion validation passed." -ForegroundColor Green
     return $true
 }
 
 # Function to check internet connectivity
 function Test-InternetConnection {
     try {
-        $response = Invoke-WebRequest -Uri "https://www.google.com" -Method Head -TimeoutSec 10 -ErrorAction Stop
+        $response = Invoke-WebRequest -Uri "https://www.google.com" -UseBasicParsing -Method Head -TimeoutSec 10 -ErrorAction Stop
         return $true
     } catch {
         return $false
@@ -157,32 +173,29 @@ Write-Host ""
 Write-Host ""
 Write-Host "=== NVAPI SDK Dependency Check ===" -ForegroundColor Cyan
 
-# Check if NVAPI folder already exists and is complete
+# Keep a compatible SDK; replace outdated or incomplete SDKs only after validating the download.
 if (Test-Path -Path $destinationFolder) {
-    Write-Host "Existing drivers.gpu.control-library folder found. Validating completeness..."
+    Write-Host "Existing NVAPI SDK folder found. Validating completeness and version..."
     if (Test-NVAPISDKCompleteness -NVAPIPath $destinationFolder) {
-        Write-Host "Existing NVAPI SDK is complete. Skipping download." -ForegroundColor Green
+        Write-Host "Existing NVAPI SDK is compatible. Skipping download." -ForegroundColor Green
         
         Write-Host "Project pre-build tasks completed successfully." -ForegroundColor Green
         exit 0
     } else {
-        Write-Host "Existing NVAPI SDK is incomplete. Re-downloading..." -ForegroundColor Yellow
-        try {
-            Remove-Item -Path $destinationFolder -Recurse -Force -ErrorAction Stop
-            Write-Host "Removed incomplete NVAPI folder." -ForegroundColor Green
-        } catch {
-            Write-Host "ERROR: Failed to remove existing NVAPI folder: $_" -ForegroundColor Red
-            exit 1
-        }
+        Write-Host "Existing NVAPI SDK is outdated or incomplete. Downloading a replacement..." -ForegroundColor Yellow
     }
 }
 
-# Download the zip file
+$downloadFolder = Join-Path $scriptRoot (".nvapi-download-" + [guid]::NewGuid().ToString("N"))
+$zipFilePath = Join-Path $downloadFolder "nvapi-main.zip"
+$tempExtractFolder = Join-Path $downloadFolder "nvapi-main"
+$backupFolder = $null
 Write-Host "Downloading the latest version of NVAPI... (may take a while)"
 try {
+    New-Item -ItemType Directory -Path $downloadFolder -ErrorAction Stop | Out-Null
     # Add progress tracking for large downloads
     $ProgressPreference = 'Continue'
-    Invoke-WebRequest -Uri $zipUrl -OutFile $zipFilePath -ErrorAction Stop
+    Invoke-WebRequest -Uri $zipUrl -UseBasicParsing -OutFile $zipFilePath -ErrorAction Stop
     Write-Host "Download succeeded." -ForegroundColor Green
     
     # Validate downloaded file
@@ -197,78 +210,42 @@ try {
     
     Write-Host "Downloaded file validated ($([math]::Round($fileSize/100KB, 2)) KB)." -ForegroundColor Green
     
-} catch {
-    Write-Host "ERROR: Failed to download NVAPI SDK: $_" -ForegroundColor Red
-    # Clean up partial download
-    if (Test-Path -Path $zipFilePath) {
-        Remove-Item -Path $zipFilePath -Force
-    }
-    exit 1
-}
-
-# Unzip the downloaded file into a temporary folder
-Write-Host "Extracting the contents of the zip file... (may take a while)"
-try {
-    Expand-Archive -Path $zipFilePath -DestinationPath . -Force -ErrorAction Stop
+    Write-Host "Extracting the contents of the zip file... (may take a while)"
+    Expand-Archive -Path $zipFilePath -DestinationPath $downloadFolder -ErrorAction Stop
     Write-Host "Extraction completed successfully." -ForegroundColor Green
+    if (-not (Test-NVAPISDKCompleteness -NVAPIPath $tempExtractFolder)) {
+        throw "Downloaded NVAPI SDK is incomplete or incompatible. The existing SDK has not been changed."
+    }
+    if (Test-Path -LiteralPath $destinationFolder) {
+        $backupFolder = Join-Path $scriptRoot ("nvapi-backup-" + [guid]::NewGuid().ToString("N"))
+        Move-Item -LiteralPath $destinationFolder -Destination $backupFolder -ErrorAction Stop
+        Write-Host "Existing SDK backed up to: $backupFolder" -ForegroundColor Cyan
+    }
+    Move-Item -LiteralPath $tempExtractFolder -Destination $destinationFolder -ErrorAction Stop
+    $bindingsStamp = Join-Path $scriptRoot "NVAPIWrapper\obj\ClangSharp.stamp"
+    if (Test-Path -LiteralPath $bindingsStamp) {
+        Remove-Item -LiteralPath $bindingsStamp -ErrorAction Stop
+    }
+    Write-Host "Updated NVAPI SDK installed." -ForegroundColor Green
 } catch {
-    Write-Host "ERROR: Failed to extract NVAPI SDK: $_" -ForegroundColor Red
-    # Clean up
-    if (Test-Path -Path $zipFilePath) {
-        Remove-Item -Path $zipFilePath -Force
+    Write-Host "ERROR: Failed to update NVAPI SDK: $_" -ForegroundColor Red
+    if ($backupFolder -and (Test-Path -LiteralPath $backupFolder) -and -not (Test-Path -LiteralPath $destinationFolder)) {
+        try {
+            Move-Item -LiteralPath $backupFolder -Destination $destinationFolder -ErrorAction Stop
+            Write-Host "Previous NVAPI SDK restored." -ForegroundColor Yellow
+        } catch {
+            Write-Host "ERROR: Failed to restore SDK. Your previous SDK remains at ${backupFolder}: $_" -ForegroundColor Red
+        }
     }
     exit 1
-}
-
-# Validate extracted folder exists
-if (-not (Test-Path -Path $tempExtractFolder)) {
-    Write-Host "ERROR: Extracted folder '$tempExtractFolder' not found." -ForegroundColor Red
-    # Clean up
-    if (Test-Path -Path $zipFilePath) {
-        Remove-Item -Path $zipFilePath -Force
+} finally {
+    if (Test-Path -LiteralPath $downloadFolder) {
+        try {
+            Remove-Item -LiteralPath $downloadFolder -Recurse -Force -ErrorAction Stop
+        } catch {
+            Write-Host "WARNING: Failed to clean download folder ${downloadFolder}: $_" -ForegroundColor Yellow
+        }
     }
-    exit 1
-}
-
-# Rename the temp folder to final destination
-Write-Host "Renaming drivers.gpu.control-library-main to drivers.gpu.control-library..."
-try {
-    Rename-Item -Path $tempExtractFolder -NewName $destinationFolder -ErrorAction Stop
-    Write-Host "Folder renamed successfully." -ForegroundColor Green
-} catch {
-    Write-Host "ERROR: Failed to rename NVAPI folder: $_" -ForegroundColor Red
-    # Clean up
-    if (Test-Path -Path $zipFilePath) {
-        Remove-Item -Path $zipFilePath -Force
-    }
-    if (Test-Path -Path $tempExtractFolder) {
-        Remove-Item -Path $tempExtractFolder -Recurse -Force
-    }
-    exit 1
-}
-
-# Validate NVAPI SDK completeness
-Write-Host "Validating NVAPI SDK completeness..."
-if (-not (Test-NVAPISDKCompleteness -NVAPIPath $destinationFolder)) {
-    Write-Host "ERROR: Downloaded NVAPI SDK is incomplete." -ForegroundColor Red
-    # Clean up
-    if (Test-Path -Path $zipFilePath) {
-        Remove-Item -Path $zipFilePath -Force
-    }
-    if (Test-Path -Path $destinationFolder) {
-        Remove-Item -Path $destinationFolder -Recurse -Force
-    }
-    exit 1
-}
-
-# Remove the zip file after successful extraction and validation
-Write-Host "Cleaning up download files..."
-try {
-    Remove-Item -Path $zipFilePath -Force -ErrorAction Stop
-    Write-Host "Cleanup completed." -ForegroundColor Green
-} catch {
-    Write-Host "WARNING: Failed to remove zip file: $_" -ForegroundColor Yellow
-    # This is not critical, continue
 }
 
 Write-Host ""

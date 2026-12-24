@@ -16,7 +16,7 @@ namespace NVAPIWrapper
         public void* callbackParam;
 
         /// <include file='NV_EVENT_REGISTER_CALLBACK.xml' path='doc/member[@name="NV_EVENT_REGISTER_CALLBACK.nvCallBackFunc"]/*' />
-        [NativeTypeName("__AnonymousRecord_nvapi_L3690_C5")]
+        [NativeTypeName("__AnonymousRecord_nvapi_L3691_C5")]
         public _nvCallBackFunc_e__Union nvCallBackFunc;
 
         /// <include file='_nvCallBackFunc_e__Union.xml' path='doc/member[@name="_nvCallBackFunc_e__Union"]/*' />

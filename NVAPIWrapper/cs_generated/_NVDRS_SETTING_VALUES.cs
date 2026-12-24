@@ -21,11 +21,11 @@ namespace NVAPIWrapper
         public _NVDRS_SETTING_TYPE settingType;
 
         /// <include file='_NVDRS_SETTING_VALUES.xml' path='doc/member[@name="_NVDRS_SETTING_VALUES.Anonymous"]/*' />
-        [NativeTypeName("__AnonymousRecord_nvapi_L24464_C6")]
+        [NativeTypeName("__AnonymousRecord_nvapi_L24583_C6")]
         public _Anonymous_e__Union Anonymous;
 
         /// <include file='_NVDRS_SETTING_VALUES.xml' path='doc/member[@name="_NVDRS_SETTING_VALUES.settingValues"]/*' />
-        [NativeTypeName("union (anonymous union at ./../nvapi/nvapi.h:24472:6)[100]")]
+        [NativeTypeName("union (anonymous union at ./../nvapi/nvapi.h:24592:6)[100]")]
         public _settingValues_e__FixedBuffer settingValues;
 
         /// <include file='_Anonymous_e__Union.xml' path='doc/member[@name="_Anonymous_e__Union.u32DefaultValue"]/*' />
@@ -68,6 +68,16 @@ namespace NVAPIWrapper
             }
         }
 
+        /// <include file='_Anonymous_e__Union.xml' path='doc/member[@name="_Anonymous_e__Union.f32DefaultValue"]/*' />
+        [UnscopedRef]
+        public ref float f32DefaultValue
+        {
+            get
+            {
+                return ref Anonymous.f32DefaultValue;
+            }
+        }
+
         /// <include file='_Anonymous_e__Union.xml' path='doc/member[@name="_Anonymous_e__Union"]/*' />
         [StructLayout(LayoutKind.Explicit, Pack = 4)]
         public partial struct _Anonymous_e__Union
@@ -91,6 +101,11 @@ namespace NVAPIWrapper
             [FieldOffset(0)]
             [NativeTypeName("NvU64")]
             public ulong u64DefaultValue;
+
+            /// <include file='_Anonymous_e__Union.xml' path='doc/member[@name="_Anonymous_e__Union.f32DefaultValue"]/*' />
+            [FieldOffset(0)]
+            [NativeTypeName("NvF32")]
+            public float f32DefaultValue;
 
             /// <include file='_wszDefaultValue_e__FixedBuffer.xml' path='doc/member[@name="_wszDefaultValue_e__FixedBuffer"]/*' />
             [StructLayout(LayoutKind.Sequential, Pack = 4)]
@@ -124,6 +139,11 @@ namespace NVAPIWrapper
             [FieldOffset(0)]
             [NativeTypeName("NvU64")]
             public ulong u64Value;
+
+            /// <include file='_settingValues_e__Union.xml' path='doc/member[@name="_settingValues_e__Union.f32Value"]/*' />
+            [FieldOffset(0)]
+            [NativeTypeName("NvF32")]
+            public float f32Value;
 
             /// <include file='_wszValue_e__FixedBuffer.xml' path='doc/member[@name="_wszValue_e__FixedBuffer"]/*' />
             [StructLayout(LayoutKind.Sequential, Pack = 4)]

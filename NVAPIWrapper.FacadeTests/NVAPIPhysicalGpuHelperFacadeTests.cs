@@ -922,7 +922,7 @@ namespace NVAPIWrapper.FacadeTests
         }
 
         [SkippableFact]
-        public void I2CWrite_ShouldReturnSuccess()
+        public void I2CWrite_WithEmptyPayload_ShouldSucceedOrReportInvalidArgument()
         {
             var gpu = GetFirstGpuOrSkip();
             var outputId = GetFirstOutputIdOrSkip(gpu);
@@ -938,12 +938,21 @@ namespace NVAPIWrapper.FacadeTests
                 0,
                 false);
 
-            var result = FacadeTestUtils.InvokeOrSkip(
-                () => gpu.I2CWrite(request),
-                "I2C write unsupported");
+            bool? result;
+            try
+            {
+                result = FacadeTestUtils.InvokeOrSkip(
+                    () => gpu.I2CWrite(request),
+                    "I2C write unsupported");
+            }
+            catch (NVAPIException ex)
+            {
+                // Some drivers reject this zero-payload probe; verify the facade preserves that error.
+                Assert.Equal(_NvAPI_Status.NVAPI_INVALID_ARGUMENT, ex.Status);
+                return;
+            }
 
             Skip.If(result == null, "I2C write not supported.");
-            Skip.If(result != true, "I2C write did not succeed.");
             Assert.True(result.Value);
         }
 
@@ -994,6 +1003,56 @@ namespace NVAPIWrapper.FacadeTests
             var outputId = display.GetAssociatedDisplayOutputId();
             Skip.If(outputId == null || outputId.Value == 0, "Display output ID not available.");
             return outputId.Value;
+        }
+    }
+
+    public class NVAPINvLinkStatusSerializationTests
+    {
+        [Fact]
+        public void JsonNetRoundTrip_PreservesActiveLinkEntries()
+        {
+            var original = new NVAPINvLinkStatusDto(136712, 5, new()
+            {
+                new NVAPINvLinkStatusInfoDto
+                {
+                    CapsTbl = 5504,
+                    LinkState = 1,
+                    Connected = true,
+                    RemoteDeviceInfo = new NVAPINvLinkDeviceInfoDto { Bus = 4, DeviceUUID = new byte[] { 1, 2, 3 } },
+                    ReservedEx = new uint[] { 3, 5 }
+                },
+                new NVAPINvLinkStatusInfoDto { LinkState = 2, NvlinkLineRateMbps = 1200 }
+            });
+            var settings = new Newtonsoft.Json.JsonSerializerSettings
+            {
+                MissingMemberHandling = Newtonsoft.Json.MissingMemberHandling.Ignore,
+                NullValueHandling = Newtonsoft.Json.NullValueHandling.Ignore,
+                DefaultValueHandling = Newtonsoft.Json.DefaultValueHandling.Populate,
+                TypeNameHandling = Newtonsoft.Json.TypeNameHandling.Auto,
+                ObjectCreationHandling = Newtonsoft.Json.ObjectCreationHandling.Replace
+            };
+
+            string json = Newtonsoft.Json.JsonConvert.SerializeObject(original, settings);
+            var restored = Newtonsoft.Json.JsonConvert.DeserializeObject<NVAPINvLinkStatusDto>(json, settings);
+
+            Assert.Equal(original, restored);
+            Assert.Equal(2, restored.LinkInfo.Count);
+            Assert.Equal(new byte[] { 1, 2, 3 }, restored.LinkInfo[0].RemoteDeviceInfo.DeviceUUID);
+        }
+
+        [Fact]
+        public void SystemTextJsonRoundTrip_PreservesActiveLinkEntries()
+        {
+            var original = new NVAPINvLinkStatusDto(136712, 1, new()
+            {
+                new NVAPINvLinkStatusInfoDto { LinkState = 1, Connected = true }
+            });
+
+            string json = System.Text.Json.JsonSerializer.Serialize(original);
+            var restored = System.Text.Json.JsonSerializer.Deserialize<NVAPINvLinkStatusDto>(json);
+
+            Assert.Equal(original, restored);
+            Assert.Single(restored.LinkInfo);
         }
     }
 }

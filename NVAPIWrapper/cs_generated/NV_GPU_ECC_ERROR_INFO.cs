@@ -8,11 +8,11 @@ namespace NVAPIWrapper
         public uint version;
 
         /// <include file='NV_GPU_ECC_ERROR_INFO.xml' path='doc/member[@name="NV_GPU_ECC_ERROR_INFO.current"]/*' />
-        [NativeTypeName("__AnonymousRecord_nvapi_L3448_C5")]
+        [NativeTypeName("__AnonymousRecord_nvapi_L3449_C5")]
         public _current_e__Struct current;
 
         /// <include file='NV_GPU_ECC_ERROR_INFO.xml' path='doc/member[@name="NV_GPU_ECC_ERROR_INFO.aggregate"]/*' />
-        [NativeTypeName("__AnonymousRecord_nvapi_L3453_C5")]
+        [NativeTypeName("__AnonymousRecord_nvapi_L3454_C5")]
         public _aggregate_e__Struct aggregate;
 
         /// <include file='_current_e__Struct.xml' path='doc/member[@name="_current_e__Struct"]/*' />
