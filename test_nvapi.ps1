@@ -83,7 +83,6 @@ try {
     Write-Host "Please ensure .NET 10.0 SDK is installed" -ForegroundColor Yellow
     Write-Host "Download from: https://dotnet.microsoft.com/download/dotnet/10.0" -ForegroundColor Cyan
     Write-Host ""
-    Read-Host "Press Enter to exit"
     exit 1
 }
 
@@ -109,14 +108,12 @@ try {
         Write-Host ""
         Write-Host "Please install .NET 10.0 SDK from: https://dotnet.microsoft.com/download/dotnet/10.0" -ForegroundColor Cyan
         Write-Host ""
-        Read-Host "Press Enter to exit"
         exit 1
     }
 } catch {
     Write-Host ""
     Write-Host "ERROR: Failed to check .NET SDK version: $_" -ForegroundColor Red
     Write-Host ""
-    Read-Host "Press Enter to exit"
     exit 1
 }
 
@@ -130,7 +127,6 @@ foreach ($path in @($nativeProjectPath, $facadeProjectPath)) {
     if (-not (Test-Path $path)) {
         Write-Host "ERROR: Test project not found at: $path" -ForegroundColor Red
         Write-Host ""
-        Read-Host "Press Enter to exit"
         exit 1
     }
     Write-Host "Test project found: $path" -ForegroundColor Green
@@ -152,7 +148,6 @@ try {
     if ($LASTEXITCODE -ne 0) {
         Write-Host ""
         Write-Host "*** TESTS FAILED OR SKIPPED IN $nativeProjectPath ***" -ForegroundColor Yellow
-        Read-Host "Press Enter to exit..."
         exit 1
     }
 } catch {
@@ -160,7 +155,6 @@ try {
     Write-Host "ERROR: Failed to run unit tests in $nativeProjectPath" -ForegroundColor Red
     Write-Host "Error: $_" -ForegroundColor Yellow
     Write-Host ""
-    Read-Host "Press Enter to exit..."
     exit 1
 }
 
@@ -171,7 +165,6 @@ try {
     if ($LASTEXITCODE -ne 0) {
         Write-Host ""
         Write-Host "*** TESTS FAILED OR SKIPPED IN $facadeProjectPath ***" -ForegroundColor Yellow
-        Read-Host "Press Enter to exit..."
         exit 1
     }
 } catch {
@@ -179,7 +172,6 @@ try {
     Write-Host "ERROR: Failed to run unit tests in $facadeProjectPath" -ForegroundColor Red
     Write-Host "Error: $_" -ForegroundColor Yellow
     Write-Host ""
-    Read-Host "Press Enter to exit..."
     exit 1
 }
 
@@ -189,4 +181,3 @@ Write-Host "*** ALL TESTS COMPLETED (Native + Facade) ***" -ForegroundColor Gree
 Write-Host "============================================================================" -ForegroundColor Green
 Write-Host "Tests auto-skip when hardware/driver prerequisites are missing." -ForegroundColor Gray
 Write-Host ""
-Read-Host "Press Enter to exit..."
